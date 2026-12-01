@@ -2,3 +2,7 @@
 # Dropbox originals (huge) - keep out of git and the build
 public/images/Clinic Profiles/
 .tmp/
+
+.astro/
+dist/
+node_modules/
