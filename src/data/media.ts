@@ -109,7 +109,7 @@ export const media = {
     'dr-salvatore-torry-fantano-pt-dpt': m('2026/07/drkzzdndnyf4_t34vn29rb7.RY22FANTANOPTDPT.webp'),
     'dr-ling-sun-pt-dpt': m('2026/07/drjzsqhl4ocv_cvgfs9d9z2.LINGSUNPTDPT.webp'),
     'dr-nastaran-pourdehmobed-dpt': m('2026/08/Nas_headshot.jpg'),
-    'dr-adil-alexander-dpt': m('2026/08/unnamed-scaled.jpg'),
+    'dr-adil-alexander-dpt': '/images/team/adil-alexander.webp',
     'dr-nader-alhooie-pt-dpt': m('2026/07/nader_alhooie_npeyvwf7i4.webp'),
     'dr-avery-grant-pt-dpt': m('2026/07/dr34ld7aespm_qm2f1qqsjn.AveryGrant.webp'),
     'dr-jenna-freeman-pt-dpt': m('2026/07/new_head_1_1qa8hbu9j9.webp'),
