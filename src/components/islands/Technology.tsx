@@ -45,7 +45,7 @@ export default function Technology({ video, poster }: { video?: string; poster?:
 
       <div className="wrap relative grid items-center gap-16 lg:grid-cols-12 lg:gap-12">
         {/* Copy */}
-        <div className="lg:col-span-6">
+        <div className={video ? "lg:col-span-5" : "lg:col-span-6"}>
           <p className="eyebrow">Advanced technology</p>
           <h2 id="tech-title" className="h-section mt-5">See exactly how you move — in <em>3D.</em></h2>
           <p className="lead mt-6 max-w-xl">
@@ -98,9 +98,9 @@ export default function Technology({ video, poster }: { video?: string; poster?:
 
         {/* Video only (no overlays) */}
         {video ? (
-          <div className="lg:col-span-6">
-            <div className="relative mx-auto w-full max-w-[40rem] overflow-hidden rounded-[1.5rem] bg-black shadow-[0_50px_100px_-40px_rgb(10_27_51/0.6)] md:rounded-[2rem]">
-              <video ref={vref} className="block aspect-video w-full bg-black object-contain" src={video} poster={poster} autoPlay muted loop playsInline preload="metadata" aria-label="3D movement analysis in action" />
+          <div className="lg:col-span-7">
+            <div className="relative mx-auto w-full max-w-[48rem] overflow-hidden rounded-[1.5rem] bg-black shadow-[0_50px_100px_-40px_rgb(10_27_51/0.6)] md:rounded-[2rem]">
+              <video ref={vref} className="block aspect-[4/3] w-full bg-black object-contain" src={video} poster={poster} autoPlay muted loop playsInline preload="metadata" aria-label="3D movement analysis in action" />
               <button type="button" onClick={toggleSound} aria-pressed={!soundMuted} aria-label={soundMuted ? 'Turn sound on' : 'Turn sound off'} className="absolute bottom-3 right-3 inline-flex h-11 items-center gap-2 rounded-full border border-white/50 bg-ink/60 px-4 text-sm font-medium text-white backdrop-blur-md transition-colors hover:bg-white hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 {soundMuted ? 'Sound on' : 'Sound off'}
               </button>

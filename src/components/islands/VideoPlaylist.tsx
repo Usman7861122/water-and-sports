@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { VIDEOS, VIDEO_CATEGORIES, PLACES, fmtTime, posterUrl, videoUrl, VIDEO_BASE } from '../../data/videos';
 import { EASE } from '../../lib/animations';
 import Reveal from './Reveal';
+import Waves from './Waves';
 
 const Play = ({ size = 22 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
@@ -38,7 +39,8 @@ export default function VideoPlaylist({ filter, place: only, eyebrow = 'Watch', 
   };
 
   return (
-    <section id="watch" className="section relative overflow-hidden bg-sand" aria-labelledby="watch-title">
+    <section id="watch" className="section relative isolate overflow-hidden bg-sand pb-40 sm:pb-52 lg:pb-60" aria-labelledby="watch-title">
+      <Waves tone="blue" />
       <div className="wrap">
         <div className="flex min-w-0 flex-col gap-7 md:gap-9">
           <Reveal>
