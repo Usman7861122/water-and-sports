@@ -97,7 +97,7 @@ export default function Technology({ video, poster }: { video?: string; poster?:
         <div className="lg:col-span-6">
           <div className="[perspective:1500px]" onPointerMove={onMove} onPointerLeave={startIdle}>
             <motion.div
-              className="relative mx-auto aspect-[4/5] w-full max-w-[32rem] [transform-style:preserve-3d]"
+              className={`relative mx-auto w-full [transform-style:preserve-3d] ${video ? "aspect-[9/14] max-w-[24rem]" : "aspect-[4/5] max-w-[32rem]"}`}
               style={{ rotateX: srx, rotateY: sry }}
               aria-hidden="true"
             >

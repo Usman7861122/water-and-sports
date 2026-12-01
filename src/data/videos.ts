@@ -48,7 +48,7 @@ export const fmtTime = (s: number) => `${Math.floor(s / 60)}:${String(Math.round
 /** Extra videos for /home-2 (supplied later). Leave empty to use the fallback. */
 export const HOME2 = {
   /** replaces the base image in the 3D technology section */
-  technology: { path: '', poster: '' },
+  technology: { path: 'misc/athlete-physioscience-2021.mp4', poster: '/images/videos/athlete-physioscience-2021.webp' },
   /** a new section with its own video */
   feature: {
     path: 'misc/athlete-landing-page.mp4',
