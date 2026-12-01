@@ -9,7 +9,7 @@ const Check = () => (
   <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" className="mt-1 shrink-0 text-ink"><circle cx="9" cy="9" r="8.25" fill="none" stroke="currentColor" strokeWidth="1.2" /><path d="m5.5 9.2 2.4 2.3 4.6-4.9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
-export default function Technology() {
+export default function Technology({ video, poster }: { video?: string; poster?: string }) {
   const reduce = useReducedMotion();
   const [tool, setTool] = useState(0);
 
@@ -105,7 +105,11 @@ export default function Technology() {
 
               {/* Base: skeleton tracking image */}
               <div className="absolute inset-0 overflow-hidden rounded-[2rem] border border-white/20 bg-ink-2 shadow-[0_50px_100px_-30px_rgb(0_0_0/0.7)]">
-                <img src={media.tech.base} alt="" className="h-full w-full object-cover" loading="lazy" decoding="async" />
+                {video ? (
+                  <video className="h-full w-full object-cover" src={video} poster={poster || media.tech.base} autoPlay muted loop playsInline preload="metadata" />
+                ) : (
+                  <img src={media.tech.base} alt="" className="h-full w-full object-cover" loading="lazy" decoding="async" />
+                )}
                 <div className="absolute inset-0 [background-image:linear-gradient(rgb(74_144_208/0.14)_1px,transparent_1px),linear-gradient(90deg,rgb(74_144_208/0.14)_1px,transparent_1px)] [background-size:36px_36px]" />
                 <span className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-transparent via-sky/45 to-transparent" style={{ animation: reduce ? 'none' : 'scan 5s linear infinite' }} />
               </div>

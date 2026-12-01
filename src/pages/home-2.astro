@@ -10,16 +10,24 @@ import Athletes from '../components/islands/Athletes';
 import Staff from '../components/sections/Staff.astro';
 import Blog from '../components/sections/Blog.astro';
 import Contact from '../components/sections/Contact.astro';
+import VideoPlaylist from '../components/islands/VideoPlaylist';
+import VideoFeature from '../components/islands/VideoFeature';
+import { HOME2, videoUrl } from '../data/videos';
+
+const tech = HOME2.technology;
+const feat = HOME2.feature;
 ---
 
 <BaseLayout noindex>
   <Hero client:load />
   <About />
+  <VideoPlaylist client:visible />
   <Services client:visible />
   <Staff />
   <WhyUs client:visible />
   <Locations client:visible />
-  <Technology client:visible />
+  <Technology client:visible video={videoUrl(tech.path)} poster={tech.poster} />
+  <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} />
   <Athletes client:visible />
   <Blog />
   <Contact />
