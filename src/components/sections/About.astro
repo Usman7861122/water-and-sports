@@ -1,6 +1,9 @@
 ---
 import Reveal from '../islands/Reveal';
 import { media } from '../../data/media';
+import { videoUrl } from '../../data/videos';
+
+const aboutVideo = videoUrl('misc/sports-performance-lab.mp4') || '/videos/water-and-sports-about.mp4';
 
 const stats = [
   { n: '8', l: 'clinics across San Diego' },
@@ -50,7 +53,7 @@ const stats = [
                 <video
                   data-about-video
                   class="block aspect-video w-full object-cover"
-                  src="/videos/water-and-sports-about.mp4"
+                  src={aboutVideo}
                   poster="/images/about-video-poster.jpg"
                   width="1280" height="720"
                   autoplay muted loop playsinline preload="metadata"

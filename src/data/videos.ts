@@ -1,9 +1,12 @@
 /**
  * Video library. Files live in the S3 bucket `water-and-sports-videos` (served through CloudFront).
- * Set PUBLIC_VIDEO_BASE (e.g. https://dxxxx.cloudfront.net) in Vercel. If it is empty, video sections hide themselves.
+ * Base URL comes from PUBLIC_VIDEO_BASE or the CloudFront default below. If it is empty, video sections hide themselves.
  * Thumbnails are small and live in the repo: /images/videos/<id>.webp
  */
-export const VIDEO_BASE: string = (import.meta.env.PUBLIC_VIDEO_BASE ?? '').replace(/\/$/, '');
+// CloudFront distribution `water-and-sports-videos` (Free plan) -> private S3 bucket. Override with PUBLIC_VIDEO_BASE
+// (for example a custom domain such as https://videos.example.com) without touching code.
+const DEFAULT_VIDEO_BASE = 'https://d2vbhkxuvw93do.cloudfront.net';
+export const VIDEO_BASE: string = (import.meta.env.PUBLIC_VIDEO_BASE ?? DEFAULT_VIDEO_BASE).replace(/\/$/, '');
 
 export type VideoCategory = { id: string; label: string };
 export type VideoItem = {
