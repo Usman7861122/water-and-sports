@@ -8,13 +8,13 @@ const Play = ({ size = 22 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
 );
 
-export default function VideoPlaylist({ filter }: { filter?: string[] }) {
+export default function VideoPlaylist({ filter, place: only, eyebrow = 'Watch', title }: { filter?: string[]; place?: string; eyebrow?: string; title?: string }) {
   const reduce = useReducedMotion();
-  const all = useMemo(() => VIDEOS.filter((v) => v.playlist && (!filter || filter.includes(v.id))), [filter]);
+  const all = useMemo(() => VIDEOS.filter((v) => v.playlist && (!filter || filter.includes(v.id)) && (!only || v.place === only)), [filter, only]);
   const cats = useMemo(() => VIDEO_CATEGORIES.filter((c) => all.some((v) => v.category === c.id)), [all]);
   const [tab, setTab] = useState('all');
   const [place, setPlace] = useState('all');
-  const base = tab === 'all' ? all.filter((v) => v.category !== 'patients' || v.featured) : all.filter((v) => v.category === tab);
+  const base = only ? all : tab === 'all' ? all.filter((v) => v.category !== 'patients' || v.featured) : all.filter((v) => v.category === tab);
   const list = tab === 'patients' && place !== 'all' ? base.filter((v) => v.place === place) : base;
   const places = PLACES.filter((p) => all.some((v) => v.place === p.id));
   const [activeId, setActiveId] = useState(all[0]?.id);
@@ -43,11 +43,11 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
         <div className="flex min-w-0 flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <Reveal>
             <div>
-              <p className="eyebrow">Watch</p>
-              <h2 id="watch-title" className="h-section mt-5">Real results, <em>in motion.</em></h2>
+              <p className="eyebrow">{eyebrow}</p>
+              <h2 id="watch-title" className="h-section mt-5">{title ?? <>Real results, <em>in motion.</em></>}</h2>
             </div>
           </Reveal>
-          <div role="tablist" aria-label="Video categories" className="min-w-0 max-w-full -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
+          {!only && <div role="tablist" aria-label="Video categories" className="min-w-0 max-w-full -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
             {[{ id: 'all', label: 'All videos' }, ...cats].map((c) => {
               const on = tab === c.id;
               return (
@@ -62,10 +62,10 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
                 </button>
               );
             })}
-          </div>
+          </div>}
         </div>
 
-        {tab === 'patients' && places.length > 1 ? (
+        {!only && tab === 'patients' && places.length > 1 ? (
           <div role="group" aria-label="Filter by clinic" className="-mx-5 mt-6 flex min-w-0 gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
             {[{ id: 'all', label: 'All clinics' }, ...places].map((c) => {
               const on = place === c.id;
