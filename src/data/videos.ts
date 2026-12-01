@@ -50,5 +50,16 @@ export const HOME2 = {
   /** replaces the base image in the 3D technology section */
   technology: { path: '', poster: '' },
   /** a new section with its own video */
-  feature: { path: '', poster: '', eyebrow: 'See it in action', title: 'Our care, in motion.', text: '' },
+  feature: {
+    path: 'misc/athlete-landing-page.mp4',
+    poster: '/images/videos/athlete-landing-page.webp',
+    eyebrow: 'Athlete Rehabilitation',
+    title: 'Built for athletes, back to the game.',
+    text: 'From weekend runners to professional ballplayers, athletes come to Water & Sports to recover faster and return stronger. Watch how our clinicians combine hands-on care, water-based training and sport-specific testing to get you back to the field with confidence.',
+    points: [
+      { title: 'Hands-on care', text: 'One-on-one treatment from a doctor of physical therapy, with no aides or techs handling your care.' },
+      { title: 'Water-based training', text: 'Deep-water and pool programs that load the body gently, so you can keep moving while you heal.' },
+      { title: 'Return-to-sport testing', text: 'Clear, measured goals using 3D movement analysis, so you know when you are truly ready.' },
+    ],
+  },
 };

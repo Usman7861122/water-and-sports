@@ -3,10 +3,10 @@ import Reveal from './Reveal';
 
 const Play = () => (<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>);
 
-type Props = { src: string; poster?: string; eyebrow?: string; title: string; text?: string };
+type Props = { src: string; poster?: string; eyebrow?: string; title: string; text?: string; points?: { title: string; text: string }[] };
 
 /** One large, quiet feature video with a heading. Renders a placeholder frame until a video is set. */
-export default function VideoFeature({ src, poster, eyebrow = 'See it in action', title, text }: Props) {
+export default function VideoFeature({ src, poster, eyebrow = 'See it in action', title, text, points }: Props) {
   const [playing, setPlaying] = useState(false);
   return (
     <section className="section relative overflow-hidden bg-paper" aria-label={title}>
@@ -38,6 +38,18 @@ export default function VideoFeature({ src, poster, eyebrow = 'See it in action'
             </div>
           </div>
         </Reveal>
+        {points && points.length > 0 ? (
+          <ul className="mx-auto mt-14 grid max-w-5xl gap-8 md:mt-20 md:grid-cols-3 md:gap-10">
+            {points.map((p, i) => (
+              <Reveal key={p.title} delay={0.08 * i}>
+                <li className="border-t border-ink/15 pt-5">
+                  <h3 className="font-serif text-xl text-ink md:text-2xl">{p.title}</h3>
+                  <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">{p.text}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </section>
   );
