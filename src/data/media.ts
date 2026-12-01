@@ -11,8 +11,15 @@ const m = (path: string) => BASE + path;
 export const media = {
   logo: '/images/logo.webp',
 
-  // Hero slides: real clinic photos supplied by the client (3 slides).
+  // Hero slides: licensed Shutterstock photos (standard license). Saved as hero-1..3.webp in public/images.
   hero: [
+    { src: '/images/hero-baseball.webp', alt: 'A baseball batter in a dark stadium swinging at a pitch under bright lights', pos: '82% 35%' },
+    { src: '/images/hero-2.webp', alt: 'A swimmer training in a lap pool, seen from above', pos: 'center 20%' },
+    { src: '/images/hero-3.webp', alt: 'An athlete stretching on a running track before training', pos: 'center 45%' },
+  ],
+
+  // home-2 hero: real clinic photos supplied by the client (3 slides).
+  hero2: [
     { src: '/images/hero-clinic-1.webp', alt: 'A physical therapist treating a patient on a table in an open-air clinic with palm trees outside', pos: 'center 40%' },
     { src: '/images/hero-clinic-2.webp', alt: 'The bright, open training floor of a Water & Sports clinic with treatment tables and a squat rack', pos: 'center 55%' },
     { src: '/images/hero-clinic-3.webp', alt: 'Two Water & Sports physical therapists treating athletes outdoors', pos: 'center 40%' },

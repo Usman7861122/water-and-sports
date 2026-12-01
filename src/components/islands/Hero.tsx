@@ -255,34 +255,31 @@ export default function Hero() {
       </div>
     </section>
 
-      {/* Proof strip: quiet, luxury band */}
-      <section aria-label="Highlights" className="relative isolate overflow-hidden bg-ink text-white">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(60%_140%_at_50%_0%,rgb(61_108_158/0.28),transparent_70%)]" aria-hidden="true" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#a9cdee]/50 to-transparent" aria-hidden="true" />
+      {/* Proof cards (centered) */}
+      <section aria-label="Highlights" className="relative bg-sky text-ink">
         <div className="wrap">
           <ul className="grid grid-cols-2 lg:grid-cols-4">
             {STATS.map((st, i) => (
               <motion.li
                 key={st.label}
-                initial={reduce ? false : { opacity: 0, y: 20 }}
+                initial={reduce ? false : { opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-30px' }}
-                transition={{ duration: 0.9, delay: i * 0.12, ease: EASE }}
-                className={`group relative flex flex-col items-center px-5 py-11 text-center lg:px-8 lg:py-14 ${i > 0 ? 'lg:border-l lg:border-white/[0.12]' : ''} ${i % 2 === 1 ? 'border-l border-white/[0.12]' : ''} ${i > 1 ? 'border-t border-white/[0.12] lg:border-t-0' : ''}`}
+                transition={{ duration: 0.8, delay: i * 0.1, ease: EASE }}
+                className={`group relative flex flex-col items-center px-4 py-10 text-center sm:px-8 lg:py-14 ${i > 0 ? 'lg:border-l lg:border-white/50' : ''} ${i % 2 === 1 ? 'border-l border-white/50 lg:border-l' : ''} ${i > 1 ? 'border-t border-white/50 lg:border-t-0' : ''}`}
               >
-                <span className="relative grid h-14 w-14 place-items-center rounded-full border border-[#a9cdee]/40 text-[#a9cdee] transition-all duration-500 ease-out group-hover:border-[#a9cdee] group-hover:bg-[#a9cdee]/10 group-hover:text-white" aria-hidden="true">
-                  <span className="absolute -inset-[7px] rounded-full border border-[#a9cdee]/15 transition-all duration-500 group-hover:-inset-[9px] group-hover:border-[#a9cdee]/30" />
-                  <svg className="relative h-[22px] w-[22px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round">{ICONS[st.icon]}</svg>
+                <span className="relative grid h-14 w-14 place-items-center rounded-full bg-white text-brand shadow-[0_12px_30px_-12px_rgb(10_27_51/0.5)] transition-transform duration-500 ease-out group-hover:-translate-y-1.5" aria-hidden="true">
+                  <span className="absolute inset-0 rounded-full bg-white/70" style={{ animation: reduce ? 'none' : `halo 3s ease-out ${i * 0.5}s infinite` }} />
+                  <svg className="relative h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">{ICONS[st.icon]}</svg>
                 </span>
-                <p className="mt-7 max-w-[15rem] font-serif text-[1.2rem] leading-snug tracking-[-0.005em] text-white sm:text-[1.35rem]">
-                  {st.count ? <><span className="italic text-[#a9cdee]"><CountUp to={st.count} /></span>{' '}</> : null}{st.label}
+                <p className="mt-6 max-w-[14rem] text-[0.78rem] font-semibold uppercase leading-relaxed tracking-[0.16em] sm:text-[0.82rem]">
+                  {st.count ? <><CountUp to={st.count} /> </> : null}{st.label}
                 </p>
-                <span aria-hidden="true" className="mt-6 h-px w-10 bg-gradient-to-r from-transparent via-[#a9cdee]/70 to-transparent transition-all duration-700 group-hover:w-20" />
+                <span aria-hidden="true" className="mt-5 h-px w-8 bg-ink/60 transition-all duration-700 group-hover:w-16" />
               </motion.li>
             ))}
           </ul>
         </div>
-        <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden="true" />
       </section>
     </>
   );
