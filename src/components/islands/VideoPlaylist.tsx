@@ -40,6 +40,8 @@ export default function VideoPlaylist({ filter, place: only, eyebrow = 'Watch', 
 
   return (
     <section id="watch" className="section relative isolate overflow-hidden bg-sand pb-40 sm:pb-52 lg:pb-60" aria-labelledby="watch-title">
+      <img src="/images/logo-mark.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" width="1225" height="423"
+        className="pointer-events-none absolute -right-[12rem] -top-4 -z-10 w-[40rem] max-w-none -rotate-6 select-none opacity-[0.1] md:-right-[14rem] md:top-2 md:w-[52rem]" />
       <Waves tone="blue" />
       <div className="wrap">
         <div className="flex min-w-0 flex-col gap-7 md:gap-9">
