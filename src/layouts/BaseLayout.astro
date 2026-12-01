@@ -5,8 +5,8 @@ import CookieConsent from '../components/islands/CookieConsent';
 import Header from '../components/islands/Header';
 import { SITE } from '../data/content';
 
-interface Props { title?: string; description?: string; solidHeader?: boolean; }
-const { title = SITE.title, description = SITE.description, solidHeader = false } = Astro.props;
+interface Props { title?: string; description?: string; solidHeader?: boolean; noindex?: boolean; }
+const { title = SITE.title, description = SITE.description, solidHeader = false, noindex = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -15,6 +15,7 @@ const { title = SITE.title, description = SITE.description, solidHeader = false 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#0a1b33" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
