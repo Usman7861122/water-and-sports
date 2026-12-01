@@ -40,7 +40,7 @@ export default function VideoPlaylist({ filter, place: only, eyebrow = 'Watch', 
   return (
     <section id="watch" className="section relative overflow-hidden bg-sand" aria-labelledby="watch-title">
       <div className="wrap">
-        <div className="flex min-w-0 flex-col justify-between gap-8 lg:flex-row lg:items-end">
+        <div className="flex min-w-0 flex-col gap-7 md:gap-9">
           <Reveal>
             <div>
               <p className="eyebrow">{eyebrow}</p>
