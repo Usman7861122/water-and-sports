@@ -12,6 +12,9 @@ const Check = () => (
 export default function Technology({ video, poster }: { video?: string; poster?: string }) {
   const reduce = useReducedMotion();
   const [tool, setTool] = useState(0);
+  const vref = useRef<HTMLVideoElement>(null);
+  const [soundMuted, setSoundMuted] = useState(true);
+  const toggleSound = () => { const v = vref.current; if (!v) return; v.muted = !v.muted; setSoundMuted(v.muted); };
 
   // 3D scene tilt: follows the pointer, drifts on its own when idle
   const rx = useMotionValue(6);
@@ -93,11 +96,21 @@ export default function Technology({ video, poster }: { video?: string; poster?:
           </div>
         </div>
 
-        {/* 3D scene */}
+        {/* Video only (no overlays) */}
+        {video ? (
+          <div className="lg:col-span-6">
+            <div className="relative mx-auto w-full max-w-[40rem] overflow-hidden rounded-[1.5rem] bg-black shadow-[0_50px_100px_-40px_rgb(10_27_51/0.6)] md:rounded-[2rem]">
+              <video ref={vref} className="block aspect-video w-full bg-black object-contain" src={video} poster={poster} autoPlay muted loop playsInline preload="metadata" aria-label="3D movement analysis in action" />
+              <button type="button" onClick={toggleSound} aria-pressed={!soundMuted} aria-label={soundMuted ? 'Turn sound on' : 'Turn sound off'} className="absolute bottom-3 right-3 inline-flex h-11 items-center gap-2 rounded-full border border-white/50 bg-ink/60 px-4 text-sm font-medium text-white backdrop-blur-md transition-colors hover:bg-white hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                {soundMuted ? 'Sound on' : 'Sound off'}
+              </button>
+            </div>
+          </div>
+        ) : (
         <div className="lg:col-span-6">
           <div className="[perspective:1500px]" onPointerMove={onMove} onPointerLeave={startIdle}>
             <motion.div
-              className={`relative mx-auto w-full [transform-style:preserve-3d] ${video ? "aspect-[9/14] max-w-[24rem]" : "aspect-[4/5] max-w-[32rem]"}`}
+              className={`relative mx-auto w-full [transform-style:preserve-3d] aspect-[4/5] max-w-[32rem]`}
               style={{ rotateX: srx, rotateY: sry }}
               aria-hidden="true"
             >
@@ -138,6 +151,7 @@ export default function Technology({ video, poster }: { video?: string; poster?:
             </motion.div>
           </div>
         </div>
+        )}
       </div>
     </section>
   );
