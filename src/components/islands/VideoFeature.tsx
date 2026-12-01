@@ -1,13 +1,22 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Reveal from './Reveal';
 
-const Play = () => (<svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>);
 
 type Props = { src: string; poster?: string; eyebrow?: string; title: string; text?: string; points?: { title: string; text: string }[] };
 
 /** One large, quiet feature video with a heading. Renders a placeholder frame until a video is set. */
 export default function VideoFeature({ src, poster, eyebrow = 'See it in action', title, text, points }: Props) {
-  const [playing, setPlaying] = useState(false);
+  const ref = useRef<HTMLVideoElement>(null);
+  const [muted, setMuted] = useState(true);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.pause(); v.controls = true; return; }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.35 });
+    io.observe(v);
+    return () => io.disconnect();
+  }, [src]);
+  const toggle = () => { const v = ref.current; if (!v) return; v.muted = !v.muted; setMuted(v.muted); };
   return (
     <section className="section relative overflow-hidden bg-paper" aria-label={title}>
       <div className="wrap">
@@ -25,14 +34,17 @@ export default function VideoFeature({ src, poster, eyebrow = 'See it in action'
                   <div className="grid h-full w-full place-items-center bg-[radial-gradient(60%_80%_at_50%_30%,rgb(61_108_158/0.4),transparent_70%)] text-center text-white/80">
                     <p className="font-serif text-xl italic">Video coming soon</p>
                   </div>
-                ) : playing ? (
-                  <video className="absolute inset-0 h-full w-full bg-black object-contain" src={src} poster={poster} controls autoPlay playsInline preload="metadata" aria-label={title} />
                 ) : (
-                  <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0 block h-full w-full" aria-label={`Play video: ${title}`}>
-                    {poster ? <img src={poster} alt="" className="h-full w-full object-cover" decoding="async" loading="lazy" /> : null}
-                    <span className="absolute inset-0 bg-gradient-to-t from-ink/60 to-ink/10" aria-hidden="true" />
-                    <span className="absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/60 bg-white/15 text-white backdrop-blur-md transition-all duration-500 group-hover:scale-110 group-hover:bg-white group-hover:text-ink md:h-24 md:w-24" aria-hidden="true"><Play /></span>
-                  </button>
+                  <>
+                    <video ref={ref} className="absolute inset-0 h-full w-full bg-black object-cover" src={src} poster={poster} autoPlay muted loop playsInline preload="metadata" aria-label={title} />
+                    <button type="button" onClick={toggle} aria-pressed={!muted} aria-label={muted ? 'Turn sound on' : 'Turn sound off'} className="absolute bottom-4 right-4 inline-flex h-12 items-center gap-2 rounded-full border border-white/50 bg-ink/55 px-5 text-sm font-medium text-white backdrop-blur-md transition-colors duration-300 hover:bg-white hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:bottom-6 md:right-6">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" />
+                        {muted ? <path d="m16 9 5 6m0-6-5 6" /> : <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />}
+                      </svg>
+                      {muted ? 'Sound on' : 'Sound off'}
+                    </button>
+                  </>
                 )}
               </div>
             </div>
