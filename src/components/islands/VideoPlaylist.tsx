@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { VIDEOS, VIDEO_CATEGORIES, fmtTime, posterUrl, videoUrl, VIDEO_BASE } from '../../data/videos';
+import { VIDEOS, VIDEO_CATEGORIES, PLACES, fmtTime, posterUrl, videoUrl, VIDEO_BASE } from '../../data/videos';
 import { EASE } from '../../lib/animations';
 import Reveal from './Reveal';
 
@@ -13,7 +13,10 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
   const all = useMemo(() => VIDEOS.filter((v) => v.playlist && (!filter || filter.includes(v.id))), [filter]);
   const cats = useMemo(() => VIDEO_CATEGORIES.filter((c) => all.some((v) => v.category === c.id)), [all]);
   const [tab, setTab] = useState('all');
-  const list = tab === 'all' ? all : all.filter((v) => v.category === tab);
+  const [place, setPlace] = useState('all');
+  const base = tab === 'all' ? all.filter((v) => v.category !== 'patients' || v.featured) : all.filter((v) => v.category === tab);
+  const list = tab === 'patients' && place !== 'all' ? base.filter((v) => v.place === place) : base;
+  const places = PLACES.filter((p) => all.some((v) => v.place === p.id));
   const [activeId, setActiveId] = useState(all[0]?.id);
   const [playing, setPlaying] = useState(false);
 
@@ -24,8 +27,13 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
 
   const pick = (id: string) => { setActiveId(id); setPlaying(true); };
   const chooseTab = (id: string) => {
-    setTab(id); setPlaying(false);
-    const next = id === 'all' ? all : all.filter((v) => v.category === id);
+    setTab(id); setPlace('all'); setPlaying(false);
+    const next = id === 'all' ? all.filter((v) => v.category !== 'patients' || v.featured) : all.filter((v) => v.category === id);
+    if (next[0]) setActiveId(next[0].id);
+  };
+  const choosePlace = (id: string) => {
+    setPlace(id); setPlaying(false);
+    const next = all.filter((v) => v.category === 'patients' && (id === 'all' || v.place === id));
     if (next[0]) setActiveId(next[0].id);
   };
 
@@ -56,6 +64,20 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
             })}
           </div>
         </div>
+
+        {tab === 'patients' && places.length > 1 ? (
+          <div role="group" aria-label="Filter by clinic" className="-mx-5 mt-6 flex min-w-0 gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
+            {[{ id: 'all', label: 'All clinics' }, ...places].map((c) => {
+              const on = place === c.id;
+              return (
+                <button key={c.id} type="button" aria-pressed={on} onClick={() => choosePlace(c.id)}
+                  className={`min-h-11 shrink-0 rounded-full px-4 text-[0.78rem] font-medium tracking-[0.06em] transition-colors duration-300 ${on ? 'bg-brand text-white' : 'bg-white/70 text-ink/80 hover:bg-white'}`}>
+                  {c.label}
+                </button>
+              );
+            })}
+          </div>
+        ) : null}
 
         <div className="mt-10 grid grid-cols-1 gap-6 lg:mt-14 lg:grid-cols-12 lg:gap-8">
           {/* Player */}
@@ -128,7 +150,7 @@ export default function VideoPlaylist({ filter }: { filter?: string[] }) {
                         <span className="absolute bottom-1 right-1 rounded bg-ink/75 px-1.5 text-[0.65rem] text-white">{fmtTime(v.seconds)}</span>
                       </span>
                       <span className="min-w-0">
-                        <span className="block text-[0.68rem] font-medium uppercase tracking-[0.16em] text-brand">{catLabel(v.category)}</span>
+                        <span className="block text-[0.68rem] font-medium uppercase tracking-[0.16em] text-brand">{v.sub && v.category === 'patients' ? v.sub : catLabel(v.category)}</span>
                         <span className={`mt-0.5 block font-serif text-lg leading-snug ${on ? 'text-ink' : 'text-ink/85'}`}>{v.title}</span>
                       </span>
                     </button>
