@@ -25,9 +25,9 @@ const feat = HOME2.feature;
   <Services client:visible />
   <Staff />
   <WhyUs client:visible />
+  <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} />
   <Locations client:visible />
   <Technology client:visible video={videoUrl(tech.path)} poster={tech.poster} />
-  <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} />
   <Athletes client:visible />
   <Blog />
   <Contact />
