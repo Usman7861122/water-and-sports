@@ -22,7 +22,7 @@ export const media = {
   hero2: [
     { src: '/images/hero-clinic-1.webp', alt: 'A physical therapist treating a patient on a table in an open-air clinic with palm trees outside', pos: 'center 40%' },
     { src: '/images/hero-clinic-2.webp', alt: 'The bright, open training floor of a Water & Sports clinic with treatment tables and a squat rack', pos: 'center 55%' },
-    { src: '/images/hero-clinic-3.webp', alt: 'Two Water & Sports physical therapists treating athletes outdoors', pos: 'center 40%' },
+    { src: '/images/hero-clinic-3.webp', alt: 'Two Water & Sports doctors of physical therapy treating athletes outdoors', pos: 'center 40%' },
   ],
 
   about: {

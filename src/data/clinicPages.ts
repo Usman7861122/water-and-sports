@@ -8,7 +8,7 @@ export type ClinicExtra = {
   faqs: { q: string; a: string }[];
 };
 
-const TRUSTED = "Trusted by professional athletes, former official physical therapists for the San Diego Padres, and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
+const TRUSTED = "Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
 const CONDITIONS = ["Shockwave Therapy", "Running Analysis", "ACL Rehabilitation", "Return-to-Sport Testing", "Balance Training", "Vestibular Therapy", "Sports Physical Therapy", "Post-Surgical Rehabilitation", "Performance Training", "Back Pain Physical Therapy", "Pickleball Injury Rehabilitation", "Golf Rehabilitation", "Blood Flow Restriction Training", "Ankle Pain Physical Therapy", "Wrist/Hand Pain", "Foot Pain Treatment", "Neuropathy Physical Therapy", "Hip Pain Physical Therapy", "Vertigo Physical Therapy", "Posture Correction & Alignment", "Elbow Pain", "Gait Training"];
 
 export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
@@ -19,9 +19,9 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
       'We understand the demands of an active lifestyle. Our expert therapists utilize evidence-based treatments, including manual therapy, therapeutic exercise, and advanced modalities to help you recover quickly and safely.',
       'Whether you are a competitive athlete, a weekend warrior, or simply looking to live pain-free, our personalized approach ensures that your treatment plan is tailored to your specific goals and needs.',
     ],
-    trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres, and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
+    trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
     conditions: ['Shockwave Therapy','Running Analysis','ACL Rehabilitation','Return-to-Sport Testing','Balance Training','Vestibular Therapy','Sports Physical Therapy','Post-Surgical Rehabilitation','Performance Training','Back Pain Physical Therapy','Pickleball Injury Rehabilitation','Golf Rehabilitation','Blood Flow Restriction Training','Ankle Pain Physical Therapy','Wrist/Hand Pain','Foot Pain Treatment','Neuropathy Physical Therapy','Hip Pain Physical Therapy','Vertigo Physical Therapy','Posture Correction & Alignment','Elbow Pain','Gait Training'],
-    specialists: ['dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs','dr-sidjonn-cj-regala-pt-dpt','dr-garrick-li-pt-dpt-cert-vrs','dr-salvatore-torry-fantano-pt-dpt','dr-jc-plantier-pt-dpt','alex-bedrossian-pta'],
+    specialists: ['dr-sidjonn-cj-regala-pt-dpt','dr-garrick-li-pt-dpt-cert-vrs','dr-salvatore-torry-fantano-pt-dpt','dr-jc-plantier-pt-dpt'],
     faqs: [
       { q: 'Do you treat youth sports injuries?', a: 'Yes, we frequently work with young athletes from local schools and clubs to treat injuries and provide preventative care.' },
       { q: 'What should I wear to my appointment?', a: 'Please wear comfortable, loose-fitting clothing that allows for easy movement and access to the area being treated.' },
@@ -37,7 +37,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-david-evans-pt-dpt-ocs", "dr-robert-avery-pt-dpt", "dr-cindy-gutierrez-pt-dpt", "dr-matthew-schiffino-pt-dpt", "dr-jenna-freeman-pt-dpt", "dr-adil-alexander-dpt"],
+    specialists: ["dr-david-evans-pt-dpt-ocs", "dr-robert-avery-pt-dpt", "dr-cindy-gutierrez-pt-dpt", "dr-matthew-schiffino-pt-dpt", "dr-jenna-freeman-pt-dpt", "dr-adil-alexander-dpt"],
     faqs: [
       {
             "q": "Do you accept TRICARE at the Coronado clinic?",
@@ -62,7 +62,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-matt-friedman-pt-dpt", "dr-avery-grant-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt"],
+    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt"],
     faqs: [
       {
             "q": "Is it easy to get to the clinic via public transit?",
@@ -87,7 +87,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-matthew-speciale-pt-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
+    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmear-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
     faqs: [
       {
             "q": "Do you offer specialized sports performance programs?",
@@ -112,7 +112,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-matthew-speciale-pt-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
+    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmear-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
     faqs: [
       {
             "q": "Do you offer preventative physical therapy?",
@@ -137,7 +137,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-matt-friedman-pt-dpt", "dr-ling-sun-pt-dpt"],
+    specialists: ["dr-chris-parisi-dpt", "samantha-grendziak-pta", "dr-ling-sun-pt-dpt"],
     faqs: [
       {
             "q": "Do you treat work-related injuries?",
@@ -162,7 +162,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-garrick-li-pt-dpt-cert-vrs", "dr-cindy-gutierrez-pt-dpt", "vanessa-jasso-pta"],
+    specialists: ["dr-garrick-li-pt-dpt-cert-vrs", "dr-cindy-gutierrez-pt-dpt", "vanessa-jasso-pta"],
     faqs: [
       {
             "q": "Do you treat back pain?",
@@ -170,7 +170,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
       },
       {
             "q": "What should I expect during my first visit?",
-            "a": "Your first visit will include a comprehensive evaluation by a licensed physical therapist, who will then develop a personalized treatment plan for you."
+            "a": "Your first visit will include a comprehensive evaluation by a licensed doctor of physical therapy, who will then develop a personalized treatment plan for you."
       },
       {
             "q": "Do you offer preventative care?",
@@ -187,7 +187,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs", "dr-maddie-horner-pt-dpt", "dr-nader-alhooie-pt-dpt", "andrew-pitters-pta"],
+    specialists: ["dr-maddie-horner-pt-dpt", "andrew-pitters-pta", "dr-nader-alhooie-pt-dpt"],
     faqs: [
       {
             "q": "Do you accept my insurance?",

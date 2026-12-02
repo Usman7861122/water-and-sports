@@ -20,6 +20,7 @@ export const GOLDFARB = {
     'Educator',
     'Speaker',
     'Sports Performance Consultant',
+    'Current Sports Rehabilitation and Performance Consultant, Chicago White Sox',
     'Post-graduate doctoral degree in Orthopaedics and Manual Therapy residency with spinal emphasis',
     'Former Head Physical Therapist, San Diego Padres',
     'Former Adjunct Professor, San Diego State University Doctor of Physical Therapy Program',
