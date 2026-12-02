@@ -7,7 +7,7 @@ import { BOOK_URL } from '../data/content';
 import { ALSO, FEATURED, MORE } from '../data/athletes';
 import { REAL } from '../data/real';
 const initials = (n: string) => n.replace(/[^A-Za-zÀ-ÿ. ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('');
-const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated' }, { n: 'Padres', l: 'Official Physical Therapist of the San Diego Padres' }, { n: 'SFMA', l: 'Selective Functional Movement Assessment with sport-specific tests' }];
+const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated' }, { n: 'Padres', l: 'Official Physical Therapist of the San Diego Padres (2015–2016 seasons). Current Chicago White Sox consultants.' }, { n: 'SFMA', l: 'Selective Functional Movement Assessment with sport-specific tests' }];
 ---
 <BaseLayout solidHeader title="Athlete Testimonials | Water & Sports Physical Therapy San Diego" description="See the professional athletes trusted by Water & Sports Physical Therapy, the Official Physical Therapist of the San Diego Padres.">
   <PageHero eyebrow="Testimonials">
@@ -24,7 +24,7 @@ const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated
         <Reveal client:visible delay={0.08}><h2 id="pro-title" class="h-section mt-5">Care built for <em>high-level performance.</em></h2></Reveal>
       </div>
       <div class="grid gap-5 text-[1.04rem] leading-8 text-text lg:col-span-6">
-        <Reveal client:visible><p>As the Official Physical Therapist of the San Diego Padres, your physical therapist is well equipped to deal with the highly demanding and specialized treatment professional athletics require. We have helped hundreds of high-level high school, collegiate, and professional athletes across a multitude of sports rehabilitate following injury, prevent future injury, and reach their maximum athletic potential.</p></Reveal>
+        <Reveal client:visible><p>As the Official Physical Therapist of the San Diego Padres (2015–2016 seasons) and current consultants to the Chicago White Sox, your doctor of physical therapy is well equipped to deal with the highly demanding and specialized treatment professional athletics require. We have helped hundreds of high-level high school, collegiate, and professional athletes across a multitude of sports rehabilitate following injury, prevent future injury, and reach their maximum athletic potential.</p></Reveal>
         <Reveal client:visible delay={0.06}><p>The Selective Functional Movement Assessment with sport-specific tests provides a baseline of strengths, weaknesses, and possible injury risks throughout the entire body. Treatment then focuses on ensuring maximal health throughout the musculoskeletal and neurological systems, so the athlete is in the best possible position to avoid injury and maximize performance.</p></Reveal>
       </div>
     </div>

@@ -9,7 +9,7 @@ const Check = () => (
   <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" className="mt-1 shrink-0 text-ink"><circle cx="9" cy="9" r="8.25" fill="none" stroke="currentColor" strokeWidth="1.2" /><path d="m5.5 9.2 2.4 2.3 4.6-4.9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
-export default function Technology({ video, poster }: { video?: string; poster?: string }) {
+export default function Technology({ video, poster, tools = TECH_TOOLS }: { video?: string; poster?: string; tools?: { name: string; text: string }[] }) {
   const reduce = useReducedMotion();
   const [tool, setTool] = useState(0);
   const vref = useRef<HTMLVideoElement>(null);
@@ -54,8 +54,8 @@ export default function Technology({ video, poster }: { video?: string; poster?:
 
           {/* Tool switcher */}
           <div className="mt-9" role="tablist" aria-label="Analysis tools">
-            <div className="flex gap-2">
-              {TECH_TOOLS.map((t, i) => (
+            <div className="flex flex-wrap gap-2">
+              {tools.map((t, i) => (
                 <button
                   key={t.name}
                   role="tab"
@@ -79,7 +79,7 @@ export default function Technology({ video, poster }: { video?: string; poster?:
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.35, ease: EASE }}
                 >
-                  {TECH_TOOLS[tool].text}
+                  {tools[tool].text}
                 </motion.p>
               </AnimatePresence>
             </div>

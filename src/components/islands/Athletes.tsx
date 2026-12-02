@@ -149,7 +149,7 @@ function Cylinder({ onOpen, paused }: { onOpen: (a: Athlete) => void; paused: bo
   );
 }
 
-export default function Athletes() {
+export default function Athletes({ padresNote = false }: { padresNote?: boolean }) {
   const [open, setOpen] = useState<Athlete | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const turn = (dir: 1 | -1) => window.dispatchEvent(new CustomEvent('wspt:athletes-turn', { detail: dir }));
@@ -176,6 +176,7 @@ export default function Athletes() {
             <p className="lead">
               As the Official Physical Therapist of the San Diego Padres, we’ve helped hundreds of high school, collegiate and professional athletes recover from injury, prevent the next one, and reach their full potential.
             </p>
+            {padresNote ? <p className="mt-3 text-xs leading-relaxed text-muted">Padres: 2015–2016 seasons. Current consultants to the Chicago White Sox.</p> : null}
           </Reveal>
         </div>
       </div>

@@ -11,7 +11,7 @@ const ICONS: Record<string, ReactNode> = {
   cube: <><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3z" /><path d="M4 7.5 12 12l8-4.5M12 12v9" /></>,
   star: <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />,
 };
-const STATS = [
+const STATS: { count?: number; label: string; fine?: string; icon: keyof typeof ICONS }[] = [
   { count: 8, label: 'San Diego clinics', icon: 'pin' },
   { label: 'Licensed therapists only', icon: 'shield' },
   { label: 'Official PT of the San Diego Padres', icon: 'star' },
@@ -277,6 +277,7 @@ export default function Hero() {
                 <p className="mt-7 max-w-[15rem] font-serif text-[1.2rem] leading-snug tracking-[-0.005em] text-white sm:text-[1.35rem]">
                   {st.count ? <><span className="italic text-[#a9cdee]"><CountUp to={st.count} /></span>{' '}</> : null}{st.label}
                 </p>
+                {st.fine ? <p className="mt-2 max-w-[16rem] text-[0.68rem] leading-snug tracking-[0.04em] text-white/55">{st.fine}</p> : null}
                 <span aria-hidden="true" className="mt-6 h-px w-10 bg-gradient-to-r from-transparent via-[#a9cdee]/70 to-transparent transition-all duration-700 group-hover:w-20" />
               </motion.li>
             ))}

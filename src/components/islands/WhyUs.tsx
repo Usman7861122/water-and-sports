@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useReducedMotion, useScroll, useSpring } from 
 import { BOOK_URL, WHY_STEPS } from '../../data/content';
 import { EASE } from '../../lib/animations';
 
-export default function WhyUs() {
+export default function WhyUs({ steps = WHY_STEPS }: { steps?: { title: string; text: string; image: string; fine?: string }[] }) {
   const reduce = useReducedMotion();
   const [active, setActive] = useState(0);
   const listRef = useRef<HTMLOListElement>(null);
@@ -48,7 +48,7 @@ export default function WhyUs() {
                 <AnimatePresence mode="sync">
                   <motion.img
                     key={active}
-                    src={WHY_STEPS[active].image}
+                    src={steps[active].image}
                     alt=""
                     className="absolute inset-0 h-full w-full object-cover"
                     initial={{ opacity: 0, scale: reduce ? 1 : 1.08 }}
@@ -62,8 +62,8 @@ export default function WhyUs() {
                 <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" aria-hidden="true" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-8 text-white">
                   <div>
-                    <p className="font-serif text-sm tracking-[0.2em] text-gold-light">STEP {String(active + 1).padStart(2, '0')} / {String(WHY_STEPS.length).padStart(2, '0')}</p>
-                    <p className="mt-2 max-w-xs font-serif text-2xl leading-tight">{WHY_STEPS[active].title}</p>
+                    <p className="font-serif text-sm tracking-[0.2em] text-gold-light">STEP {String(active + 1).padStart(2, '0')} / {String(steps.length).padStart(2, '0')}</p>
+                    <p className="mt-2 max-w-xs font-serif text-2xl leading-tight">{steps[active].title}</p>
                   </div>
                   <span className="font-serif text-[6rem] leading-none text-white/15" aria-hidden="true">{String(active + 1).padStart(2, '0')}</span>
                 </div>
@@ -77,7 +77,7 @@ export default function WhyUs() {
               <span className="absolute bottom-3 left-[0.95rem] top-3 w-px bg-ink/15" aria-hidden="true" />
               <motion.span className="absolute bottom-3 left-[0.95rem] top-3 w-px origin-top bg-gold" style={{ scaleY: reduce ? 1 : fill }} aria-hidden="true" />
 
-              {WHY_STEPS.map((s, i) => {
+              {steps.map((s, i) => {
                 const isActive = i === active;
                 const passed = i <= active;
                 return (
@@ -94,6 +94,7 @@ export default function WhyUs() {
                       <h3 className={`font-serif text-[1.65rem] leading-snug transition-colors duration-500 md:text-3xl ${isActive ? 'text-ink' : 'text-ink/45'}`}>{s.title}</h3>
                     </button>
                     <p className={`mt-3 max-w-md leading-relaxed transition-opacity duration-500 ${isActive ? 'text-muted opacity-100' : 'text-muted opacity-60'}`}>{s.text}</p>
+                    {s.fine ? <p className="mt-2 max-w-md text-xs leading-relaxed text-muted/80">{s.fine}</p> : null}
                     <img src={s.image} alt="" loading="lazy" decoding="async" className="mt-5 aspect-[16/10] w-full rounded-2xl object-cover lg:hidden" />
                   </li>
                 );

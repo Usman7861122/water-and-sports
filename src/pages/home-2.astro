@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { WHY_STEPS_2, TECH_TOOLS_2 } from '../data/home2';
 import Hero from '../components/islands/Hero2';
 import About from '../components/sections/About2.astro';
 import Services from '../components/islands/Services';
@@ -24,11 +25,11 @@ const feat = HOME2.feature;
   <VideoPlaylist client:visible />
   <Services client:visible />
   <Staff />
-  <WhyUs client:visible />
+  <WhyUs client:visible steps={WHY_STEPS_2} />
   <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} points={feat.points} />
   <Locations client:visible />
-  <Technology client:visible video={videoUrl(tech.path)} poster={tech.poster} />
-  <Athletes client:visible />
+  <Technology client:visible tools={TECH_TOOLS_2} video={videoUrl(tech.path)} poster={tech.poster} />
+  <Athletes client:visible padresNote />
   <Blog />
   <Contact />
 </BaseLayout>

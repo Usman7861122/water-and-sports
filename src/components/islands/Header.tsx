@@ -13,6 +13,14 @@ const Chevron = ({ open }: { open: boolean }) => (
 
 export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
+  // Preview: once someone has opened /home-2/, the logo takes them back there (not to the old home).
+  const [homeHref, setHomeHref] = useState('/');
+  useEffect(() => {
+    try {
+      if (window.location.pathname.startsWith('/home-2')) sessionStorage.setItem('wspt_home2', '1');
+      if (sessionStorage.getItem('wspt_home2')) setHomeHref('/home-2/');
+    } catch { /* storage unavailable: keep '/' */ }
+  }, []);
   const [open, setOpen] = useState<string | null>(null); // desktop dropdown
   const [mobile, setMobile] = useState(false);
   const [mobileSection, setMobileSection] = useState<string | null>(null);
@@ -65,7 +73,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
       }`}
     >
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-6 lg:h-[5.25rem]">
-        <a href="/" aria-label="Water & Sports Physical Therapy — home" className="shrink-0">
+        <a href={homeHref} aria-label="Water & Sports Physical Therapy — home" className="shrink-0">
           <img
             src={media.logo}
             alt="Water & Sports Physical Therapy"
