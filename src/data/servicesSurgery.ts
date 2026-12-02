@@ -177,12 +177,13 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Vestibular therapy in San Diego: treatment for dizziness, BPPV, vestibular neuritis, concussion-related dizziness and balance problems. Water & Sports Physical Therapy.',
     eyebrow: 'Dizziness & balance relief',
     lead: 'Improve balance, reduce dizziness, and restore confidence with personalized vestibular therapy designed for lasting relief.',
-    highlights: ['BPPV & inner ear care', 'Gaze stabilization', 'Concussion-related dizziness'],
+    highlights: ['BPPV & inner ear care', 'Gaze stabilization', 'Concussion-related dizziness', 'Certified vestibular therapist'],
     overview: {
       title: 'Specialized Vestibular Therapy for Balance and Dizziness',
       paras: [
         'Dizziness, vertigo, and balance problems can interfere with everyday activities, making it difficult to walk, work, drive, or enjoy an active lifestyle. Vestibular therapy is a specialized form of physical therapy that helps treat disorders affecting the inner ear and balance system. Whether your symptoms are caused by vertigo, vestibular neuritis, labyrinthitis, concussion, or age-related balance changes, our personalized treatment programs are designed to reduce symptoms and improve stability.',
         'Our doctors of physical therapy perform a comprehensive evaluation to determine the cause of your dizziness or balance concerns. Using evidence-based techniques such as balance training, gaze stabilization exercises, canalith repositioning maneuvers, and vestibular rehabilitation exercises, we create an individualized treatment plan that helps restore normal function and improve your quality of life.',
+        'Your care is led by a certified vestibular therapist with the highest level of vestibular training, who uses proven maneuvers and a personal exercise plan to treat dizziness and balance problems.',
       ],
     },
     assessTitle: 'What we look at',

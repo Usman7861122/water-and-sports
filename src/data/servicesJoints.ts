@@ -15,6 +15,7 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
       paras: [
         'Shoulder pain can make everyday activities such as reaching overhead, lifting objects, getting dressed, or participating in sports difficult and uncomfortable. Whether your symptoms are caused by a rotator cuff injury, tendonitis, frozen shoulder, arthritis, instability, or a sports-related injury, our personalized shoulder physical therapy programs are designed to reduce pain, restore mobility, and improve overall shoulder function. We focus on treating the root cause of your condition to support lasting recovery.',
         'Our experienced doctors of physical therapy use evidence-based techniques, including therapeutic exercises, manual therapy, stretching, strengthening, posture correction, and movement retraining. Every treatment plan is tailored to your condition and recovery goals, helping you regain strength, improve flexibility, and return to your daily activities with greater confidence.',
+        'We use force plates to test shoulder stability and strength, and shockwave therapy and laser therapy are extremely effective options for many stubborn shoulder tendon problems.',
       ],
     },
     assessTitle: 'What we look at',
@@ -25,6 +26,8 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
       { label: 'Posture', text: 'Neck, upper back and shoulder position that load the joint.' },
       { label: 'Joint stability', text: 'Whether the shoulder feels loose, tight or unsteady.' },
       { label: 'Daily movement', text: 'The reaching, lifting and sports moves that cause pain.' },
+      { label: 'Force plate testing', text: 'Measures shoulder stability and pushing strength so we can see deficits that are hard to feel.' },
+      { label: 'Shockwave & laser', text: 'Extremely effective for tendon problems such as rotator cuff tendinopathy and calcific tendinitis.' },
     ],
     guidance: {
       title: 'Personalized Rehabilitation for Lasting Shoulder Health',
@@ -275,6 +278,7 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
       paras: [
         'An anterior cruciate ligament (ACL) injury can significantly impact your mobility, strength, and confidence. Whether you’ve undergone ACL reconstruction surgery or are recovering through non-surgical treatment, our personalized rehabilitation programs are designed to help you regain full knee function safely and effectively. Every treatment plan is tailored to your recovery stage, goals, and activity level.',
         'Our experienced doctors of physical therapy combine targeted strengthening exercises, balance training, flexibility work, movement correction, and sport-specific rehabilitation to support your recovery. We focus on reducing pain, restoring stability, preventing future injuries, and helping you return to work, exercise, and sports with greater confidence.',
+        'After an ACL injury or reconstruction, we use force plates and other objective measures to decide when it is safe to return to sport. Force plate testing measures strength, jump power and left-to-right symmetry, so you return when the numbers say you are ready, not just when the calendar says so.',
       ],
     },
     assessTitle: 'What we look at',
@@ -285,6 +289,8 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
       { label: 'Balance & stability', text: 'Control of the knee on one leg and during movement.' },
       { label: 'Landing & agility', text: 'Jumping, cutting and pivoting in later phases.' },
       { label: 'Confidence', text: 'How ready you feel for your sport or daily demands.' },
+      { label: 'Force plate testing', text: 'Objective jump, landing and loading tests that compare your injured leg with the other side.' },
+      { label: 'Return-to-sport measures', text: 'Strength, symmetry and movement tests that show when it is safe to go back to your sport.' },
     ],
     guidance: {
       title: 'A Personalized Approach to Return You to Peak Performance',

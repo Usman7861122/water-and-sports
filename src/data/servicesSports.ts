@@ -10,7 +10,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Performance training in San Diego: personalized strength, speed, agility and endurance programs that start with a movement assessment. Water & Sports Physical Therapy.',
     eyebrow: 'Strength, speed & endurance',
     lead: 'Enhance strength, speed, agility, and endurance with personalized performance training designed to maximize athletic potential.',
-    highlights: ['Movement assessment first', 'Sport-specific programs', 'Built to prevent injury'],
+    highlights: ['Movement assessment first', 'Sport-specific programs', 'Built to prevent injury', 'Force plates & dynamometry'],
     overview: {
       title: 'Elevate Your Performance with Expert Training',
       paras: [
@@ -26,6 +26,10 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       { label: 'Mobility & flexibility', text: 'The range of motion you need to move freely and safely.' },
       { label: 'Balance & coordination', text: 'Body control that carries over to fast, unpredictable movement.' },
       { label: 'Movement quality', text: 'Technique and muscle balance that keep stress off your joints.' },
+      { label: 'Force plate testing', text: 'Force plates measure how much force you produce, how quickly, and how evenly you load each leg, so training targets real numbers.' },
+      { label: 'Force dynamometry', text: 'Handheld dynamometry gives an exact strength reading for key muscles, so progress is measured, not guessed.' },
+      { label: 'Speed pods', text: 'Timing pods track speed, quick changes of direction and coordination so we can see how fast and sharp you really are.' },
+      { label: 'Blood flow restriction', text: 'Light-load blood flow restriction training builds strength and muscle with less stress on your joints.' },
     ],
     guidance: {
       title: 'A Plan That Grows With You',
@@ -34,7 +38,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
         'Because our team are licensed doctors of physical therapy, we can also spot movement limits and muscle imbalances early and fix them before they become injuries.',
       ],
       includesTitle: 'Your program may include',
-      includes: ['Strength training', 'Speed & agility drills', 'Plyometrics', 'Balance & coordination', 'Mobility work', 'Conditioning', 'Sport-specific practice'],
+      includes: ['Strength training', 'Speed & agility drills', 'Plyometrics', 'Balance & coordination', 'Mobility work', 'Conditioning', 'Sport-specific practice', 'Force plate & dynamometry testing', 'Speed pods', 'Blood flow restriction training'],
     },
     images: [
       { src: img('performance-training', 1), alt: 'A trainer coaching an athlete through a plank with a weighted ball' },
@@ -56,12 +60,14 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Return-to-sport testing in San Diego: objective strength, balance, hop and agility tests that show when you are ready to compete again. Water & Sports Physical Therapy.',
     eyebrow: 'Safe return to competition',
     lead: 'Safely return to competition with comprehensive testing that measures strength, movement, balance, and sport-specific readiness.',
-    highlights: ['Objective test results', 'Strength, balance & agility', 'Lowers reinjury risk'],
+    highlights: ['Objective test results', 'Strength, balance & agility', 'Lowers reinjury risk', 'Force plates & dynamometry', '3D infrared analysis'],
     overview: {
       title: 'Comprehensive Return-to-Sport Testing',
       paras: [
         'Returning to sports after an injury requires more than feeling pain-free—it requires confidence that your body is ready to perform safely. Our Return-to-Sport Testing program uses objective assessments to evaluate strength, balance, agility, mobility, endurance, and functional movement.',
         'These tests help determine whether you are physically prepared to resume training and competition while reducing the risk of reinjury.',
+        'Our testing uses force plates to measure force production, jump height and left-to-right balance with lab-level accuracy. These objective numbers show when your body is truly ready to return, which lowers the chance of getting hurt again.',
+        'Force dynamometry measures muscle strength precisely, and 3D infrared analysis shows how your joints move during sport-specific tasks. Together they give a much clearer picture than a stopwatch or a gut feeling.',
       ],
     },
     assessTitle: 'What we test',
@@ -72,6 +78,10 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       { label: 'Agility', text: 'Cutting, pivoting and quick direction changes at sport speed.' },
       { label: 'Mobility & flexibility', text: 'Whether your joints move through a full, pain-free range.' },
       { label: 'Sport-specific skills', text: 'Movements taken from your sport to check real-game readiness.' },
+      { label: 'Force plate testing', text: 'Vertical jump, landing and weight-bearing tests measure power and symmetry between your legs.' },
+      { label: 'Force dynamometry', text: 'Exact strength readings for the muscles around the injured area, compared with the other side.' },
+      { label: '3D infrared analysis', text: 'Real-time joint motion during squats, jumps and cutting shows movement problems that are easy to miss by eye.' },
+      { label: 'Speed and agility testing', text: 'Blaze pods time sprints and reaction drills to check that you can change direction quickly and safely.' },
     ],
     guidance: {
       title: 'Know Before You Go Back',
@@ -102,12 +112,13 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Golf rehabilitation in San Diego: relieve back, shoulder, hip and elbow pain and improve your swing with personalized physical therapy. Water & Sports Physical Therapy.',
     eyebrow: 'Recover stronger, swing better',
     lead: 'Recover from golf-related injuries and improve your swing with personalized rehabilitation focused on strength, mobility, and performance.',
-    highlights: ['Swing & movement assessment', 'Back, shoulder & hip care', 'Injury prevention'],
+    highlights: ['Swing & movement assessment', 'Back, shoulder & hip care', 'Injury prevention', 'TPI-trained therapists', 'Force plate testing'],
     overview: {
       title: 'Personalized Therapy to Improve Your Game',
       paras: [
         'Golf places repetitive stress on the body, particularly the shoulders, back, hips, elbows, wrists, and knees. Whether you’re recovering from an injury, managing chronic pain, or looking to improve your physical performance on the course, our golf rehabilitation program is designed to restore mobility, reduce discomfort, and optimize movement. We address the underlying causes of pain while helping you return to the game safely and confidently.',
         'Our doctors of physical therapy perform a comprehensive assessment of your movement patterns, flexibility, strength, posture, and swing mechanics.',
+        'Our golf program is built by therapists trained through the Titleist Performance Institute (TPI). We use force plates to measure weight distribution and force production through your swing, and force dynamometry to measure strength accurately. Shockwave therapy is also available for stubborn tendon pain.',
       ],
     },
     assessTitle: 'What we look at',
@@ -126,7 +137,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
         'We also teach you warm-up routines, stretching and conditioning so you can stay healthy and keep enjoying the game for years to come.',
       ],
       includesTitle: 'Your program may include',
-      includes: ['Manual therapy', 'Flexibility exercises', 'Strength training', 'Balance training', 'Golf-specific exercises', 'Warm-up routines'],
+      includes: ['Manual therapy', 'Flexibility exercises', 'Strength training', 'Balance training', 'Golf-specific exercises', 'Warm-up routines', 'Force plate testing', 'Force dynamometry', 'Shockwave therapy'],
     },
     images: [
       { src: img('golf-rehabilitation', 1), alt: 'A golfer at the top of the backswing on a sunny course' },
@@ -148,12 +159,13 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Pickleball injury rehabilitation in San Diego: treatment for tennis elbow, shoulder, wrist, knee and ankle injuries so you can get back on the court. Water & Sports Physical Therapy.',
     eyebrow: 'Back on the court, stronger',
     lead: 'Recover from pickleball injuries with personalized rehabilitation that restores strength, mobility, and confidence for a safe return to play.',
-    highlights: ['Elbow, shoulder & wrist care', 'Knee & ankle recovery', 'Court-ready drills'],
+    highlights: ['Elbow, shoulder & wrist care', 'Knee & ankle recovery', 'Court-ready drills', 'Treats top PPA pros', 'Laser & shockwave'],
     overview: {
       title: 'Return to the Court Stronger and More Confident',
       paras: [
         'Pickleball is one of the fastest-growing sports, but its quick starts, sudden stops, and repetitive movements can place significant stress on the shoulders, elbows, wrists, knees, hips, and ankles.',
         'Whether you’ve experienced a sprain, tendon injury, muscle strain, or overuse condition, our personalized pickleball injury rehabilitation program is designed to relieve pain, restore mobility, and rebuild the strength you need to play.',
+        'Water & Sports has treated some of the top PPA pros in the country. We use laser therapy and shockwave therapy, which have shown excellent results for plantar fasciitis and tennis elbow, two of the most common pickleball problems.',
       ],
     },
     assessTitle: 'What we look at',
@@ -194,12 +206,13 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Shockwave therapy in San Diego: non-invasive acoustic wave treatment for plantar fasciitis, tendinopathy, tennis elbow and chronic pain. Water & Sports Physical Therapy.',
     eyebrow: 'Non-invasive pain relief',
     lead: 'Promote natural healing and relieve chronic pain with non-invasive Shockwave Therapy tailored to your recovery needs.',
-    highlights: ['No surgery or injections', 'Sessions take minutes', 'Pairs with exercise therapy'],
+    highlights: ['No surgery or injections', 'Sessions take minutes', 'Pairs with exercise therapy', '$65 per session, lowest in San Diego'],
     overview: {
       title: 'Advanced Shockwave Therapy for Pain Relief',
       paras: [
         'Shockwave Therapy is a non-invasive treatment that uses high-energy acoustic waves to stimulate the body’s natural healing response. It is commonly used to treat chronic musculoskeletal conditions that have not responded well to rest, medication, or other conservative treatments.',
         'By increasing blood flow and encouraging tissue repair, Shockwave Therapy can help reduce pain, improve mobility, and accelerate recovery without surgery or injections.',
+        'We offer focused and radial shockwave at the best prices in San Diego: $65 per session, compared with about $250 elsewhere. We also offer high intensity laser and cold laser therapy to support healing.',
       ],
     },
     assessTitle: 'What shockwave therapy can treat',
@@ -218,7 +231,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
         'Each care plan is personalized to your diagnosis, goals and how your body responds. The intensity can be adjusted during a session so you stay comfortable.',
       ],
       includesTitle: 'Your care may include',
-      includes: ['Shockwave sessions', 'Therapeutic exercise', 'Stretching', 'Strengthening', 'Manual therapy', 'Progress checks'],
+      includes: ['Shockwave sessions', 'Therapeutic exercise', 'Stretching', 'Strengthening', 'Manual therapy', 'Progress checks', 'Focused shockwave', 'Radial shockwave', 'High intensity laser', 'Cold laser'],
     },
     images: [
       { src: img('shockwave-therapy', 1), alt: 'A therapist applying a shockwave applicator to a patient’s foot' },
@@ -228,7 +241,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     faqs: [
       { q: 'What is Shockwave Therapy?', a: ['Shockwave Therapy is a non-surgical treatment that delivers controlled acoustic waves to injured tissues to stimulate the body’s natural healing process. It helps increase circulation, promote tissue regeneration, and reduce chronic pain associated with tendon and soft tissue injuries.', 'The treatment is performed in a clinical setting and typically takes only a few minutes per session, allowing most patients to return to their normal activities shortly afterward.'] },
       { q: 'What conditions can Shockwave Therapy treat?', a: ['Shockwave Therapy is commonly used to treat plantar fasciitis, Achilles tendinopathy, tennis elbow, golfer’s elbow, patellar tendinopathy, rotator cuff tendinopathy, calcific shoulder tendinitis, shin splints, and other chronic musculoskeletal conditions.', 'Your doctor of physical therapy will evaluate your symptoms and medical history to determine whether this treatment is appropriate for your specific condition and recovery goals.'] },
-      { q: 'Is Shockwave Therapy painful?', a: ['Most patients experience mild to moderate discomfort during the treatment as the acoustic waves target the injured tissue. The intensity can be adjusted throughout the session to maintain your comfort while still delivering effective therapy.', 'Any temporary soreness after treatment typically resolves within a day or two, and many patients notice gradual improvement as healing progresses over several sessions.'] },
+      { q: 'Is Shockwave Therapy painful?', a: ['Most patients experience mild discomfort during the treatment as the acoustic waves target the injured tissue. The intensity can be adjusted throughout the session to maintain your comfort while still delivering effective therapy.', 'Any temporary soreness after treatment typically resolves within a day or two, and many patients notice gradual improvement as healing progresses over several sessions.'] },
       { q: 'How many Shockwave Therapy sessions will I need?', a: ['The number of sessions depends on the condition being treated, its severity, and your body’s response to therapy. Many patients benefit from a series of three to six treatments scheduled over several weeks.', 'Your therapist will evaluate your progress after each session and adjust your treatment plan as needed to achieve the best possible results.'] },
       { q: 'Is Shockwave Therapy safe?', a: ['Yes. Shockwave Therapy is considered a safe, evidence-based treatment when performed by trained healthcare professionals. It is non-invasive, requires no incisions or anesthesia, and has minimal downtime, making it an excellent option for many patients seeking alternatives to surgery.', 'Before beginning treatment, your therapist will review your medical history and perform a comprehensive evaluation to ensure Shockwave Therapy is both safe and appropriate for your individual needs.'] },
     ],

@@ -1,6 +1,7 @@
 import { SPORTS_PAGES } from './servicesSports';
 import { JOINTS_PAGES } from './servicesJoints';
 import { SURGERY_PAGES } from './servicesSurgery';
+import { TECH_PAGES } from './servicesTech';
 // Content for individual service pages (copied from the dev site). Photos are licensed Shutterstock images saved in /public/images/services.
 export type ServicePage = {
   slug: string;
@@ -25,12 +26,13 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
     metaDescription: 'Running analysis in San Diego: video gait assessment and a personalized plan to run faster, feel better and prevent injury. Water & Sports Physical Therapy.',
     eyebrow: 'Performance & injury prevention',
     lead: 'Whether you’re a beginner, recreational runner, or competitive athlete, proper running mechanics are essential for maximizing performance and minimizing injury risk.',
-    highlights: ['Video gait analysis', 'Full-body movement testing', 'Personalized training plan'],
+    highlights: ['Video gait analysis', 'Full-body movement testing', 'Personalized training plan', 'Affordable custom moldable orthotics'],
     overview: {
       title: 'Optimize Your Performance with Running Analysis',
       paras: [
         'Our Running Analysis program uses detailed movement assessments to evaluate your running form, posture, stride, foot strike, cadence, and overall biomechanics. By identifying inefficiencies and movement patterns that may contribute to pain or injury, we help you run more efficiently and comfortably.',
         'Our experienced doctors of physical therapy combine video analysis with a comprehensive physical evaluation to assess strength, flexibility, balance, and mobility. Based on your results, we develop a personalized treatment and training plan that improves running mechanics, enhances performance, and supports long-term injury prevention.',
+        'We also offer affordable custom moldable orthotics, heat-molded to your foot, to support better running mechanics.',
       ],
     },
     assessTitle: 'What we look at',
@@ -66,4 +68,4 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   },
 };
 
-Object.assign(SERVICE_PAGES, SPORTS_PAGES, JOINTS_PAGES, SURGERY_PAGES);
+Object.assign(SERVICE_PAGES, SPORTS_PAGES, JOINTS_PAGES, SURGERY_PAGES, TECH_PAGES);

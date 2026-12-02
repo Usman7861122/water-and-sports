@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { BOOK_URL, CLINICS, PHONE, PHONE_HREF, SERVICES_ALL } from '../../data/content';
+import { BOOK_URL, CLINICS, PHONE, PHONE_HREF, SERVICES_ALL, TECH_SERVICES } from '../../data/content';
 import { EASE } from '../../lib/animations';
 
 type Props = { active: string; onNavigate: () => void };
@@ -8,6 +8,7 @@ type Props = { active: string; onNavigate: () => void };
 const SERVICE_GROUPS: { title: string; href?: string; slugs: string[] }[] = [
   { title: 'Sports & performance', href: '/sports-performance/', slugs: ['running-analysis', 'performance-training', 'return-to-sport-testing', 'golf-rehabilitation', 'pickleball-injury-rehabilitation', 'shockwave-therapy'] },
   { title: 'Joints & pain', href: '/joints-pain/', slugs: ['shoulder-physical-therapy', 'elbow-pain', 'wrist-hand-pain', 'hip-pain-physical-therapy', 'ankle-pain-physical-therapy', 'foot-pain', 'acl-rehabilitation'] },
+  { title: 'Technology & recovery', slugs: ['3d-infrared-analysis', 'force-plate-testing', 'blood-flow-restriction', 'laser-therapy', 'vibration-therapy', 'normatec-recovery'] },
   { title: 'Surgery, nerves & balance', href: '/surgery-nerves-balance/', slugs: ['post-surgical-rehabilitation', 'neuropathy-physical-therapy', 'balance-training', 'gait-training', 'vestibular-therapy', 'vertigo-physical-therapy'] },
 ];
 
@@ -30,9 +31,9 @@ const Dot = ({ top = 'mt-[0.62rem]' }: { top?: string }) => (
 const link = 'group/item flex min-h-10 items-center gap-3 rounded-lg px-3 text-[0.95rem] text-text transition-colors hover:bg-mist hover:text-ink focus-visible:bg-mist focus-visible:text-ink';
 
 function Services({ onNavigate }: { onNavigate: () => void }) {
-  const bySlug = (s: string) => SERVICES_ALL.find((x) => x.href === `/${s}/`)!;
+  const bySlug = (s: string) => [...SERVICES_ALL, ...TECH_SERVICES].find((x) => x.href === `/${s}/`)!;
   const [hover, setHover] = useState(bySlug('running-analysis').key);
-  const cur = SERVICES_ALL.find((x) => x.key === hover) ?? SERVICES_ALL[0];
+  const cur = [...SERVICES_ALL, ...TECH_SERVICES].find((x) => x.key === hover) ?? SERVICES_ALL[0];
   return (
     <div className="wrap grid grid-cols-12 gap-10 py-8">
       <div className="col-span-9 grid grid-cols-3 gap-x-4">

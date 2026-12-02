@@ -85,6 +85,17 @@ export const NAV: NavItem[] = [
   },
 ];
 
+/* Technology & recovery pages (added Dec 2026). Kept apart from SERVICES_ALL so the "24+" count on the home page stays as it was. */
+const tImg = (n: string) => `/images/services/${n}-1.webp`;
+export const TECH_SERVICES = [
+  { key: 'infrared3d', title: '3D Infrared Analysis', href: '/3d-infrared-analysis/', image: tImg('running-analysis'), text: 'Free 3D movement analysis that shows exactly how you move, in real time.' },
+  { key: 'forceplate', title: 'Force Plate Testing', href: '/force-plate-testing/', image: tImg('return-to-sport-testing'), text: 'Objective strength, power and balance testing for rehab and return to sport.' },
+  { key: 'bfr', title: 'Blood Flow Restriction Training', href: '/blood-flow-restriction/', image: tImg('performance-training'), text: 'Build strength with light loads after injury or surgery.' },
+  { key: 'laser', title: 'Laser Therapy', href: '/laser-therapy/', image: tImg('shockwave-therapy'), text: 'High intensity and cold laser to reduce pain and support healing.' },
+  { key: 'vibration', title: 'Vibration Therapy', href: '/vibration-therapy/', image: tImg('post-surgical-rehabilitation'), text: 'Targeted vibration to ease tightness and support recovery.' },
+  { key: 'normatec', title: 'Normatec Recovery', href: '/normatec-recovery/', image: tImg('running-analysis'), text: 'Compression recovery for tired legs and faster recovery.' },
+];
+
 /* All 24 services, in the same order as the dev site's Services page. */
 export const SERVICES_ALL = [
   { key: 'shockwave', title: 'Shockwave Therapy', href: '/shockwave-therapy/', image: media.services.shockwave, text: 'Shockwave therapy uses acoustic waves to reduce pain, promote healing and accelerate tissue recovery.' },
