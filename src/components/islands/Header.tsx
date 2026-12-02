@@ -88,7 +88,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
           <ul className="flex items-center gap-1">
             {NAV.map((item) => (
               <DesktopItem key={item.label} item={item} solid={solid} open={open === item.label}
-                onOpen={() => show(item.label)} onToggle={() => setOpen(open === item.label ? null : item.label)} />
+                onOpen={() => show(item.label)} onToggle={(e) => (e.detail > 0 ? show(item.label) : setOpen(open === item.label ? null : item.label))} />
             ))}
           </ul>
         </nav>
@@ -183,7 +183,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
 const MEGA = ['Locations', 'Services', 'Resources'];
 
 function DesktopItem({ item, solid, open, onOpen, onToggle }: {
-  item: NavItem; solid: boolean; open: boolean; onOpen: () => void; onToggle: () => void;
+  item: NavItem; solid: boolean; open: boolean; onOpen: () => void; onToggle: (e: React.MouseEvent) => void;
 }) {
   const color = solid ? 'text-ink hover:text-brand' : 'text-white hover:text-gold-light';
   const base = `relative flex min-h-11 items-center gap-1.5 rounded-lg px-4 text-[0.95rem] font-medium tracking-wide transition-colors ${color}`;

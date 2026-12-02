@@ -25,8 +25,8 @@ function FlipCard({ s, i }: { s: Service; i: number }) {
     >
       <div
         className="relative h-[26rem] sm:h-[28rem]"
-        onPointerEnter={(e) => e.pointerType === 'mouse' && setFlipped(true)}
-        onPointerLeave={(e) => e.pointerType === 'mouse' && setFlipped(false)}
+        onPointerEnter={(e) => e.pointerType !== 'touch' && setFlipped(true)}
+        onPointerLeave={(e) => e.pointerType !== 'touch' && setFlipped(false)}
       >
         <motion.div
           className="absolute inset-0 [transform-style:preserve-3d]"

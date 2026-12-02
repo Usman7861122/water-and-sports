@@ -29,6 +29,7 @@ const phone = `(858) 488-3597 ext. ${clinic.ext}`;
 const phoneHref = `${PHONE_HREF},${clinic.ext}`;
 const query = encodeURIComponent(`Water & Sports Physical Therapy ${clinic.address}`);
 const mapSrc = `https://maps.google.com/maps?q=${query}&output=embed`;
+const appleMaps = `https://maps.apple.com/?q=${query}`;
 const directions = `https://www.google.com/maps/search/?api=1&query=${query}`;
 const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, '').split(/\s+/).slice(0, 2).map((w) => w[0]).join('');
 ---
@@ -211,7 +212,7 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
           <dl class="mt-9 grid gap-7">
             <div>
               <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-brand">Location</dt>
-              <dd class="mt-2 text-[1.05rem] leading-7 text-ink">{clinic.address}{clinic.note && <span class="block text-muted">{clinic.note}</span>}<a href={directions} target="_blank" rel="noopener" class="link-arrow mt-1 text-sm">Get directions <span aria-hidden="true">→</span></a></dd>
+              <dd class="mt-2 text-[1.05rem] leading-7 text-ink">{clinic.address}{clinic.note && <span class="block text-muted">{clinic.note}</span>}<a href={directions} target="_blank" rel="noopener" class="link-arrow mt-1 text-sm">Get directions <span aria-hidden="true">→</span></a><a href={appleMaps} target="_blank" rel="noopener" class="link-arrow mt-1 text-sm">Open in Apple Maps <span aria-hidden="true">→</span></a></dd>
             </div>
             <div>
               <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-brand">Contact</dt>
