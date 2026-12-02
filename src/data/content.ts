@@ -31,6 +31,7 @@ export const SERVICES_MENU: NavChild[] = [
   { label: 'ACL Rehabilitation', href: '/acl-rehabilitation/' },
   { label: 'Golf Rehabilitation', href: '/golf-rehabilitation/' },
   { label: 'Shockwave Therapy', href: '/shockwave-therapy/' },
+  { label: 'High Intensity Laser Therapy', href: '/laser-therapy/' },
   { label: 'Performance Training', href: '/performance-training/' },
   { label: 'Vestibular Therapy', href: '/vestibular-therapy/' },
   { label: 'Shoulder Physical Therapy', href: '/shoulder-physical-therapy/' },
@@ -198,7 +199,7 @@ export const SOCIALS = [
 export const STAFF_FEATURED = [
   { name: 'Dr. Kahl Goldfarb', creds: 'PT, DPT, OCS, OMT, CSCS', role: 'CEO / Founder', image: media.staff.goldfarb, href: '/dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs/' },
   { name: 'Dr. Sidjonn “CJ” Regala', creds: 'PT, DPT', role: 'Director, Carmel Valley', image: media.staff.regala, href: '/dr-sidjonn-cj-regala-pt-dpt/' },
-  { name: 'Dr. David Evans', creds: 'PT, DPT, OCS', role: 'Director, Coronado', image: media.staff.evans, href: '/dr-david-evans-pt-dpt-ocs/' },
+  { name: 'Dr. David Evans', creds: 'PT, DPT, OCS, TPI', role: 'Director, Coronado', image: media.staff.evans, href: '/dr-david-evans-pt-dpt-ocs/' },
   { name: 'Dr. Garrick Li', creds: 'PT, DPT, CERT. VRS', role: 'Director, Scripps Ranch', image: media.staff.li, href: '/dr-garrick-li-pt-dpt-cert-vrs/' },
   { name: 'Dr. Maddie Horner', creds: 'PT, DPT', role: 'Director, UTC', image: media.staff.horner, href: '/dr-maddie-horner-pt-dpt/' },
   { name: 'Dr. Matt Friedman', creds: 'PT, DPT', role: 'Director, Downtown & Mentorship Program', image: media.staff.friedman, href: '/dr-matt-friedman-pt-dpt/' },

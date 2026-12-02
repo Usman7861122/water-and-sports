@@ -13,8 +13,8 @@ export const GROUPS: { id: Group | 'all'; label: string }[] = [
 
 export const TEAM: Member[] = [
   { slug: "dr-sidjonn-cj-regala-pt-dpt", name: "Dr. Sidjonn “CJ” Regala", creds: "PT, DPT", role: "Director, Carmel Valley", group: "leadership", image: media.team['dr-sidjonn-cj-regala-pt-dpt'], clinics: ["carmel-valley"], bio: [] },
-  { slug: "dr-david-evans-pt-dpt-ocs", name: "Dr. David Evans", creds: "PT, DPT, OCS", role: "Director, Coronado", group: "leadership", image: media.team['dr-david-evans-pt-dpt-ocs'], clinics: ["coronado"], bio: [] },
-  { slug: "dr-garrick-li-pt-dpt-cert-vrs", name: "Dr. Garrick Li", creds: "PT, DPT, CERT. VRS", role: "Director, Scripps Ranch", group: "leadership", image: media.team['dr-garrick-li-pt-dpt-cert-vrs'], clinics: ["scripps-ranch"], bio: [] },
+  { slug: "dr-david-evans-pt-dpt-ocs", name: "Dr. David Evans", creds: "PT, DPT, OCS, TPI", role: "Director, Coronado", group: "leadership", image: media.team['dr-david-evans-pt-dpt-ocs'], clinics: ["coronado"], bio: [] },
+  { slug: "dr-garrick-li-pt-dpt-cert-vrs", name: "Dr. Garrick Li", creds: "PT, DPT, CERT. VRS", role: "Director, Scripps Ranch", group: "leadership", image: media.team['dr-garrick-li-pt-dpt-cert-vrs'], clinics: ["scripps-ranch","downtown"], bio: [] },
   { slug: "dr-maddie-horner-pt-dpt", name: "Dr. Maddie Horner", creds: "PT, DPT", role: "Director, UTC", group: "leadership", image: media.team['dr-maddie-horner-pt-dpt'], clinics: ["utc"], bio: [] },
   { slug: "dr-matt-friedman-pt-dpt", name: "Dr. Matt Friedman", creds: "PT, DPT", role: "Director, Downtown & Mentorship Program", group: "leadership", image: media.team['dr-matt-friedman-pt-dpt'], clinics: ["downtown"], bio: [] },
   { slug: "dr-matthew-speciale-pt-dpt", name: "Dr. Matthew Speciale", creds: "PT, DPT", role: "Director, Mission Beach & Pacific Beach", group: "leadership", image: media.team['dr-matthew-speciale-pt-dpt'], clinics: ["mission-beach", "pacific-beach"], bio: [] },

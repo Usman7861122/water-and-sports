@@ -37,7 +37,7 @@ export const GOLDFARB = {
       title: 'Teaching and speaking',
       paras: [
         'Dr. Goldfarb served as the Head Physical Therapist for the San Diego Padres during the 2015 and 2016 Major League Baseball seasons and currently serves as a Major League Baseball Consultant for the Chicago White Sox organization. He previously served as an Adjunct Professor in the Doctor of Physical Therapy Program at San Diego State University and currently lectures within both the University of St. Augustine and San Diego State University Doctor of Physical Therapy programs, educating future physical therapists in orthopedic evaluation, biomechanics, manual therapy and sports rehabilitation.',
-        'Throughout his career, he has lectured nationally for physicians, surgeons, physical therapists, universities and professional organizations, including Stanford University, UC San Diego, the U.S. Olympic Training Center, Sharp HealthCare, and numerous collegiate and professional sports organizations. He has authored and contributed to orthopedic and sports medicine publications and educational resources.',
+        'Throughout his career, he has lectured nationally for physicians, surgeons, physical therapists, universities and professional organizations, including Stanford University, UC San Diego, the U.S. Olympic Training Center, Sharp HealthCare, and numerous collegiate and professional sports organizations. He has authored and contributed to orthopedic and sports medicine publications and educational resources. He remains active today in teaching and continuing education for physical therapists.',
       ],
     },
     {

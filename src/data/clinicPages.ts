@@ -16,11 +16,11 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
     tagline: 'Advanced Physical Therapy for the Carmel Valley Community.',
     about: [
       'Our Carmel Valley clinic provides top-tier physical therapy and sports medicine services to one of San Diego’s most active communities. We specialize in treating orthopedic injuries, post-surgical rehabilitation, and sports-related conditions.',
-      'We understand the demands of an active lifestyle. Our expert therapists utilize evidence-based treatments, including manual therapy, therapeutic exercise, and advanced modalities to help you recover quickly and safely.',
+      'We understand the demands of an active lifestyle. Our expert therapists utilize evidence-based treatments, including manual therapy, therapeutic exercise, and advanced modalities such as high intensity laser therapy to help you recover quickly and safely.',
       'Whether you are a competitive athlete, a weekend warrior, or simply looking to live pain-free, our personalized approach ensures that your treatment plan is tailored to your specific goals and needs.',
     ],
     trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
-    conditions: ['Shockwave Therapy','Running Analysis','ACL Rehabilitation','Return-to-Sport Testing','Balance Training','Vestibular Therapy','Sports Physical Therapy','Post-Surgical Rehabilitation','Performance Training','Back Pain Physical Therapy','Pickleball Injury Rehabilitation','Golf Rehabilitation','Blood Flow Restriction Training','Ankle Pain Physical Therapy','Wrist/Hand Pain','Foot Pain Treatment','Neuropathy Physical Therapy','Hip Pain Physical Therapy','Vertigo Physical Therapy','Posture Correction & Alignment','Elbow Pain','Gait Training'],
+    conditions: ['Shockwave Therapy','Running Analysis','ACL Rehabilitation','Return-to-Sport Testing','Balance Training','Vestibular Therapy','Sports Physical Therapy','Post-Surgical Rehabilitation','Performance Training','Back Pain Physical Therapy','Pickleball Injury Rehabilitation','Golf Rehabilitation','Blood Flow Restriction Training','Ankle Pain Physical Therapy','Wrist/Hand Pain','Foot Pain Treatment','Neuropathy Physical Therapy','Hip Pain Physical Therapy','Vertigo Physical Therapy','Posture Correction & Alignment','Elbow Pain','Gait Training','High Intensity Laser Therapy'],
     specialists: ['dr-sidjonn-cj-regala-pt-dpt','dr-garrick-li-pt-dpt-cert-vrs','dr-salvatore-torry-fantano-pt-dpt','dr-jc-plantier-pt-dpt'],
     faqs: [
       { q: 'Do you treat youth sports injuries?', a: 'Yes, we frequently work with young athletes from local schools and clubs to treat injuries and provide preventative care.' },
@@ -62,7 +62,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt"],
+    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt", "dr-garrick-li-pt-dpt-cert-vrs"],
     faqs: [
       {
             "q": "Is it easy to get to the clinic via public transit?",
