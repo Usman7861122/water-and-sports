@@ -25,6 +25,7 @@ const faqs = clinic
       ...page.faqs,
     ]
   : page.faqs;
+const offered = page.clinics ? CLINICS.filter((c) => page.clinics!.includes(c.slug)) : CLINICS;
 const related = SERVICES_ALL.filter((s) => s.href !== `/${page.slug}/`).slice(0, 3);
 const [heroImg, overviewImg, guideImg] = page.images;
 ---
@@ -220,17 +221,17 @@ const [heroImg, overviewImg, guideImg] = page.images;
   </section>
 
   <!-- Where -->
-  <section class="section bg-paper" aria-labelledby="where-title">
+  {offered.length > 0 && (<section class="section bg-paper" aria-labelledby="where-title">
     <div class="wrap">
       <Reveal client:visible><p class="eyebrow">Where to find us</p></Reveal>
-      <Reveal client:visible delay={0.08}><h2 id="where-title" class="h-section mt-5">{clinic ? <>{page.title} at our <em>other clinics.</em></> : <>{page.title} at <em>all {CLINICS.length} clinics.</em></>}</h2></Reveal>
+      <Reveal client:visible delay={0.08}><h2 id="where-title" class="h-section mt-5">{clinic ? <>{page.title} at our <em>other clinics.</em></> : <>{page.title} at <em>{offered.length === CLINICS.length ? `all ${CLINICS.length}` : 'our'} clinics.</em></>}</h2></Reveal>
       <ul role="list" class="mt-10 flex flex-wrap gap-3">
-        {CLINICS.filter((c) => c.slug !== clinic?.slug).map((c) => (
+        {offered.filter((c) => c.slug !== clinic?.slug).map((c) => (
           <li><a href={`/${page.slug}/${c.slug}/`} class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-ink/10 bg-paper px-4 text-[0.95rem] text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-sky hover:bg-sky/25"><svg viewBox="0 0 24 24" class="h-4 w-4 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>{c.name}</a></li>
         ))}
       </ul>
     </div>
-  </section>
+  </section>)}
 
   <!-- Related -->
   <section class="section bg-mist/50" aria-labelledby="related-title">

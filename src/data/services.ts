@@ -2,6 +2,7 @@ import { SPORTS_PAGES } from './servicesSports';
 import { JOINTS_PAGES } from './servicesJoints';
 import { SURGERY_PAGES } from './servicesSurgery';
 import { TECH_PAGES } from './servicesTech';
+import { MORE_PAGES } from './servicesMore';
 // Content for individual service pages (copied from the dev site). Photos are licensed Shutterstock images saved in /public/images/services.
 export type ServicePage = {
   slug: string;
@@ -17,16 +18,18 @@ export type ServicePage = {
   extra?: { title: string; paras: string[] };
   images: { src: string; alt: string }[]; // [0] hero, [1] overview, [2] guidance
   faqs: { q: string; a: string[] }[];
+  /** Clinics that offer this service. Undefined = all clinics; [] = no per-clinic pages. */
+  clinics?: string[];
 };
 
 export const SERVICE_PAGES: Record<string, ServicePage> = {
   'running-analysis': {
     slug: 'running-analysis',
-    title: 'Running Analysis',
+    title: "Running Gait Analysis",
     metaDescription: 'Running analysis in San Diego: video gait assessment and a personalized plan to run faster, feel better and prevent injury. Water & Sports Physical Therapy.',
     eyebrow: 'Performance & injury prevention',
-    lead: 'Whether you’re a beginner, recreational runner, or competitive athlete, proper running mechanics are essential for maximizing performance and minimizing injury risk.',
-    highlights: ['Video gait analysis', 'Full-body movement testing', 'Personalized training plan', 'Affordable custom moldable orthotics'],
+    lead: "If pain keeps interrupting your runs, or the same injury keeps coming back, we can help you understand why. Our running gait analysis looks at your stride, cadence, strength and mobility to guide injury rehabilitation and a gradual return to running.",
+    highlights: ["Runner’s knee", "IT band syndrome", "Shin splints", "Achilles tendinopathy", "Plantar fasciitis", "Recurrent running pain"],
     overview: {
       title: 'Optimize Your Performance with Running Analysis',
       paras: [
@@ -68,4 +71,4 @@ export const SERVICE_PAGES: Record<string, ServicePage> = {
   },
 };
 
-Object.assign(SERVICE_PAGES, SPORTS_PAGES, JOINTS_PAGES, SURGERY_PAGES, TECH_PAGES);
+Object.assign(SERVICE_PAGES, SPORTS_PAGES, JOINTS_PAGES, SURGERY_PAGES, TECH_PAGES, MORE_PAGES);

@@ -5,17 +5,17 @@ import { serviceImages } from './serviceImages';
 export const JOINTS_PAGES: Record<string, ServicePage> = {
   'shoulder-physical-therapy': {
     slug: 'shoulder-physical-therapy',
-    title: 'Shoulder Physical Therapy',
+    title: "Shoulder Pain Physical Therapy",
     metaDescription: 'Shoulder physical therapy in San Diego: relieve pain from rotator cuff injuries, frozen shoulder, impingement and more. Water & Sports Physical Therapy.',
     eyebrow: 'Strength, mobility & function',
-    lead: 'Restore shoulder strength, mobility, and function with personalized physical therapy designed to relieve pain and improve movement.',
-    highlights: ['Rotator cuff & frozen shoulder', 'Hands-on manual therapy', 'Post-surgical recovery'],
+    lead: "Does your shoulder hurt when you reach overhead, lift something or sleep on your side? We regularly treat rotator cuff injuries, shoulder impingement, frozen shoulder and other common causes of shoulder pain. Our clinical leadership brings extensive professional baseball rehabilitation experience to the treatment of throwing and overhead athletes.",
+    highlights: ["Rotator cuff tendinopathy or tears", "Shoulder impingement or bursitis", "Frozen shoulder", "Labral tears and instability", "Biceps tendinopathy", "Shoulder arthritis"],
     overview: {
       title: 'Comprehensive Shoulder Physical Therapy',
       paras: [
         'Shoulder pain can make everyday activities such as reaching overhead, lifting objects, getting dressed, or participating in sports difficult and uncomfortable. Whether your symptoms are caused by a rotator cuff injury, tendonitis, frozen shoulder, arthritis, instability, or a sports-related injury, our personalized shoulder physical therapy programs are designed to reduce pain, restore mobility, and improve overall shoulder function. We focus on treating the root cause of your condition to support lasting recovery.',
         'Our experienced doctors of physical therapy use evidence-based techniques, including therapeutic exercises, manual therapy, stretching, strengthening, posture correction, and movement retraining. Every treatment plan is tailored to your condition and recovery goals, helping you regain strength, improve flexibility, and return to your daily activities with greater confidence.',
-        'We use force plates to test shoulder stability and strength, and shockwave therapy and laser therapy are extremely effective options for many stubborn shoulder tendon problems.',
+        'We use force plates to test shoulder stability and strength, and shockwave therapy and laser therapy may be considered for selected shoulder conditions as an adjunct to rehabilitation.',
       ],
     },
     assessTitle: 'What we look at',
@@ -27,7 +27,7 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
       { label: 'Joint stability', text: 'Whether the shoulder feels loose, tight or unsteady.' },
       { label: 'Daily movement', text: 'The reaching, lifting and sports moves that cause pain.' },
       { label: 'Force plate testing', text: 'Measures shoulder stability and pushing strength so we can see deficits that are hard to feel.' },
-      { label: 'Shockwave & laser', text: 'Extremely effective for tendon problems such as rotator cuff tendinopathy and calcific tendinitis.' },
+      { label: 'Shockwave & laser', text: 'May be considered for selected conditions, such as rotator cuff tendinopathy, as an adjunct to rehabilitation.' },
     ],
     guidance: {
       title: 'Personalized Rehabilitation for Lasting Shoulder Health',
@@ -50,11 +50,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'elbow-pain': {
     slug: 'elbow-pain',
-    title: 'Elbow Pain',
+    title: "Elbow Pain & Injury Physical Therapy",
     metaDescription: 'Elbow pain treatment in San Diego: physical therapy for tennis elbow, overuse and grip problems that restores strength and arm function. Water & Sports Physical Therapy.',
     eyebrow: 'Arm strength & function',
-    lead: 'Reduce elbow pain, restore strength and mobility, and improve arm function through personalized physical therapy tailored to your needs.',
-    highlights: ['Whole-arm evaluation', 'Grip & forearm strength', 'Home exercise program'],
+    lead: "Elbow pain that won’t go away can make gripping, lifting, working out or playing sports frustrating. Whether you’re dealing with tennis elbow, golfer’s elbow or nerve-related pain, our physical therapists regularly treat these conditions. Our clinical leadership also has extensive professional baseball experience, including throwing injuries, UCL injuries and rehabilitation following Tommy John surgery.",
+    highlights: ["Tennis elbow (lateral epicondylitis)", "Golfer’s elbow (medial epicondylitis)", "UCL throwing injuries", "Cubital tunnel syndrome", "Tommy John surgery rehabilitation"],
     overview: {
       title: 'Understanding and Treating Elbow Pain',
       paras: [
@@ -92,11 +92,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'wrist-hand-pain': {
     slug: 'wrist-hand-pain',
-    title: 'Wrist/Hand Pain',
+    title: "Wrist & Hand Pain Physical Therapy",
     metaDescription: 'Wrist and hand pain treatment in San Diego: physical therapy to restore grip strength, mobility and comfortable daily function. Water & Sports Physical Therapy.',
     eyebrow: 'Grip, strength & mobility',
-    lead: 'Relieve wrist and hand pain, restore strength and mobility, and improve your ability to perform daily activities comfortably and confidently.',
-    highlights: ['Grip strength training', 'Repetitive-strain care', 'Everyday hand function'],
+    lead: "Wrist pain, hand weakness or numb fingers can make typing, gripping and everyday tasks difficult. We treat common wrist and hand conditions and help you rebuild strength, mobility and comfortable use of your hand.",
+    highlights: ["Carpal tunnel syndrome", "De Quervain’s tenosynovitis", "Wrist tendinopathy", "Wrist sprains", "Thumb or hand arthritis"],
     overview: {
       title: 'Understanding and Treating Wrist and Hand Pain',
       paras: [
@@ -134,11 +134,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'hip-pain-physical-therapy': {
     slug: 'hip-pain-physical-therapy',
-    title: 'Hip Pain Physical Therapy',
+    title: "Hip Pain Physical Therapy",
     metaDescription: 'Hip pain physical therapy in San Diego: treatment for arthritis, labral tears, bursitis, FAI and hip replacement recovery. Water & Sports Physical Therapy.',
     eyebrow: 'Mobility & strength',
-    lead: 'Relieve joint pain, restore hip mobility, and rebuild strength with personalized physical therapy tailored to your active lifestyle and recovery goals.',
-    highlights: ['Arthritis, labral tears & FAI', 'Hip replacement recovery', 'One-on-one care'],
+    lead: "Does your hip hurt when you walk, sit or sleep on your side? We treat common causes of hip and groin pain, from bursitis and tendon problems to arthritis and hip impingement. Your treatment is tailored to help you move more comfortably and return to the activities you enjoy.",
+    highlights: ["Lateral hip pain (gluteal tendinopathy or bursitis)", "Hip arthritis", "Hip impingement (FAI)", "Hip labral tears", "Hip flexor and groin strains"],
     overview: {
       title: 'Comprehensive Hip Pain Physical Therapy for Long-Term Mobility',
       paras: [
@@ -176,11 +176,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'ankle-pain-physical-therapy': {
     slug: 'ankle-pain-physical-therapy',
-    title: 'Ankle Pain Physical Therapy',
+    title: "Ankle Pain Physical Therapy",
     metaDescription: 'Ankle pain physical therapy in San Diego: treatment for sprains, Achilles tendonitis, instability and post-surgical recovery. Water & Sports Physical Therapy.',
     eyebrow: 'Stability & re-injury prevention',
-    lead: 'Restore mobility, build joint stability, and step back into your active lifestyle with personalized ankle rehabilitation tailored to your recovery goals.',
-    highlights: ['Sprains & Achilles care', 'Balance & stability training', 'Prevents re-injury'],
+    lead: "If your ankle still hurts after a sprain, keeps rolling or feels stiff when you walk or run, physical therapy can help. We treat ankle sprains, instability and tendon injuries with individualized strengthening, mobility and balance exercises.",
+    highlights: ["Lateral ankle sprains", "Chronic ankle instability", "Achilles tendinopathy", "High ankle sprains", "Ankle arthritis"],
     overview: {
       title: 'Targeted Ankle Rehabilitation to Relieve Pain and Rebuild Stability',
       paras: [
@@ -218,11 +218,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'foot-pain': {
     slug: 'foot-pain',
-    title: 'Foot Pain Treatment',
+    title: "Foot Pain Treatment",
     metaDescription: 'Foot pain treatment in San Diego: physical therapy for heel and arch pain, plus semi-custom orthotics heat-molded in your own shoes. Water & Sports Physical Therapy.',
     eyebrow: 'Comfortable, confident steps',
-    lead: 'Relieve foot pain and restore comfortable movement through personalized physical therapy focused on strength, mobility, balance, and proper mechanics.',
-    highlights: ['Heel & arch pain', 'Gait & balance training', 'Semi-custom orthotics'],
+    lead: "Do your first steps in the morning hurt, or does foot pain build as you stand or walk? We regularly treat plantar fasciitis, heel pain and other common foot conditions. We’ll assess your foot, ankle, strength and walking mechanics to guide treatment.",
+    highlights: ["Plantar fasciitis (heel pain)", "Posterior tibial tendon dysfunction", "Metatarsalgia", "Morton’s neuroma", "Foot arthritis"],
     overview: {
       title: 'Understanding and Treating Foot Pain',
       paras: [
@@ -268,11 +268,11 @@ export const JOINTS_PAGES: Record<string, ServicePage> = {
 
   'acl-rehabilitation': {
     slug: 'acl-rehabilitation',
-    title: 'ACL Rehabilitation',
+    title: "ACL Rehabilitation",
     metaDescription: 'ACL rehabilitation in San Diego: structured recovery after ACL injury or reconstruction, from early motion to return-to-sport testing. Water & Sports Physical Therapy.',
     eyebrow: 'Knee strength & stability',
-    lead: 'Personalized ACL rehabilitation programs focused on restoring knee strength, stability, mobility, and confidence for a safe return to daily activities and sports.',
-    highlights: ['Surgical & non-surgical', 'Phase-by-phase plan', 'Return-to-sport testing'],
+    lead: "An ACL injury can leave you wondering when you’ll be able to run, jump and play again. Whether you’re preparing for surgery, recovering from ACL reconstruction or pursuing nonsurgical care, we guide your recovery with progressive exercise and objective testing when appropriate.",
+    highlights: ["ACL tears", "ACL reconstruction", "ACL prehabilitation", "Nonoperative ACL rehab", "Return to cutting and pivoting sports"],
     overview: {
       title: 'Comprehensive ACL Rehabilitation for Lasting Recovery',
       paras: [

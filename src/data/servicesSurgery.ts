@@ -5,11 +5,11 @@ import { serviceImages } from './serviceImages';
 export const SURGERY_PAGES: Record<string, ServicePage> = {
   'post-surgical-rehabilitation': {
     slug: 'post-surgical-rehabilitation',
-    title: 'Post-Surgical Rehabilitation',
+    title: "Post-Surgical Rehabilitation",
     metaDescription: 'Post-surgical rehabilitation in San Diego: guided recovery after joint replacement, ligament and tendon repair and other orthopedic surgery. Water & Sports Physical Therapy.',
     eyebrow: 'Safe, structured recovery',
-    lead: 'Recover safely after surgery with personalized rehabilitation focused on restoring strength, mobility, and everyday function.',
-    highlights: ['Follows your surgeon’s protocol', 'Swelling & scar care', 'Strength & mobility'],
+    lead: "Recovering from surgery can feel overwhelming. Whether you’ve had a knee or hip replacement, rotator cuff repair, ACL reconstruction or Tommy John surgery, we’ll guide your recovery one step at a time, following your surgeon’s restrictions and tracking your progress. Our clinical leadership has extensive professional baseball rehabilitation experience.",
+    highlights: ["Total knee replacement", "Total hip replacement", "Rotator cuff repair", "ACL reconstruction or meniscus repair", "Tommy John surgery", "Spine surgery"],
     overview: {
       title: 'Expert Post-Surgical Rehabilitation for a Stronger Recovery',
       paras: [
@@ -47,11 +47,11 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
 
   'neuropathy-physical-therapy': {
     slug: 'neuropathy-physical-therapy',
-    title: 'Neuropathy Physical Therapy',
+    title: "Neuropathy Physical Therapy",
     metaDescription: 'Neuropathy physical therapy in San Diego: relieve nerve pain, tingling and numbness and improve balance with non-invasive care. Water & Sports Physical Therapy.',
     eyebrow: 'Nerve pain, balance & function',
-    lead: 'Relieve nerve pain, reduce tingling and numbness, and restore functional mobility with personalized physical therapy tailored to your active recovery goals.',
-    highlights: ['Non-invasive care', 'Balance & fall prevention', 'Home self-management plan'],
+    lead: "Burning, tingling, numbness or weakness in your feet or hands can affect your balance and daily life. Physical therapy may help improve strength, walking and balance while working alongside your medical team to address the underlying cause.",
+    highlights: ["Diabetic peripheral neuropathy", "Chemotherapy-related neuropathy", "Peripheral nerve compression", "Post-surgical nerve symptoms", "Numb feet and balance difficulty"],
     overview: {
       title: 'Targeted Neuropathy Physical Therapy for Lasting Symptom Relief',
       paras: [
@@ -89,11 +89,11 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
 
   'balance-training': {
     slug: 'balance-training',
-    title: 'Balance Training',
+    title: "Balance Training",
     metaDescription: 'Balance training in San Diego: personalized physical therapy to improve stability, coordination and confidence and reduce falls. Water & Sports Physical Therapy.',
     eyebrow: 'Stability & fall prevention',
-    lead: 'Improve stability, coordination, and confidence with personalized balance training designed to reduce falls and enhance everyday movement.',
-    highlights: ['Reduces fall risk', 'Coordination & posture', 'Home exercise plan'],
+    lead: "Balance therapy helps people who feel unsteady, have fallen or are recovering from injury or surgery. We assess strength, sensation, walking and balance and develop a progressive, safety-conscious program.",
+    highlights: ["Falls or fear of falling", "Age-related imbalance", "Peripheral neuropathy", "Post-surgical weakness", "Vestibular-related imbalance"],
     overview: {
       title: 'Enhance Stability and Confidence with Balance Training',
       paras: [
@@ -131,11 +131,11 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
 
   'gait-training': {
     slug: 'gait-training',
-    title: 'Gait Training',
+    title: "Gait Training",
     metaDescription: 'Gait training in San Diego: personalized physical therapy to improve walking, balance and coordination after injury, surgery or neurological changes. Water & Sports Physical Therapy.',
     eyebrow: 'Walking with confidence',
-    lead: 'Improve walking ability, balance, coordination, and movement efficiency through personalized gait training designed to support safer, more confident mobility.',
-    highlights: ['Walking pattern assessment', 'Balance & weight shifting', 'Safer everyday mobility'],
+    lead: "Gait training helps people improve walking ability after injury, surgery or functional decline. We assess step pattern, strength, balance and assistive-device needs and practice activities matched to your goals and safety.",
+    highlights: ["Walking difficulty after surgery", "Limp after injury", "Weakness or deconditioning", "Neuropathy-related gait changes", "Balance-related walking difficulty"],
     overview: {
       title: 'Improve Walking Mechanics and Mobility',
       paras: [
@@ -173,17 +173,17 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
 
   'vestibular-therapy': {
     slug: 'vestibular-therapy',
-    title: 'Vestibular Therapy',
+    title: "Vestibular Therapy",
     metaDescription: 'Vestibular therapy in San Diego: treatment for dizziness, BPPV, vestibular neuritis, concussion-related dizziness and balance problems. Water & Sports Physical Therapy.',
     eyebrow: 'Dizziness & balance relief',
-    lead: 'Improve balance, reduce dizziness, and restore confidence with personalized vestibular therapy designed for lasting relief.',
-    highlights: ['BPPV & inner ear care', 'Gaze stabilization', 'Concussion-related dizziness', 'Certified vestibular therapist'],
+    lead: "Dizziness, motion sensitivity or feeling unsteady can make everyday activities difficult. We assess your symptoms, eye movements and balance to determine whether vestibular rehabilitation is appropriate and create a treatment plan tailored to your needs.",
+    highlights: ["Vestibular hypofunction", "BPPV", "Vestibular neuritis recovery", "Motion sensitivity", "Concussion-related dizziness"],
     overview: {
       title: 'Specialized Vestibular Therapy for Balance and Dizziness',
       paras: [
         'Dizziness, vertigo, and balance problems can interfere with everyday activities, making it difficult to walk, work, drive, or enjoy an active lifestyle. Vestibular therapy is a specialized form of physical therapy that helps treat disorders affecting the inner ear and balance system. Whether your symptoms are caused by vertigo, vestibular neuritis, labyrinthitis, concussion, or age-related balance changes, our personalized treatment programs are designed to reduce symptoms and improve stability.',
         'Our doctors of physical therapy perform a comprehensive evaluation to determine the cause of your dizziness or balance concerns. Using evidence-based techniques such as balance training, gaze stabilization exercises, canalith repositioning maneuvers, and vestibular rehabilitation exercises, we create an individualized treatment plan that helps restore normal function and improve your quality of life.',
-        'Your care is led by a certified vestibular therapist with the highest level of vestibular training, who uses proven maneuvers and a personal exercise plan to treat dizziness and balance problems.',
+        'Your care is led by a certified vestibular therapist who uses appropriate maneuvers and a personal exercise plan to treat dizziness and balance problems.',
       ],
     },
     assessTitle: 'What we look at',
@@ -216,21 +216,21 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
 
   'vertigo-physical-therapy': {
     slug: 'vertigo-physical-therapy',
-    title: 'Vertigo Physical Therapy',
+    title: "Vertigo Physical Therapy",
     metaDescription: 'Vertigo physical therapy in San Diego: Epley maneuver, gaze stabilization and balance retraining to relieve dizziness and spinning. Water & Sports Physical Therapy.',
     eyebrow: 'Relief from spinning & dizziness',
-    lead: 'Restore balance, relieve dizziness, and regain your confidence with personalized vestibular rehabilitation tailored to your recovery goals.',
-    highlights: ['Epley & repositioning', 'Habituation training', 'Fall prevention'],
+    lead: "Does the room spin when you roll over in bed, look up or bend down? These symptoms can be caused by positional vertigo (BPPV). Our therapists assess your dizziness and use appropriate repositioning maneuvers and vestibular exercises when indicated, or refer you for medical evaluation.",
+    highlights: ["BPPV", "Positional spinning", "Vestibular hypofunction", "Motion-triggered dizziness", "Residual imbalance"],
     overview: {
       title: 'Targeted Vertigo Physical Therapy for Lasting Balance and Relief',
       paras: [
         'Vertigo is an unsettling condition that causes a false sense of spinning, severe dizziness, or lightheadedness, often triggered by simple head movements or positional changes. In many cases, these symptoms stem from an underlying issue in your inner ear, where sensors and tiny calcium crystals control your brain’s perception of gravity and motion. When these sensors are disrupted by pressure, inflammation, or displaced crystals, your brain struggles to process your surroundings, leading to balance loss, nausea, and an increased risk of dangerous falls.',
-        'At Water & Sports Physical Therapy, we focus on identifying the root cause of your vestibular dysfunction rather than just managing symptoms. Combining advanced vestibular rehabilitation with our board-certified expertise and low-impact aquatic therapy options, our evidence-based treatment plans help reset your balance system and restore comfortable, steady movement.',
+        'At Water & Sports Physical Therapy, we focus on identifying the root cause of your vestibular dysfunction rather than just managing symptoms. Combining advanced vestibular rehabilitation with our board-certified expertise and low-impact aquatic therapy options, our evidence-based treatment plans help improve your balance and restore comfortable, steady movement.',
       ],
     },
     assessTitle: 'What we look at',
     assess: [
-      { label: 'Eye movements', text: 'Eye signs that point to the inner ear as the source.' },
+      { label: 'Eye movements', text: 'Eye movement signs that can help show whether the inner ear is involved.' },
       { label: 'Head position', text: 'Positions and turns that trigger spinning.' },
       { label: 'Steady-state balance', text: 'How stable you are standing and walking.' },
       { label: 'Nausea & lightheadedness', text: 'Symptoms that come with motion or position changes.' },

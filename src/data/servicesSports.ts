@@ -6,11 +6,11 @@ const img = (slug: string, n: number) => `/images/services/${slug}-${n}.webp`;
 export const SPORTS_PAGES: Record<string, ServicePage> = {
   'performance-training': {
     slug: 'performance-training',
-    title: 'Performance Training',
+    title: "Performance Training",
     metaDescription: 'Performance training in San Diego: personalized strength, speed, agility and endurance programs that start with a movement assessment. Water & Sports Physical Therapy.',
     eyebrow: 'Strength, speed & endurance',
-    lead: 'Enhance strength, speed, agility, and endurance with personalized performance training designed to maximize athletic potential.',
-    highlights: ['Movement assessment first', 'Sport-specific programs', 'Built to prevent injury', 'Force plates & dynamometry'],
+    lead: "Build strength, power, speed and endurance with individualized training informed by movement assessment and objective testing. WSPT’s clinical leadership brings professional baseball rehabilitation experience to programs for athletes of all levels.",
+    highlights: ["Off-season strength", "Speed and agility", "Jump power", "Return to training", "Sport-specific conditioning"],
     overview: {
       title: 'Elevate Your Performance with Expert Training',
       paras: [
@@ -56,17 +56,17 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
 
   'return-to-sport-testing': {
     slug: 'return-to-sport-testing',
-    title: 'Return-to-Sport Testing',
+    title: "Return-to-Sport Testing",
     metaDescription: 'Return-to-sport testing in San Diego: objective strength, balance, hop and agility tests that show when you are ready to compete again. Water & Sports Physical Therapy.',
     eyebrow: 'Safe return to competition',
-    lead: 'Safely return to competition with comprehensive testing that measures strength, movement, balance, and sport-specific readiness.',
-    highlights: ['Objective test results', 'Strength, balance & agility', 'Lowers reinjury risk', 'Force plates & dynamometry', '3D infrared analysis'],
+    lead: "Returning to sport involves more than being pain-free. We use injury-appropriate tests of strength, movement, balance and sport-specific function to inform shared decisions about progression and identify remaining areas for training.",
+    highlights: ["ACL recovery", "Ankle instability", "Shoulder injury", "Muscle strain recovery", "Readiness after surgery"],
     overview: {
       title: 'Comprehensive Return-to-Sport Testing',
       paras: [
         'Returning to sports after an injury requires more than feeling pain-free—it requires confidence that your body is ready to perform safely. Our Return-to-Sport Testing program uses objective assessments to evaluate strength, balance, agility, mobility, endurance, and functional movement.',
-        'These tests help determine whether you are physically prepared to resume training and competition while reducing the risk of reinjury.',
-        'Our testing uses force plates to measure force production, jump height and left-to-right balance with lab-level accuracy. These objective numbers show when your body is truly ready to return, which lowers the chance of getting hurt again.',
+        'These tests help inform whether you are physically prepared to resume training and competition. No single test can guarantee a safe return.',
+        'Our testing uses force plates to measure force production, jump height and left-to-right balance with objective measurements. These objective numbers help inform when your body may be ready to return. No single measure guarantees a safe return, so results are always considered together with your exam and goals.',
         'Force dynamometry measures muscle strength precisely, and 3D infrared analysis shows how your joints move during sport-specific tasks. Together they give a much clearer picture than a stopwatch or a gut feeling.',
       ],
     },
@@ -108,11 +108,11 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
 
   'golf-rehabilitation': {
     slug: 'golf-rehabilitation',
-    title: 'Golf Rehabilitation',
+    title: "Golf Rehabilitation",
     metaDescription: 'Golf rehabilitation in San Diego: relieve back, shoulder, hip and elbow pain and improve your swing with personalized physical therapy. Water & Sports Physical Therapy.',
     eyebrow: 'Recover stronger, swing better',
-    lead: 'Recover from golf-related injuries and improve your swing with personalized rehabilitation focused on strength, mobility, and performance.',
-    highlights: ['Swing & movement assessment', 'Back, shoulder & hip care', 'Injury prevention', 'TPI-trained therapists', 'Force plate testing'],
+    lead: "Back, shoulder, elbow or hip pain shouldn’t keep you off the golf course. Our golf rehabilitation program assesses your movement, strength and swing-related limitations to help you return to playing comfortably. Where available, we use TPI assessments and objective testing.",
+    highlights: ["Golf-related low back pain", "Golfer’s elbow", "Shoulder pain", "Hip pain", "Wrist tendinopathy"],
     overview: {
       title: 'Personalized Therapy to Improve Your Game',
       paras: [
@@ -155,17 +155,17 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
 
   'pickleball-injury-rehabilitation': {
     slug: 'pickleball-injury-rehabilitation',
-    title: 'Pickleball Injury Rehabilitation',
+    title: "Pickleball Injury Rehabilitation",
     metaDescription: 'Pickleball injury rehabilitation in San Diego: treatment for tennis elbow, shoulder, wrist, knee and ankle injuries so you can get back on the court. Water & Sports Physical Therapy.',
     eyebrow: 'Back on the court, stronger',
-    lead: 'Recover from pickleball injuries with personalized rehabilitation that restores strength, mobility, and confidence for a safe return to play.',
-    highlights: ['Elbow, shoulder & wrist care', 'Knee & ankle recovery', 'Court-ready drills', 'Treats top PPA pros', 'Laser & shockwave'],
+    lead: "Does your elbow hurt when hitting a volley, or do your knees, feet or Achilles tendons feel sore after playing? We treat common pickleball injuries and help you rebuild the strength, mobility and footwork needed to return to the court.",
+    highlights: ["Tennis elbow", "Rotator cuff-related pain", "Achilles or calf strains", "Plantar fasciitis", "Knee pain", "Ankle sprains"],
     overview: {
       title: 'Return to the Court Stronger and More Confident',
       paras: [
         'Pickleball is one of the fastest-growing sports, but its quick starts, sudden stops, and repetitive movements can place significant stress on the shoulders, elbows, wrists, knees, hips, and ankles.',
         'Whether you’ve experienced a sprain, tendon injury, muscle strain, or overuse condition, our personalized pickleball injury rehabilitation program is designed to relieve pain, restore mobility, and rebuild the strength you need to play.',
-        'Water & Sports has treated some of the top PPA pros in the country. We use laser therapy and shockwave therapy, which have shown excellent results for plantar fasciitis and tennis elbow, two of the most common pickleball problems.',
+        'Water & Sports has treated some of the top PPA pros in the country. For stubborn problems such as plantar fasciitis and tennis elbow, laser therapy and shockwave therapy may be considered for selected conditions as an adjunct to rehabilitation.',
       ],
     },
     assessTitle: 'What we look at',
@@ -202,17 +202,18 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
 
   'shockwave-therapy': {
     slug: 'shockwave-therapy',
-    title: 'Shockwave Therapy',
+    clinics: ['coronado', 'mission-beach', 'utc', 'downtown', 'carmel-valley'],
+    title: "Shockwave Therapy",
     metaDescription: 'Shockwave therapy in San Diego: non-invasive acoustic wave treatment for plantar fasciitis, tendinopathy, tennis elbow and chronic pain. Water & Sports Physical Therapy.',
     eyebrow: 'Non-invasive pain relief',
-    lead: 'Promote natural healing and relieve chronic pain with non-invasive Shockwave Therapy tailored to your recovery needs.',
-    highlights: ['No surgery or injections', 'Sessions take minutes', 'Pairs with exercise therapy', '$65 per session, lowest in San Diego'],
+    lead: "Shockwave therapy may be considered for selected persistent tendon and heel conditions after clinical evaluation. We use it as an adjunct to an individualized exercise and loading plan when appropriate, with treatment type and dosage based on your diagnosis.",
+    highlights: ["Persistent plantar heel pain", "Achilles tendinopathy", "Lateral elbow tendinopathy", "Patellar tendinopathy", "Calcific rotator cuff tendinopathy"],
     overview: {
       title: 'Advanced Shockwave Therapy for Pain Relief',
       paras: [
         'Shockwave Therapy is a non-invasive treatment that uses high-energy acoustic waves to stimulate the body’s natural healing response. It is commonly used to treat chronic musculoskeletal conditions that have not responded well to rest, medication, or other conservative treatments.',
         'By increasing blood flow and encouraging tissue repair, Shockwave Therapy can help reduce pain, improve mobility, and accelerate recovery without surgery or injections.',
-        'We offer focused and radial shockwave at the best prices in San Diego: $65 per session, compared with about $250 elsewhere. We also offer high intensity laser and cold laser therapy to support healing.',
+        'We offer focused and radial shockwave for $65 per session. High intensity laser and cold laser therapy may also be used alongside it when appropriate.',
       ],
     },
     assessTitle: 'What shockwave therapy can treat',
