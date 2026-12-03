@@ -90,8 +90,10 @@ export const NAV: NavItem[] = [
 const tImg = (n: string) => `/images/services/${n}-1.webp`;
 export const TECH_SERVICES = [
   { key: 'backpain', title: 'Back Pain & Sciatica', href: '/back-pain-sciatica/', image: tImg('hip-pain-physical-therapy'), text: 'Exercise, hands-on care and aquatic therapy for back and leg pain.' },
+  { key: 'neckpain', title: 'Neck Pain', href: '/neck-pain/', image: tImg('shoulder-physical-therapy'), text: 'Care for neck stiffness, headaches and arm symptoms.' },
+  { key: 'aquatic', title: 'Aquatic Therapy', href: '/aquatic-therapy/', image: tImg('balance-training'), text: 'Low-impact, water-based rehabilitation.' },
   { key: 'kneepain', title: 'Knee Pain', href: '/knee-pain/', image: tImg('acl-rehabilitation'), text: 'Care for knee arthritis, meniscus injuries, runner’s knee and ligament injuries.' },
-  { key: 'infrared3d', title: '3D Infrared Analysis', href: '/3d-infrared-analysis/', image: tImg('running-analysis'), text: 'Free 3D movement analysis that shows exactly how you move, in real time.' },
+  { key: 'infrared3d', title: '3D Infrared Analysis', href: '/3d-infrared-analysis/', image: tImg('running-analysis'), text: '3D movement analysis that shows exactly how you move, in real time.' },
   { key: 'forceplate', title: 'Force Plate Testing', href: '/force-plate-testing/', image: tImg('return-to-sport-testing'), text: 'Objective strength, power and balance testing for rehab and return to sport.' },
   { key: 'bfr', title: 'Blood Flow Restriction Training', href: '/blood-flow-restriction/', image: tImg('performance-training'), text: 'Build strength with light loads after injury or surgery.' },
   { key: 'laser', title: 'Laser Therapy', href: '/laser-therapy/', image: tImg('shockwave-therapy'), text: 'High intensity and cold laser to reduce pain and support healing.' },

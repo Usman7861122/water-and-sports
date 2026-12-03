@@ -15,7 +15,7 @@ const STATS: { count?: number; label: string; fine?: string; icon: keyof typeof 
   { count: 8, label: 'San Diego clinics', icon: 'pin' },
   { label: 'Licensed therapists only', icon: 'shield' },
   { label: 'Official PT of the San Diego Padres', icon: 'star' },
-  { label: 'Free 3D movement analysis', icon: 'cube' },
+  { label: '3D movement analysis', icon: 'cube' },
 ];
 
 /** Counts up from 0 when it scrolls into view. */

@@ -49,7 +49,7 @@ export default function Technology({ video, poster, tools = TECH_TOOLS }: { vide
           <p className="eyebrow">Advanced technology</p>
           <h2 id="tech-title" className="h-section mt-5">See exactly how you move — in <em>3D.</em></h2>
           <p className="lead mt-6 max-w-xl">
-            Every patient can receive <strong className="font-semibold text-ink">free 3D imaging</strong> with our patented infrared analysis system, found only at Water &amp; Sports Physical Therapy.
+            {tools !== TECH_TOOLS ? <>Our <strong className="font-semibold text-ink">3D infrared analysis</strong> shows how you move, and we pair it with force plates and strength testing to guide your plan.</> : <>Every patient can receive <strong className="font-semibold text-ink">free 3D imaging</strong> with our patented infrared analysis system, found only at Water &amp; Sports Physical Therapy.</>}
           </p>
 
           {/* Tool switcher */}

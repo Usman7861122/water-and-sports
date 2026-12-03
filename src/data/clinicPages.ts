@@ -8,7 +8,7 @@ export type ClinicExtra = {
   faqs: { q: string; a: string }[];
 };
 
-const TRUSTED = "Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
+const TRUSTED = "Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and with Chicago White Sox consulting experience. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
 const CONDITIONS = ["Shockwave Therapy", "Running Analysis", "ACL Rehabilitation", "Return-to-Sport Testing", "Balance Training", "Vestibular Therapy", "Sports Physical Therapy", "Post-Surgical Rehabilitation", "Performance Training", "Back Pain Physical Therapy", "Pickleball Injury Rehabilitation", "Golf Rehabilitation", "Blood Flow Restriction Training", "Ankle Pain Physical Therapy", "Wrist/Hand Pain", "Foot Pain Treatment", "Neuropathy Physical Therapy", "Hip Pain Physical Therapy", "Vertigo Physical Therapy", "Posture Correction & Alignment", "Elbow Pain", "Gait Training"];
 
 export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
@@ -19,7 +19,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
       'We understand the demands of an active lifestyle. Our expert therapists utilize evidence-based treatments, including manual therapy, therapeutic exercise, and advanced modalities such as high intensity laser therapy to help you recover quickly and safely.',
       'Whether you are a competitive athlete, a weekend warrior, or simply looking to live pain-free, our personalized approach ensures that your treatment plan is tailored to your specific goals and needs.',
     ],
-    trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and current consultants for the Chicago White Sox. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
+    trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and with Chicago White Sox consulting experience. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
     conditions: ['Shockwave Therapy','Running Analysis','ACL Rehabilitation','Return-to-Sport Testing','Balance Training','Vestibular Therapy','Sports Physical Therapy','Post-Surgical Rehabilitation','Performance Training','Back Pain Physical Therapy','Pickleball Injury Rehabilitation','Golf Rehabilitation','Blood Flow Restriction Training','Ankle Pain Physical Therapy','Wrist/Hand Pain','Foot Pain Treatment','Neuropathy Physical Therapy','Hip Pain Physical Therapy','Vertigo Physical Therapy','Posture Correction & Alignment','Elbow Pain','Gait Training','High Intensity Laser Therapy'],
     specialists: ['dr-sidjonn-cj-regala-pt-dpt','dr-garrick-li-pt-dpt-cert-vrs','dr-salvatore-torry-fantano-pt-dpt','dr-jc-plantier-pt-dpt'],
     faqs: [
