@@ -68,7 +68,7 @@ export const media = {
   locations: {
     'carmel-valley': '/images/clinics/carmel-valley-card.webp',
     coronado: '/images/clinics/coronado-card.webp',
-    downtown: m('2026/06/downtown_2_z1j8jenmtl.webp'),
+    downtown: '/images/clinics/downtown-rooftop.webp',
     'pacific-beach': m('2026/08/PB-Location-reVis-31copy.jpg'),
     'mission-beach': '/images/clinics/mission-beach-card.webp',
     poway: '/images/clinics/poway-card.webp',
@@ -80,7 +80,7 @@ export const media = {
   gallery: {
     'carmel-valley': ['/images/clinics/carmel-valley-card.webp', '/images/clinics/carmel-valley-1.webp', '/images/clinics/carmel-valley-2.webp', '/images/clinics/carmel-valley-3.webp', '/images/clinics/carmel-valley-4.webp', '/images/clinics/carmel-valley-5.webp', '/images/clinics/carmel-valley-6.webp'],
     coronado: ['/images/clinics/coronado-card.webp', '/images/clinics/coronado-1.webp', '/images/clinics/coronado-2.webp', '/images/clinics/coronado-3.webp', '/images/clinics/coronado-4.webp', '/images/clinics/coronado-5.webp', '/images/clinics/coronado-6.webp', '/images/clinics/coronado-7.webp'],
-    downtown: [m('2026/06/downtown_clinic_1_236usav22q.webp'), m('2026/06/downtown_clinic_5_20xfdr9ycr.webp'), m('2026/06/downtown_clinic_8_cgwodiotf0.webp'), m('2026/06/downtown_pool_8_19_674_vtiet71rkt-scaled.webp'), m('2026/06/downtown_pool_8_19_17_oki4p81vfy.webp')],
+    downtown: ['/images/clinics/downtown-rooftop.webp', m('2026/06/downtown_clinic_1_236usav22q.webp'), m('2026/06/downtown_clinic_5_20xfdr9ycr.webp'), m('2026/06/downtown_clinic_8_cgwodiotf0.webp'), m('2026/06/downtown_pool_8_19_674_vtiet71rkt-scaled.webp'), m('2026/06/downtown_pool_8_19_17_oki4p81vfy.webp')],
     'pacific-beach': [m('2026/09/unnamed-1-scaled.jpg'), m('2026/09/unnamed.jpg'), m('2026/09/unnamed-2.jpg')],
     'mission-beach': ['/images/clinics/mission-beach-card.webp', '/images/real/mission-beach-treatment.webp', '/images/clinics/mission-beach-1.webp', '/images/clinics/mission-beach-2.webp', '/images/clinics/mission-beach-3.webp', '/images/clinics/mission-beach-4.webp', '/images/clinics/mission-beach-5.webp', '/images/clinics/mission-beach-6.webp'],
     poway: ['/images/clinics/poway-card.webp', '/images/clinics/poway-1.webp', '/images/clinics/poway-2.webp', '/images/clinics/poway-3.webp', '/images/clinics/poway-4.webp'],
