@@ -64,7 +64,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt", "dr-garrick-li-pt-dpt-cert-vrs"],
+    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt", "dr-jarrick-serdar-dpt"],
     faqs: [
       {
             "q": "Is it easy to get to the clinic via public transit?",
@@ -89,7 +89,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmear-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
+    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmehr-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
     faqs: [
       {
             "q": "Do you offer specialized sports performance programs?",
@@ -115,7 +115,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmear-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
+    specialists: ["dr-matthew-speciale-pt-dpt", "dr-ryan-schmehr-dpt", "micaela-fairchild-pta", "heaven-berg-pta-mfdc", "nicole-pino-pta", "dr-ryan-elston-pt-dpt"],
     faqs: [
       {
             "q": "Do you offer preventative physical therapy?",
