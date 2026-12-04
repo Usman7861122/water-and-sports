@@ -2,7 +2,8 @@
 import Reveal from '../islands/Reveal';
 import { POSTS } from '../../data/content';
 
-const [featured, ...rest] = POSTS;
+const { realOnly = false } = Astro.props;
+const [featured, ...rest] = realOnly ? POSTS.filter((p) => !p.sample) : POSTS;
 ---
 
 <section id="blog" class="section bg-sand">
@@ -16,7 +17,7 @@ const [featured, ...rest] = POSTS;
     </div>
 
     <div class="mt-14 grid gap-6 lg:grid-cols-12">
-      <Reveal client:visible className="lg:col-span-7">
+      <Reveal client:visible className={rest.length ? "lg:col-span-7" : "lg:col-span-12"}>
         <article class="group relative h-full overflow-hidden rounded-3xl bg-ink text-white">
           <img src={featured.image} alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105" />
           <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10" aria-hidden="true"></div>
@@ -31,7 +32,7 @@ const [featured, ...rest] = POSTS;
         </article>
       </Reveal>
 
-      <div class="grid gap-6 lg:col-span-5">
+      {rest.length > 0 && (<div class="grid gap-6 lg:col-span-5">
         {rest.map((p, i) => (
           <Reveal client:visible delay={0.1 * (i + 1)}>
             <article class="group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-[0_24px_50px_-30px_rgb(10_27_51/0.35)] sm:flex-row lg:flex-col xl:flex-row">
@@ -46,7 +47,7 @@ const [featured, ...rest] = POSTS;
             </article>
           </Reveal>
         ))}
-      </div>
+      </div>)}
     </div>
   </div>
 </section>

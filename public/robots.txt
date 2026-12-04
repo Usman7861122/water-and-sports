@@ -1,0 +1,7 @@
+# STAGING: block all crawlers. At launch replace with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://www.waterandsportspt.com/sitemap-index.xml
+# and remove the X-Robots-Tag header from vercel.json.
+User-agent: *
+Disallow: /

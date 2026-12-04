@@ -8,7 +8,7 @@ export type ClinicExtra = {
   faqs: { q: string; a: string }[];
 };
 
-const TRUSTED = "Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and with Chicago White Sox consulting experience. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
+const TRUSTED = "Trusted by professional athletes, past Official PTs of the San Diego Padres (2015–2016 seasons) and current Chicago White Sox consultants. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.";
 const CONDITIONS = ["Shockwave Therapy", "Running Analysis", "ACL Rehabilitation", "Return-to-Sport Testing", "Balance Training", "Vestibular Therapy", "Sports Physical Therapy", "Post-Surgical Rehabilitation", "Performance Training", "Back Pain Physical Therapy", "Pickleball Injury Rehabilitation", "Golf Rehabilitation", "Blood Flow Restriction Training", "Ankle Pain Physical Therapy", "Wrist/Hand Pain", "Foot Pain Treatment", "Neuropathy Physical Therapy", "Hip Pain Physical Therapy", "Vertigo Physical Therapy", "Posture Correction & Alignment", "Elbow Pain", "Gait Training"];
 
 export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
@@ -19,7 +19,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
       'We understand the demands of an active lifestyle. Our expert therapists utilize evidence-based treatments, including manual therapy, therapeutic exercise, and advanced modalities such as high intensity laser therapy to help you recover quickly and safely.',
       'Whether you are a competitive athlete, a weekend warrior, or simply looking to live pain-free, our personalized approach ensures that your treatment plan is tailored to your specific goals and needs.',
     ],
-    trusted: 'Trusted by professional athletes, former official physical therapists for the San Diego Padres (2015–2016 seasons), and with Chicago White Sox consulting experience. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
+    trusted: 'Trusted by professional athletes, past Official PTs of the San Diego Padres (2015–2016 seasons) and current Chicago White Sox consultants. We bring elite-level therapeutic strategies to ensure you receive the most advanced care available.',
     conditions: ['Shockwave Therapy','Running Analysis','ACL Rehabilitation','Return-to-Sport Testing','Balance Training','Vestibular Therapy','Sports Physical Therapy','Post-Surgical Rehabilitation','Performance Training','Back Pain Physical Therapy','Pickleball Injury Rehabilitation','Golf Rehabilitation','Blood Flow Restriction Training','Ankle Pain Physical Therapy','Wrist/Hand Pain','Foot Pain Treatment','Neuropathy Physical Therapy','Hip Pain Physical Therapy','Vertigo Physical Therapy','Posture Correction & Alignment','Elbow Pain','Gait Training','High Intensity Laser Therapy'],
     specialists: ['dr-sidjonn-cj-regala-pt-dpt','dr-garrick-li-pt-dpt-cert-vrs','dr-salvatore-torry-fantano-pt-dpt','dr-jc-plantier-pt-dpt'],
     faqs: [
@@ -31,6 +31,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
   coronado: {
     tagline: "Expert Physical Therapy in the Heart of Coronado.",
     about: [
+      "What sets our Coronado clinic apart is its Sports Performance Lab. Here we use advanced testing technology, such as force plates and 3D movement analysis, to measure how you move and guide your recovery and training.",
       "Located conveniently in Coronado, our state-of-the-art clinic provides comprehensive physical therapy and rehabilitation services to the island’s vibrant, active community. We understand that whether you’re enjoying the pristine beaches, participating in local sports, or managing a demanding career, staying pain-free and mobile is essential.",
       "Given our close proximity to the Naval Base, we have a deep appreciation for the unique physical demands placed on our military personnel. We proudly serve active-duty service members, veterans, and their families, ensuring they receive the high-caliber care required to maintain optimal readiness and recover swiftly from injuries.",
       "Our approach is strictly evidence-based and personalized. We focus on manual therapy, aquatic therapy, and advanced biomechanical assessments to not only treat symptoms but resolve the underlying cause of your pain. At our Coronado clinic, your recovery is our primary mission."
@@ -56,6 +57,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
   downtown: {
     tagline: "Accessible, Elite Recovery for the Urban Professional.",
     about: [
+      "Our Downtown clinic offers a rooftop treatment environment, including cabanas, so your care can happen in fresh air and open space high above the city.",
       "Located in the heart of the city, our Downtown San Diego clinic offers highly accessible, top-tier physical therapy designed for urban professionals, downtown residents, and local workers. We understand that your time is valuable, which is why we focus on efficient, highly effective treatment protocols.",
       "Extended clinic hours make it easy to schedule your rehabilitation before work, during your lunch break, or after your commute. Whether you are dealing with postural strain from long hours at a desk or recovering from an active weekend injury, our therapists provide solutions tailored to the fast-paced downtown lifestyle.",
       "We employ advanced manual therapy and functional strength training to get you back to your routine quickly. Our modern facility provides a welcoming, professional environment where healing is prioritized."
@@ -106,6 +108,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
   "mission-beach": {
     tagline: "Coastal Recovery for an Active Lifestyle.",
     about: [
+      "Our Mission Beach clinic offers aquatic therapy at The Plunge, bringing water-based rehabilitation to the beach community.",
       "Located steps from the ocean, our Mission Beach clinic caters to a wellness-focused population that loves the outdoors. From avid surfers to dedicated runners and cyclists, our community relies on us to keep them moving and performing at their peak.",
       "We embrace a holistic, proactive approach to physical therapy. Rather than merely treating an acute injury, our therapists assess your entire kinetic chain to identify vulnerabilities and build sustainable strength. We are experts in treating overuse injuries, post-surgical rehabilitation, and providing preventative care.",
       "Equipped with modern rehabilitative technologies, the Mission Beach location provides a tranquil, healing environment. Let us help you overcome pain and return to the active lifestyle you love."
@@ -181,6 +184,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
   utc: {
     tagline: "Comprehensive Rehabilitation in the UTC Area.",
     about: [
+      "Our UTC clinic is a large rehabilitation facility with a 10,000 square foot private, state-of-the-art gym, advanced technology and aquatic therapy, all under one roof.",
       "Conveniently located in the University Town Center area, our clinic provides exceptional physical therapy services to professionals, students, and residents of the surrounding communities.",
       "We specialize in treating a wide range of musculoskeletal conditions, utilizing advanced manual therapy techniques and customized exercise programs to restore function and alleviate pain.",
       "Our dedicated team of therapists is committed to helping you achieve your rehabilitation goals in a supportive and encouraging environment."

@@ -124,12 +124,14 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
         </AnimatePresence>
       </div>
 
-      {/* Mobile drawer */}
+
+    </header>
+    {/* Mobile drawer: rendered outside <header> because the header's backdrop-filter would otherwise trap this fixed element and collapse it to zero height (iOS Safari). */}
       <AnimatePresence>
         {mobile && (
           <motion.div
             id="mobile-menu"
-            className="fixed inset-x-0 bottom-0 top-[4.5rem] overflow-y-auto bg-paper lg:hidden"
+            className="fixed inset-x-0 bottom-0 top-[4.5rem] z-40 overflow-y-auto overscroll-contain bg-paper lg:hidden"
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
@@ -175,7 +177,6 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
     </>
   );
 }

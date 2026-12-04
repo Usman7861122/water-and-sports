@@ -121,7 +121,7 @@ export const HOME2 = {
     title: 'Built for athletes, back to the game.',
     text: 'From weekend runners to professional ballplayers, athletes come to Water & Sports to recover faster and return stronger. Watch how our clinicians combine hands-on care, water-based training and sport-specific testing to get you back to the field with confidence.',
     points: [
-      { title: 'Hands-on care', text: 'One-on-one treatment from a doctor of physical therapy, with no aides or techs handling your care.' },
+      { title: 'Hands-on care', text: 'One-on-one treatment from licensed physical therapy professionals, never unlicensed aides or technicians.' },
       { title: 'Water-based training', text: 'Deep-water and pool programs that load the body gently, so you can keep moving while you heal.' },
       { title: 'Return-to-sport testing', text: 'Clear, measured goals using 3D movement analysis, so you know when you are truly ready.' },
     ],

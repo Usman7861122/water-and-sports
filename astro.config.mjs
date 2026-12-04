@@ -1,10 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
+import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  integrations: [react()],
+  site: 'https://www.waterandsportspt.com',
+  integrations: [react(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
     // Same-origin image proxy for local dev (Vercel uses the rewrite in vercel.json).

@@ -14,7 +14,7 @@ const ICONS: Record<string, ReactNode> = {
 const STATS: { count?: number; label: string; fine?: string; icon: keyof typeof ICONS }[] = [
   { count: 8, label: 'San Diego clinics', icon: 'pin' },
   { label: 'Licensed therapists only', icon: 'shield' },
-  { label: 'Official PT of the San Diego Padres', icon: 'star' },
+  { label: 'Past Official PTs of the San Diego Padres', icon: 'star' },
   { label: '3D movement analysis', icon: 'cube' },
 ];
 
@@ -23,12 +23,13 @@ function CountUp({ to }: { to: number }) {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: '-40px' });
-  const [n, setN] = useState(reduce ? to : 0);
+  const [n, setN] = useState(to);
   useEffect(() => {
     if (reduce) { setN(to); return; }
     if (!inView) return;
-    const c = animate(0, to, { duration: 1.6, delay: 0.2, ease: EASE, onUpdate: (v) => setN(Math.round(v)) });
-    return () => c.stop();
+    setN(0);
+    const c = animate(0, to, { duration: 1.6, delay: 0.2, ease: EASE, onUpdate: (v) => setN(Math.round(v)), onComplete: () => setN(to) });
+    return () => { c.stop(); setN(to); };
   }, [to, reduce, inView]);
   return <span ref={ref}>{n}</span>;
 }

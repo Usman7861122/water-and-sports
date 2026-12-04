@@ -4,6 +4,7 @@ import Reveal from '../../components/islands/Reveal';
 import ClinicGallery from '../../components/islands/ClinicGallery';
 import VideoPlaylist from '../../components/islands/VideoPlaylist';
 import CtaBand from '../../components/sections/CtaBand.astro';
+import { SERVICE_PAGES } from '../../data/services';
 import { BOOK_URL, CLINICS, FAX, PHONE_HREF, SERVICES_ALL } from '../../data/content';
 import { CLINIC_AREAS, CLINIC_EXTRA } from '../../data/clinicPages';
 import { ALL_STAFF } from '../../data/team';
@@ -17,7 +18,8 @@ const { clinic } = Astro.props as { clinic: Clinic };
 const extra = CLINIC_EXTRA[clinic.slug];
 const about = extra?.about ?? [clinic.blurb];
 const gallery = clinic.gallery;
-const conditions = (extra?.conditions ?? SERVICES_ALL.map((s) => s.title)).map((title) => ({ title, href: SERVICES_ALL.find((s) => s.title === title)?.href }));
+const shockwaveClinics = SERVICE_PAGES['shockwave-therapy'].clinics ?? [];
+const conditions = (extra?.conditions ?? SERVICES_ALL.map((s) => s.title)).filter((t) => t !== 'Shockwave Therapy' || shockwaveClinics.includes(clinic.slug)).map((title) => ({ title, href: SERVICES_ALL.find((s) => s.title === title)?.href }));
 const specialists = extra
   ? extra.specialists.map((s) => ALL_STAFF.find((m) => m.slug === s)).filter((m): m is NonNullable<typeof m> => Boolean(m))
   : ALL_STAFF.filter((m) => m.clinics.includes(clinic.slug));

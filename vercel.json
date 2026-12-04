@@ -1,5 +1,776 @@
 {
   "rewrites": [
-    { "source": "/media/:path*", "destination": "http://54.236.221.108/wp-content/uploads/:path*" }
+    {
+      "source": "/media/:path*",
+      "destination": "http://54.236.221.108/wp-content/uploads/:path*"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/back-pain-physical-therapy",
+      "destination": "/back-pain-sciatica/",
+      "permanent": true
+    },
+    {
+      "source": "/back-pain-physical-therapy/",
+      "destination": "/back-pain-sciatica/",
+      "permanent": true
+    },
+    {
+      "source": "/knee-pain-physical-therapy",
+      "destination": "/knee-pain/",
+      "permanent": true
+    },
+    {
+      "source": "/knee-pain-physical-therapy/",
+      "destination": "/knee-pain/",
+      "permanent": true
+    },
+    {
+      "source": "/sports-physical-therapy",
+      "destination": "/sports-performance/",
+      "permanent": true
+    },
+    {
+      "source": "/sports-physical-therapy/",
+      "destination": "/sports-performance/",
+      "permanent": true
+    },
+    {
+      "source": "/blood-flow-restriction-training",
+      "destination": "/blood-flow-restriction/",
+      "permanent": true
+    },
+    {
+      "source": "/blood-flow-restriction-training/",
+      "destination": "/blood-flow-restriction/",
+      "permanent": true
+    },
+    {
+      "source": "/posture",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/posture/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/treatment-techniques",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/treatment-techniques/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/spine-experts",
+      "destination": "/back-pain-sciatica/",
+      "permanent": true
+    },
+    {
+      "source": "/spine-experts/",
+      "destination": "/back-pain-sciatica/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/why-wspt/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/why-wspt/",
+      "permanent": true
+    },
+    {
+      "source": "/infrared-analysis",
+      "destination": "/3d-infrared-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/infrared-analysis/",
+      "destination": "/3d-infrared-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/request-an-appointment",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/request-an-appointment/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/free-complimentary-injury-analysis",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/free-complimentary-injury-analysis/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/employment",
+      "destination": "/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/employment/",
+      "destination": "/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/our-staff",
+      "destination": "/staff/",
+      "permanent": true
+    },
+    {
+      "source": "/our-staff/",
+      "destination": "/staff/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/faqs",
+      "destination": "/why-wspt/",
+      "permanent": true
+    },
+    {
+      "source": "/faqs/",
+      "destination": "/why-wspt/",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/products",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/products/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/news-media",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/news-media/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wspt-on-fox-news",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wspt-on-fox-news/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/featured-on-espn",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/featured-on-espn/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios",
+      "destination": "/staff/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/",
+      "destination": "/staff/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-sidjonn-cj-matthew-regala",
+      "destination": "/dr-sidjonn-cj-regala-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-sidjonn-cj-matthew-regala/",
+      "destination": "/dr-sidjonn-cj-regala-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/andrew-pitters-pta",
+      "destination": "/andrew-pitters-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/andrew-pitters-pta/",
+      "destination": "/andrew-pitters-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-garrick-li-pt-dpt",
+      "destination": "/dr-garrick-li-pt-dpt-cert-vrs/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-garrick-li-pt-dpt/",
+      "destination": "/dr-garrick-li-pt-dpt-cert-vrs/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/samantha-grendziak-pta",
+      "destination": "/samantha-grendziak-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/samantha-grendziak-pta/",
+      "destination": "/samantha-grendziak-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dayba-hansen",
+      "destination": "/dayna-hansen-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dayba-hansen/",
+      "destination": "/dayna-hansen-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/vanessa-jasso-pta",
+      "destination": "/vanessa-jasso-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/vanessa-jasso-pta/",
+      "destination": "/vanessa-jasso-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/micaela-fairchild",
+      "destination": "/micaela-fairchild-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/micaela-fairchild/",
+      "destination": "/micaela-fairchild-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-robert-avery-pt-dpt",
+      "destination": "/dr-robert-avery-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-robert-avery-pt-dpt/",
+      "destination": "/dr-robert-avery-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/ali-rios-pta",
+      "destination": "/ali-rios-pta-cfps/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/ali-rios-pta/",
+      "destination": "/ali-rios-pta-cfps/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/heaven-berg-pta",
+      "destination": "/heaven-berg-pta-mfdc/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/heaven-berg-pta/",
+      "destination": "/heaven-berg-pta-mfdc/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/nicole-pino-pta",
+      "destination": "/nicole-pino-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/nicole-pino-pta/",
+      "destination": "/nicole-pino-pta/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-matt-friedman-pt-dpt",
+      "destination": "/dr-matt-friedman-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-matt-friedman-pt-dpt/",
+      "destination": "/dr-matt-friedman-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/ling-sun-pt-dpt",
+      "destination": "/dr-ling-sun-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/ling-sun-pt-dpt/",
+      "destination": "/dr-ling-sun-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-david-evans-pt-dpt",
+      "destination": "/dr-david-evans-pt-dpt-ocs/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-david-evans-pt-dpt/",
+      "destination": "/dr-david-evans-pt-dpt-ocs/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/madeliene-horner",
+      "destination": "/dr-maddie-horner-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/madeliene-horner/",
+      "destination": "/dr-maddie-horner-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-matthew-speciale-pt-dpt",
+      "destination": "/dr-matthew-speciale-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-matthew-speciale-pt-dpt/",
+      "destination": "/dr-matthew-speciale-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-salvatore-torry-fantano-pt-dpt",
+      "destination": "/dr-salvatore-torry-fantano-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-salvatore-torry-fantano-pt-dpt/",
+      "destination": "/dr-salvatore-torry-fantano-pt-dpt/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-kahl-goldfarb",
+      "destination": "/dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs/",
+      "permanent": true
+    },
+    {
+      "source": "/staff-bios/dr-kahl-goldfarb/",
+      "destination": "/dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy-to-improve-your-golf-game",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy-to-improve-your-golf-game/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/get-back-into-balance",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/get-back-into-balance/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/the-insurance-game",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/the-insurance-game/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/strength-training-for-seniors",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/strength-training-for-seniors/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/youth-baseball-softball-and-t-ball-what-parents-need-to-know",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/youth-baseball-softball-and-t-ball-what-parents-need-to-know/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-can-prevent-unnecessary-surgery",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-can-prevent-unnecessary-surgery/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy-for-dizziness",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-therapy-for-dizziness/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/do-you-know-your-movement-vital-signs",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/do-you-know-your-movement-vital-signs/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/osteoporosis-and-physical-therapy",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/osteoporosis-and-physical-therapy/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/how-much-physical-activity-do-older-adults-need",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/how-much-physical-activity-do-older-adults-need/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/are-you-a-passive-patient-or-an-active-consumer-of-healthcare",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/are-you-a-passive-patient-or-an-active-consumer-of-healthcare/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/one-annual-health-checkup-thats-probably-missing-from-your-calendar-physical-therapy",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/one-annual-health-checkup-thats-probably-missing-from-your-calendar-physical-therapy/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/whats-a-movement-diagnosis",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/whats-a-movement-diagnosis/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/80-of-americans-experience-back-pain-but-100-of-pts-know-how-to-prevent-it",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/80-of-americans-experience-back-pain-but-100-of-pts-know-how-to-prevent-it/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/avoid-the-pain-of-travel",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/avoid-the-pain-of-travel/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/all-star-chris-young-making-another-comeback",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/all-star-chris-young-making-another-comeback/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/how-much-physical-activity-do-kids-need",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/how-much-physical-activity-do-kids-need/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/one-annual-health-checkup-thats-probably-missing-from-your-calendar-physical-therapy-2",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/one-annual-health-checkup-thats-probably-missing-from-your-calendar-physical-therapy-2/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/telehealth-may-be-an-option-during-covid-19-pandemic",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/telehealth-may-be-an-option-during-covid-19-pandemic/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/your-smart-phone-could-be-rapidly-aging-your-spine",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/your-smart-phone-could-be-rapidly-aging-your-spine/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/whats-a-movement-diagnosis-2",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/whats-a-movement-diagnosis-2/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/fitness-with-a-side-of-dysfunction",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/fitness-with-a-side-of-dysfunction/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wednesday-water-drop-wonders",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wednesday-water-drop-wonders/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/telehealth-is-an-option-during-covid-19-pandemic",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/telehealth-is-an-option-during-covid-19-pandemic/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/staying-active-while-aging",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/staying-active-while-aging/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-can-prevent-unnecessary-surgery-2",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/pt-can-prevent-unnecessary-surgery-2/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/80-of-americans-experience-low-back-pain-but-100-of-pts-know-how-to-prevent-it-and-treat-it",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/80-of-americans-experience-low-back-pain-but-100-of-pts-know-how-to-prevent-it-and-treat-it/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/sciatica-versus-disk-herniations-whats-the-difference-and-how-are-they-treated",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/sciatica-versus-disk-herniations-whats-the-difference-and-how-are-they-treated/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/when-the-weather-gets-cold-dont-forget-to-warm-up",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/when-the-weather-gets-cold-dont-forget-to-warm-up/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/finally-some-good-news-about-back-pain",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/finally-some-good-news-about-back-pain/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/regional-interdependence-advanced-treatment",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/regional-interdependence-advanced-treatment/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/forms/:path+",
+      "destination": "/forms/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }

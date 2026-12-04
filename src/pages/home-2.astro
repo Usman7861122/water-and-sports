@@ -9,6 +9,8 @@ import Locations from '../components/islands/Locations';
 import Technology from '../components/islands/Technology';
 import Athletes from '../components/islands/Athletes';
 import Staff from '../components/sections/Staff.astro';
+import AquaticSection from '../components/islands/AquaticSection';
+import ReviewsAwards from '../components/sections/ReviewsAwards.astro';
 import Blog from '../components/sections/Blog.astro';
 import Contact from '../components/sections/Contact.astro';
 import VideoPlaylist from '../components/islands/VideoPlaylist';
@@ -22,6 +24,8 @@ const feat = HOME2.feature;
 <BaseLayout noindex>
   <Hero client:load />
   <About />
+  <AquaticSection client:visible src={videoUrl('misc/plunge-1.mp4')} poster="/images/videos/plunge-1.webp" />
+  <ReviewsAwards />
   <VideoPlaylist client:visible />
   <Services client:visible />
   <Staff />
@@ -30,6 +34,6 @@ const feat = HOME2.feature;
   <Locations client:visible />
   <Technology client:visible tools={TECH_TOOLS_2} video={videoUrl(tech.path)} poster={tech.poster} />
   <Athletes client:visible padresNote />
-  <Blog />
+  <Blog realOnly />
   <Contact />
 </BaseLayout>

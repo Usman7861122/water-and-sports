@@ -12,8 +12,7 @@ export const PHONE = '(858) 488-3597';
 export const FAX = '858-724-1747';
 export const PHONE_HREF = 'tel:+18584883597';
 export const BOOK_URL = 'https://patients.waterandsportspt.com/wspt-request-an-appointment/sign-up';
-// NOTE: copied exactly from the dev site contact page — check the spelling ("waterandportspt") before launch.
-export const EMAIL = 'info@waterandportspt.com';
+export const EMAIL = 'info@waterandsportspt.com';
 
 // Most clinics: Mon–Fri 7–6, closed weekends. Downtown opens at 6 and closes at 7; Pacific Beach is open Saturday 8–1.
 export const HOURS = [
@@ -103,7 +102,7 @@ export const TECH_SERVICES = [
 
 /* All 24 services, in the same order as the dev site's Services page. */
 export const SERVICES_ALL = [
-  { key: 'shockwave', title: 'Shockwave Therapy', href: '/shockwave-therapy/', image: media.services.shockwave, text: 'Shockwave therapy uses acoustic waves to reduce pain, promote healing and accelerate tissue recovery.' },
+  { key: 'shockwave', title: 'Shockwave Therapy', href: '/shockwave-therapy/', image: media.services.shockwave, text: 'Focused and radial shockwave therapy for stubborn tendon and heel pain, offered at select clinics.' },
   { key: 'running', title: 'Running Analysis', href: '/running-analysis/', image: media.services.running, text: 'Running analysis evaluates your movement to improve performance, efficiency, and reduce injury risk.' },
   { key: 'acl', title: 'ACL Rehabilitation', href: '/acl-rehabilitation/', image: media.services.acl, text: 'ACL rehabilitation restores knee strength, stability, mobility, and confidence after injury or surgery.' },
   { key: 'returnToSport', title: 'Return-to-Sport Testing', href: '/return-to-sport-testing/', image: media.services.returnToSport, text: 'Return-to-sport testing measures strength, balance, and readiness for safe athletic performance.' },

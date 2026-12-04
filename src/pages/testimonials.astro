@@ -2,14 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Reveal from '../components/islands/Reveal';
 import PageHero from '../components/sections/PageHero.astro';
+import ReviewsAwards from '../components/sections/ReviewsAwards.astro';
 import CtaBand from '../components/sections/CtaBand.astro';
 import { BOOK_URL } from '../data/content';
 import { ALSO, FEATURED, MORE } from '../data/athletes';
 import { REAL } from '../data/real';
 const initials = (n: string) => n.replace(/[^A-Za-zÀ-ÿ. ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('');
-const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated' }, { n: 'Padres', l: 'Official Physical Therapist of the San Diego Padres (2015–2016 seasons). Chicago White Sox consulting experience.' }, { n: 'SFMA', l: 'Selective Functional Movement Assessment with sport-specific tests' }];
+const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated' }, { n: 'Padres', l: 'Past Official PTs of the San Diego Padres (2015–2016 seasons). Current Chicago White Sox consultants.' }, { n: 'SFMA', l: 'Selective Functional Movement Assessment with sport-specific tests' }];
 ---
-<BaseLayout solidHeader title="Athlete Testimonials | Water & Sports Physical Therapy San Diego" description="See the professional athletes trusted by Water & Sports Physical Therapy, the Official Physical Therapist of the San Diego Padres.">
+<BaseLayout solidHeader title="Athlete Testimonials | Water & Sports Physical Therapy San Diego" description="See the professional athletes trusted by Water & Sports Physical Therapy, past Official PTs of the San Diego Padres and current Chicago White Sox consultants.">
   <PageHero eyebrow="Testimonials">
     <Fragment slot="title">See what the <em>pros are saying.</em></Fragment>
     <Fragment slot="lead">Water &amp; Sports Physical Therapy is the premier rehabilitation and injury prevention provider for professional and amateur athletes in San Diego.</Fragment>
@@ -24,7 +25,7 @@ const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated
         <Reveal client:visible delay={0.08}><h2 id="pro-title" class="h-section mt-5">Care built for <em>high-level performance.</em></h2></Reveal>
       </div>
       <div class="grid gap-5 text-[1.04rem] leading-8 text-text lg:col-span-6">
-        <Reveal client:visible><p>As the Official Physical Therapist of the San Diego Padres (2015–2016 seasons) and with Chicago White Sox consulting experience, your doctor of physical therapy is well equipped to deal with the highly demanding and specialized treatment professional athletics require. We have helped hundreds of high-level high school, collegiate, and professional athletes across a multitude of sports rehabilitate following injury, prevent future injury, and reach their maximum athletic potential.</p></Reveal>
+        <Reveal client:visible><p>As past Official PTs of the San Diego Padres (2015–2016 seasons) and current Chicago White Sox consultants, your doctor of physical therapy is well equipped to deal with the highly demanding and specialized treatment professional athletics require. We have helped hundreds of high-level high school, collegiate, and professional athletes across a multitude of sports rehabilitate following injury, prevent future injury, and reach their maximum athletic potential.</p></Reveal>
         <Reveal client:visible delay={0.06}><p>The Selective Functional Movement Assessment with sport-specific tests provides a baseline of strengths, weaknesses, and possible injury risks throughout the entire body. Treatment then focuses on ensuring maximal health throughout the musculoskeletal and neurological systems, so the athlete is in the best possible position to avoid injury and maximize performance.</p></Reveal>
       </div>
     </div>
@@ -70,6 +71,8 @@ const stats = [{ n: '100s', l: 'of high school, college and pro athletes treated
       <p class="mt-8 max-w-3xl text-sm leading-6 text-muted">Athletes are listed as former or current patients and their names do not imply endorsement. Results vary from person to person.</p>
     </div>
   </section>
+
+  <ReviewsAwards />
 
   <CtaBand eyebrow="Testimonials" text="Whether you play in the big leagues or on weekends, you get the same expert care." secondary={{ label: 'Meet our team', href: '/staff/' }}>Get care the <em>pros trust.</em></CtaBand>
 </BaseLayout>

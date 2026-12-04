@@ -204,8 +204,8 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
     slug: 'shockwave-therapy',
     clinics: ['coronado', 'mission-beach', 'utc', 'downtown', 'carmel-valley'],
     title: "Shockwave Therapy",
-    metaDescription: 'Shockwave therapy in San Diego: non-invasive acoustic wave treatment for plantar fasciitis, tendinopathy, tennis elbow and chronic pain. Water & Sports Physical Therapy.',
-    eyebrow: 'Non-invasive pain relief',
+    metaDescription: 'Focused and radial shockwave therapy in San Diego: non-invasive acoustic wave treatment for plantar fasciitis, tendinopathy, tennis elbow and chronic pain. Water & Sports Physical Therapy.',
+    eyebrow: 'Focused and radial shockwave',
     lead: "Shockwave therapy may be considered for selected persistent tendon and heel conditions after clinical evaluation. We use it as an adjunct to an individualized exercise and loading plan when appropriate, with treatment type and dosage based on your diagnosis.",
     highlights: ["Persistent plantar heel pain", "Achilles tendinopathy", "Lateral elbow tendinopathy", "Patellar tendinopathy", "Calcific rotator cuff tendinopathy"],
     overview: {

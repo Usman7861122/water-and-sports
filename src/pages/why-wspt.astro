@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Reveal from '../components/islands/Reveal';
+import ReviewsAwards from '../components/sections/ReviewsAwards.astro';
 import CtaBand from '../components/sections/CtaBand.astro';
 import { BOOK_URL, CLINICS, PHONE, PHONE_HREF, WHY_STEPS, TECH_TOOLS, TECH_BENEFITS } from '../data/content';
 
@@ -11,13 +12,13 @@ const imgs = [
 ];
 const pillars = WHY_STEPS.slice(0, 4);
 const stats = [
-  { v: '91.4%', l: 'Patient satisfaction' },
-  { v: '6.2', l: 'Visits on average' },
-  { v: '83%', l: 'Reach their goals' },
-  { v: '4.8/5', l: 'Average rating' },
+  { v: '8', l: 'San Diego clinics' },
+  { v: '11', l: 'Clinical leaders' },
+  { v: '21', l: 'Doctors of physical therapy' },
+  { v: '0', l: 'Unlicensed aides or techs' },
 ];
 const apart = [
-  'One licensed therapist for your whole visit',
+  'Licensed therapists. No aides or techs.',
   'A plan written for your body, not a template',
   'Objective testing at the start and along the way',
   'Hands-on mentorship for every clinician, every week',
@@ -32,7 +33,7 @@ const icons: Record<string, string> = {
 };
 ---
 
-<BaseLayout solidHeader title="Why Choose Water & Sports Physical Therapy | San Diego" description="One licensed therapist for every visit, a plan built around you, advanced technology and clinicians who keep learning. See why San Diego chooses Water & Sports Physical Therapy.">
+<BaseLayout solidHeader title="Why Choose Water & Sports Physical Therapy | San Diego" description="Licensed therapists, no aides or techs, a plan built around you, advanced technology and clinicians who keep learning. See why San Diego chooses Water & Sports Physical Therapy.">
   <!-- Hero -->
   <section class="relative isolate overflow-hidden bg-mist/60 pb-16 pt-32 lg:pb-24 lg:pt-44">
     <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
@@ -44,10 +45,10 @@ const icons: Record<string, string> = {
         <Reveal client:load><a href="/" class="link-arrow text-sm"><span aria-hidden="true">←</span> Home</a></Reveal>
         <Reveal client:load delay={0.06}><p class="eyebrow mt-8">Why Water &amp; Sports</p></Reveal>
         <Reveal client:load delay={0.12}><h1 class="h-display mt-5">Care from a <em>real therapist,</em> start to finish.</h1></Reveal>
-        <Reveal client:load delay={0.2}><p class="lead mt-6 max-w-xl">No aides. No techs. No handoffs. From your first visit to your last, a licensed physical therapist treats you, using a plan built for your body and your goals.</p></Reveal>
+        <Reveal client:load delay={0.2}><p class="lead mt-6 max-w-xl">Your care is always provided by licensed physical therapy professionals—never unlicensed aides or technicians. A plan is built for your body and your goals.</p></Reveal>
         <Reveal client:load delay={0.26}>
           <ul role="list" class="creds mt-7">
-            {['Licensed therapists only', 'Personal treatment plans', 'Objective testing', 'Official PT of the San Diego Padres (2015–2016 seasons)', 'Chicago White Sox consulting experience'].map((h) => <li class="cred !normal-case !tracking-[0.04em]">{h}</li>)}
+            {['Licensed therapists only', 'Personal treatment plans', 'Objective testing', 'Past Official PTs of the San Diego Padres (2015–2016 seasons)', 'Current Chicago White Sox Consultants'].map((h) => <li class="cred !normal-case !tracking-[0.04em]">{h}</li>)}
           </ul>
         </Reveal>
         <Reveal client:load delay={0.32}>
@@ -98,10 +99,10 @@ const icons: Record<string, string> = {
     <div class="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-20">
       <div class="grid gap-6 lg:col-span-6">
         <Reveal client:visible><p class="eyebrow !text-sky">Our difference</p></Reveal>
-        <Reveal client:visible delay={0.08}><h2 id="noaides-title" class="h-section !text-white">No aides. No techs. <em class="!text-sky">Just your therapist.</em></h2></Reveal>
+        <Reveal client:visible delay={0.08}><h2 id="noaides-title" class="h-section !text-white">Licensed Therapists. <em class="!text-sky">No Aides or Techs.</em></h2></Reveal>
         <Reveal client:visible delay={0.14}>
           <div class="space-y-5 text-[1.05rem] leading-8 text-white/80">
-            <p>Many clinics hand parts of your visit to assistants. We do not. Your licensed therapist checks you, treats you, coaches your exercises and adjusts your plan, all in the same hour.</p>
+            <p>Many clinics hand parts of your visit to unlicensed aides or technicians. We do not. Your care is always provided by licensed physical therapy professionals who check you, treat you, coach your exercises and adjust your plan.</p>
             <p>That means faster answers, better coaching and care that changes as your body does.</p>
           </div>
         </Reveal>
@@ -166,7 +167,7 @@ const icons: Record<string, string> = {
   <section class="section bg-mist/50" aria-labelledby="apart-title">
     <div class="wrap">
       <Reveal client:visible><p class="eyebrow">What sets us apart</p></Reveal>
-      <Reveal client:visible delay={0.08}><h2 id="apart-title" class="h-section mt-5 max-w-2xl">Results you can <em>see and measure.</em></h2></Reveal>
+      <Reveal client:visible delay={0.08}><h2 id="apart-title" class="h-section mt-5 max-w-2xl">Care you can <em>count on.</em></h2></Reveal>
       <ul role="list" class="mt-12 grid grid-cols-2 gap-5 lg:grid-cols-4">
         {stats.map((s) => (
           <li class="rounded-2xl border border-ink/10 bg-paper p-6 text-center">
@@ -197,6 +198,8 @@ const icons: Record<string, string> = {
       </ul>
     </div>
   </section>
+
+  <ReviewsAwards />
 
   <CtaBand eyebrow="Start today" secondary={{ label: 'Find a clinic', href: '/locations/' }}>Feel the <em>difference.</em></CtaBand>
 </BaseLayout>

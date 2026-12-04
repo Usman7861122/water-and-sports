@@ -174,9 +174,9 @@ export default function Athletes({ padresNote = false }: { padresNote?: boolean 
           </div>
           <Reveal className="lg:col-span-5" delay={0.16}>
             <p className="lead">
-              As the Official Physical Therapist of the San Diego Padres, we’ve helped hundreds of high school, collegiate and professional athletes recover from injury, prevent the next one, and reach their full potential.
+              As past Official PTs of the San Diego Padres and current Chicago White Sox consultants, we’ve helped hundreds of high school, collegiate and professional athletes recover from injury, prevent the next one, and reach their full potential.
             </p>
-            {padresNote ? <p className="mt-3 text-xs leading-relaxed text-muted">Padres: 2015–2016 seasons. Chicago White Sox consulting experience.</p> : null}
+            {padresNote ? <p className="mt-3 text-xs leading-relaxed text-muted">Padres: 2015–2016 seasons.</p> : null}
           </Reveal>
         </div>
       </div>
