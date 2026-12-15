@@ -161,7 +161,7 @@ export const SURGERY_PAGES: Record<string, ServicePage> = {
       includesTitle: 'Your program may include',
       includes: ['Walking exercises', 'Balance training', 'Strengthening', 'Mobility work', 'Coordination exercises', 'Movement retraining', 'Mobility-aid guidance'],
     },
-    images: serviceImages('gait-training'),
+    images: [{ src: '/images/services/gait-training-wspt.webp', alt: 'A physical therapist guiding a patient through a step-over exercise' }, ...serviceImages('gait-training').slice(0, 2)],
     faqs: [
       { q: 'Who can benefit from gait training?', a: ['Gait training may benefit individuals who have difficulty walking because of weakness, balance problems, injuries, surgery, joint limitations, neurological conditions, or changes in movement patterns. It can also be useful for people who have become less active and need help rebuilding walking ability.', 'Your doctor of physical therapy evaluates your individual walking pattern and functional limitations before developing an appropriate treatment plan. Exercises and activities are then selected based on your mobility needs, safety, and personal goals.'] },
       { q: 'What happens during gait training?', a: ['During gait training, your therapist evaluates how you stand, shift your weight, take steps, maintain balance, and coordinate movement. The assessment helps identify areas that may be affecting your walking efficiency or safety.', 'Treatment may include walking practice, strengthening exercises, balance activities, coordination training, mobility exercises, and movement retraining. Your therapist can gradually increase the difficulty of activities as your strength, balance, and walking control improve.'] },

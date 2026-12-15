@@ -140,6 +140,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       includes: ['Manual therapy', 'Flexibility exercises', 'Strength training', 'Balance training', 'Golf-specific exercises', 'Warm-up routines', 'Force plate testing', 'Force dynamometry', 'Shockwave therapy'],
     },
     images: [
+      { src: '/images/services/golf-rehabilitation-wspt.webp', alt: 'A golfer swinging while a physical therapist watches in a bright clinic' },
       { src: img('golf-rehabilitation', 1), alt: 'A golfer at the top of the backswing on a sunny course' },
       { src: img('golf-rehabilitation', 2), alt: 'A physical therapist stretching a patient’s arm and shoulder' },
       { src: img('golf-rehabilitation', 3), alt: 'A golfer holding his finish after a swing' },
@@ -235,6 +236,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       includes: ['Shockwave sessions', 'Therapeutic exercise', 'Stretching', 'Strengthening', 'Manual therapy', 'Progress checks', 'Focused shockwave', 'Radial shockwave', 'High intensity laser', 'Cold laser'],
     },
     images: [
+      { src: '/images/services/shockwave-therapy-wspt.webp', alt: 'A physical therapist treating a patient’s lower leg with a shockwave device' },
       { src: img('shockwave-therapy', 1), alt: 'A therapist applying a shockwave applicator to a patient’s foot' },
       { src: img('shockwave-therapy', 2), alt: 'A shockwave device treating a patient’s ankle and lower leg' },
       { src: img('shockwave-therapy', 3), alt: 'A therapist using a shockwave applicator on a patient’s lower back' },

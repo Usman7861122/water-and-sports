@@ -346,6 +346,6 @@ export const MORE_PAGES: Record<string, ServicePage> = {
         ]
       }
     ],
-    images: serviceImages('balance-training')
+    images: [{ src: '/images/services/aquatic-poolside-coaching.webp', alt: 'A physical therapist coaching a patient at the pool’s edge at our Downtown clinic' }, { src: '/images/services/aquatic-split-water.webp', alt: 'A patient walking in the pool seen above and below the waterline' }]
   },
 };

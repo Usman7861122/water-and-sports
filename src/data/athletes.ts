@@ -10,6 +10,7 @@ export const FEATURED: Athlete[] = [
   { name: 'Alysia Montaño', honors: '2012 Olympian, 7 Time USA Champion' },
   { name: 'Heather Mitts', honors: '3× Olympic Gold Medalist' },
   { name: 'Troy Tulowitzki', honors: '5× All-Star, 2× Gold Glove Award, 2× Silver Slugger Award' },
+  { name: 'Jordan Love', honors: 'Green Bay Packers quarterback' },
   { name: 'Darren Sproles', honors: '3× Pro Bowl, AP Second-team All-Pro' },
   { name: 'Shawne Merriman', honors: '3× Pro Bowl, 3× All-Pro, AP NFL Defensive Rookie of the Year' },
   { name: 'Barry Zito', honors: '3× All-Star, World Series champion, AL Cy Young Award' },

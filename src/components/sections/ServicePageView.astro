@@ -27,7 +27,7 @@ const faqs = clinic
   : page.faqs;
 const offered = page.clinics ? CLINICS.filter((c) => page.clinics!.includes(c.slug)) : CLINICS;
 const related = SERVICES_ALL.filter((s) => s.href !== `/${page.slug}/`).slice(0, 3);
-const [heroImg, overviewImg, guideImg] = page.images;
+const [heroImg, overviewImg = heroImg, guideImg = heroImg] = page.images;
 ---
 
 <BaseLayout solidHeader title={clinic ? `${h1}, San Diego | Water & Sports Physical Therapy` : `${page.title} San Diego | Water & Sports Physical Therapy`} description={clinic ? `${h1}: ${page.metaDescription.replace(/^[^:]*: /, '')} Visit our ${clinic.name} clinic at ${clinic.address}.` : page.metaDescription}>

@@ -175,6 +175,7 @@ export const ATHLETES = [
   { name: 'Jake Peavy', file: 'Screenshot-2026-07-31-at-11.33.45-AM.png', honors: '2× World Series Champion · NL Cy Young Award' },
   { name: 'Heather Mitts', file: 'Screenshot-2026-07-31-at-12.41.41-PM.png', honors: '3× Olympic Gold Medalist' },
   { name: 'Alysia Montaño', file: 'Screenshot-2026-07-31-at-11.08.00-AM.png', honors: '2012 Olympian · 7× USA Champion' },
+  { name: 'Jordan Love', file: 'jordan-love-back-in-the-game.webp', honors: 'Green Bay Packers quarterback' },
   { name: 'Wil Myers', file: 'Screenshot-2026-07-31-at-10.56.09-AM.png', honors: 'All-Star · AL Rookie of the Year' },
 ];
 

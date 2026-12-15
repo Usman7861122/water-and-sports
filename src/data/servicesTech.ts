@@ -31,7 +31,7 @@ export const TECH_PAGES: Record<string, ServicePage> = {
     assessTitle: 'Where BFR helps',
     assess: [{ label: 'After surgery', text: 'Keeps muscle from wasting while heavy loading is still restricted.' }, { label: 'During injury recovery', text: 'Builds strength around a sore joint without stressing it.' }, { label: 'For athletes', text: 'Adds muscle and strength with less joint wear on top of regular training.' }, { label: 'For older adults', text: 'Builds strength with light loads that are easier on joints.' }],
     guidance: { title: 'Your plan', paras: ['Your doctor of physical therapy checks that BFR is right for you, sets your pressure and builds the exercises into your treatment plan.', 'Sessions are short and progress is tracked with objective strength testing.'], includesTitle: 'Your plan may include', includes: ['Pressure set with Bluetooth cuffs', 'Light-load strength exercises', 'Strength testing with dynamometry', 'Gradual return to normal training'] },
-    images: imagesOf('performance-training'),
+    images: [{ src: '/images/services/blood-flow-restriction-wspt.webp', alt: 'A patient doing a squat while a physical therapist coaches' }, ...imagesOf('return-to-sport-testing').slice(0, 2)],
     faqs: [{ q: 'What is blood flow restriction training?', a: ['It is a method that uses a cuff to partly limit blood flow during light exercise so that muscles get a strong training effect with low weights.'] }, { q: 'Is it safe?', a: ['When it is used by trained clinicians and screened for your health history, BFR is considered safe. Your therapist will review whether it is right for you.'] }, { q: 'Does it hurt?', a: ['You will feel the cuff snug and the muscle work hard, but it should not be painful.'] }],
   },
   'laser-therapy': {
