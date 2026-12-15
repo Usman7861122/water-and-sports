@@ -11,7 +11,7 @@ const { eyebrow = 'Ready when you are', text = 'Tell us what hurts, what you wan
 const weekdays = HOURS[0];
 ---
 
-<section class="on-blue relative isolate overflow-hidden bg-sky py-16 text-ink lg:py-24" aria-label="Book an appointment">
+<section class="on-blue relative isolate overflow-hidden bg-sky py-16 text-ink lg:py-24" aria-label="Request an appointment">
   <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
     <div class="absolute -left-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-white/20 blur-3xl"></div>
     <div class="absolute -bottom-40 right-0 h-[30rem] w-[30rem] rounded-full bg-brand/20 blur-3xl"></div>
@@ -24,9 +24,10 @@ const weekdays = HOURS[0];
       <Reveal client:visible delay={0.06}><h2 class="h-section max-w-2xl"><slot /></h2></Reveal>
       <Reveal client:visible delay={0.12}><p class="lead max-w-xl">{text}</p></Reveal>
       <Reveal client:visible delay={0.18} className="flex flex-wrap items-center gap-3">
-        <a href={BOOK_URL} class="btn btn-gold">Request Appointment</a>
+        <a href={BOOK_URL} class="btn btn-gold">Request an Appointment</a>
         <a href={secondary.href} class="btn btn-outline">{secondary.label}</a>
       </Reveal>
+      <Reveal client:visible delay={0.22}><p class="max-w-xl text-sm text-ink/75">Submitting a request does not confirm an appointment. Our team will contact you to confirm.</p></Reveal>
     </div>
 
     <Reveal client:visible delay={0.15} className="lg:col-span-5">

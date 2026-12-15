@@ -5,7 +5,7 @@ export const GOLDFARB = {
   slug: 'dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs',
   name: 'Dr. Kahl Goldfarb',
   creds: 'PT, DPT, OCS, OMT, CSCS',
-  role: 'Founder & CEO',
+  role: 'CEO and Owner',
   image: media.staff.goldfarb,
   tagline: 'Nationally recognized for advancing orthopedic rehabilitation, sports performance, biomechanics and movement science through clinical innovation, education and professional sports consulting.',
   stats: [
@@ -15,7 +15,7 @@ export const GOLDFARB = {
     { n: '4 yr', l: 'post-graduate doctoral residency' },
   ],
   specialties: [
-    'Founder & CEO',
+    'CEO and Owner',
     'Board-Certified Orthopaedic Clinical Specialist (Emeritus)',
     'Educator',
     'Speaker',
@@ -29,7 +29,7 @@ export const GOLDFARB = {
     {
       title: 'About Dr. Goldfarb',
       paras: [
-        'Dr. Kahl Goldfarb is the Founder and CEO of Water & Sports Physical Therapy, one of Southern California’s premier orthopedic and sports performance practices. For nearly three decades, he has dedicated his career to advancing orthopedic rehabilitation, movement science, injury prevention and human performance by combining hands-on clinical expertise with innovative technology and evidence-based care.',
+        'Dr. Kahl Goldfarb is the CEO and Owner of Water & Sports Physical Therapy, one of Southern California’s premier orthopedic and sports performance practices. For nearly three decades, he has dedicated his career to advancing orthopedic rehabilitation, movement science, injury prevention and human performance by combining hands-on clinical expertise with innovative technology and evidence-based care.',
         'After earning his physical therapy degree from the University of New England in 1997, Dr. Goldfarb completed a four-year post-graduate doctoral residency in Orthopaedics and Manual Therapy through the Ola Grimsby Institute, affiliated with the University of Utah and the Utah Board of Regents. He later earned Board Certification as an Orthopaedic Clinical Specialist (Emeritus), a distinction achieved by only a small percentage of physical therapists. He is also a Certified Strength and Conditioning Specialist (CSCS), an Orthopaedic Manual Therapist, and is certified in Functional Movement Screen (FMS) and Selective Functional Movement Assessment (SFMA). His advanced postgraduate education also includes Dynamic Neuromuscular Stabilization (DNS) and Postural Restoration Institute (PRI).',
       ],
     },
@@ -89,7 +89,7 @@ export const GOLDFARB = {
   highlights: [
     'Current Major League Baseball Consultant, Chicago White Sox',
     'Former Head Physical Therapist, San Diego Padres',
-    'Founder & CEO, Water & Sports Physical Therapy, Inc.',
+    'CEO and Owner, Water & Sports Physical Therapy, Inc.',
     'Board-Certified Orthopaedic Clinical Specialist (Emeritus)',
     'Post-graduate doctoral degree in Orthopaedics & Manual Therapy',
     'Certified Strength & Conditioning Specialist (CSCS)',

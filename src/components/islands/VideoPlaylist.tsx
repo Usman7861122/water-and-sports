@@ -132,6 +132,7 @@ export default function VideoPlaylist({ filter, place: only, eyebrow = 'Watch', 
                 <h3 className="mt-1 font-serif text-2xl text-ink md:text-3xl">{active.title}</h3>
                 {active.sub ? <p className="mt-1 text-muted">{active.sub}</p> : null}
               </div>
+              <a href="/testimonials/" className="link-arrow">Watch all testimonials <span aria-hidden="true">→</span></a>
             </div>
           </div>
 

@@ -38,7 +38,7 @@ export default function AquaticSection({ src, poster }: Props) {
             </ul>
           </Reveal>
           <Reveal delay={0.26}>
-            <p className="mt-6 text-sm text-muted">Featured at The Plunge in Mission Beach and at our UTC clinic. Availability varies by location, so please call to confirm.</p>
+            <p className="mt-6 text-sm text-muted">Aquatic therapy is used when it is right for you. It is not part of everyone’s care. Ask your therapist if it is a good fit, and call your clinic to ask about availability.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a href="/aquatic-therapy/" className="btn btn-ink">Explore aquatic therapy</a>
               <a href="/locations/mission-beach/" className="btn btn-outline">Visit Mission Beach</a>

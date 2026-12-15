@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import Reveal from './Reveal';
 
 
-type Props = { src: string; poster?: string; eyebrow?: string; title: string; text?: string; points?: { title: string; text: string }[] };
+type Props = { src: string; poster?: string; eyebrow?: string; title: string; text?: string; cta?: { href: string; label: string }; points?: { title: string; text: string }[] };
 
 /** One large, quiet feature video with a heading. Renders a placeholder frame until a video is set. */
-export default function VideoFeature({ src, poster, eyebrow = 'See it in action', title, text, points }: Props) {
+export default function VideoFeature({ src, poster, eyebrow = 'See it in action', title, text, cta, points }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [muted, setMuted] = useState(true);
   useEffect(() => {
@@ -24,6 +24,7 @@ export default function VideoFeature({ src, poster, eyebrow = 'See it in action'
           <Reveal><p className="eyebrow justify-center">{eyebrow}</p></Reveal>
           <Reveal delay={0.08}><h2 className="h-section mt-5">{title}</h2></Reveal>
           {text ? <Reveal delay={0.16}><p className="lead mt-5">{text}</p></Reveal> : null}
+          {cta ? <Reveal delay={0.2}><p className="mt-5"><a href={cta.href} className="link-arrow">{cta.label} <span aria-hidden="true">→</span></a></p></Reveal> : null}
         </div>
         <Reveal delay={0.1}>
           <div className="mx-auto mt-12 max-w-5xl pb-4 pr-4 md:mt-16 md:pb-5 md:pr-5">

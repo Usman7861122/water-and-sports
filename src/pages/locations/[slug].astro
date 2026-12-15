@@ -61,7 +61,7 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
           {area && (
             <p class="mt-6 flex max-w-xl items-start gap-3 border-t border-ink/10 pt-6 text-[0.98rem] leading-7 text-muted">
               <svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-              <span>Patients are welcome from across {area.places.join(', ')}, and the {area.region}.</span>
+              <span>Patients are welcome from across {area.places.join(', ')}, the {area.region} and beyond.</span>
             </p>
           )}
         </Reveal>
@@ -85,6 +85,25 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
       </div>
     </div>
   </section>
+
+  <!-- Gallery -->
+  <VideoPlaylist client:visible place={clinic.slug} eyebrow="Patient stories" title={`Hear from our ${clinic.name} patients.`} />
+
+  {gallery.length > 0 && (
+    <section class="section bg-paper" aria-labelledby="gal-title">
+      <div class="wrap">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <Reveal client:visible><p class="eyebrow">Take a look inside</p></Reveal>
+            <Reveal client:visible delay={0.08}><h2 id="gal-title" class="h-section mt-5">Clinic <em>gallery.</em></h2></Reveal>
+          </div>
+        </div>
+        <div class="mt-10">
+          <ClinicGallery client:visible images={gallery} name={clinic.name} />
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- About + trusted excellence -->
   <section class="section bg-paper" aria-labelledby="about-title">
@@ -129,25 +148,6 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
     </div>
   </section>
 
-  <!-- Gallery -->
-  <VideoPlaylist client:visible place={clinic.slug} eyebrow="Patient stories" title={`Hear from our ${clinic.name} patients.`} />
-
-  {gallery.length > 0 && (
-    <section class="section bg-paper" aria-labelledby="gal-title">
-      <div class="wrap">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <Reveal client:visible><p class="eyebrow">Take a look inside</p></Reveal>
-            <Reveal client:visible delay={0.08}><h2 id="gal-title" class="h-section mt-5">Clinic <em>gallery.</em></h2></Reveal>
-          </div>
-        </div>
-        <div class="mt-10">
-          <ClinicGallery client:visible images={gallery} name={clinic.name} />
-        </div>
-      </div>
-    </section>
-  )}
-
   <!-- Specialists -->
   {specialists.length > 0 && (
     <section class="section bg-mist/50" aria-labelledby="spec-title">
@@ -186,6 +186,7 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
         <div class="lg:col-span-4">
           <Reveal client:visible><p class="eyebrow">Good to know</p></Reveal>
           <Reveal client:visible delay={0.08}><h2 id="faq-title" class="h-section mt-5">Frequently asked <em>questions.</em></h2></Reveal>
+          <Reveal client:visible delay={0.14}><p class="mt-5"><a href="/faq/" class="link-arrow">General FAQ <span aria-hidden="true">→</span></a></p></Reveal>
         </div>
         <div class="grid content-start gap-3 lg:col-span-8">
           {faqs.map((f, i) => (
@@ -225,7 +226,8 @@ const initials = (n: string) => n.replace(/^Dr\.\s*/, '').replace(/[“”"]/g, 
               <dd class="mt-2 grid gap-1 text-[1.05rem] text-ink">{clinic.hours.map((h) => <span>{h}</span>)}</dd>
             </div>
           </dl>
-          <a href={BOOK_URL} class="btn btn-ink mt-9">Book Appointment</a>
+          <a href={BOOK_URL} class="btn btn-ink mt-9">Request an Appointment</a>
+          <p class="mt-3 text-sm text-muted">Submitting a request does not confirm an appointment.</p>
         </Reveal>
       </div>
       <Reveal client:visible delay={0.1} className="lg:col-span-7">

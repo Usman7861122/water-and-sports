@@ -30,9 +30,9 @@ const feat = HOME2.feature;
   <Services client:visible />
   <Staff />
   <WhyUs client:visible steps={WHY_STEPS_2} />
-  <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} points={feat.points} />
+  <VideoFeature client:visible src={videoUrl(feat.path)} poster={feat.poster} eyebrow={feat.eyebrow} title={feat.title} text={feat.text} cta={{ href: "/testimonials/", label: "See athlete stories" }} points={feat.points} />
   <Locations client:visible />
-  <Technology client:visible tools={TECH_TOOLS_2} video={videoUrl(tech.path)} poster={tech.poster} />
+  <Technology client:visible href="/services/" tools={TECH_TOOLS_2} video={videoUrl(tech.path)} poster={tech.poster} />
   <Athletes client:visible padresNote />
   <Blog realOnly />
   <Contact />

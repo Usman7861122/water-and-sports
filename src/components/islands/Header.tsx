@@ -13,11 +13,12 @@ const Chevron = ({ open }: { open: boolean }) => (
 
 export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
+  const [isHome2, setIsHome2] = useState(false);
   // Preview: once someone has opened /home-2/, the logo takes them back there (not to the old home).
   const [homeHref, setHomeHref] = useState('/');
   useEffect(() => {
     try {
-      if (window.location.pathname.startsWith('/home-2')) sessionStorage.setItem('wspt_home2', '1');
+      if (window.location.pathname.startsWith('/home-2')) { sessionStorage.setItem('wspt_home2', '1'); setIsHome2(true); }
       if (sessionStorage.getItem('wspt_home2')) setHomeHref('/home-2/');
     } catch { /* storage unavailable: keep '/' */ }
   }, []);
@@ -50,7 +51,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
     return () => { document.body.style.overflow = ''; };
   }, [mobile]);
 
-  const solid = alwaysSolid || scrolled || mobile || open !== null;
+  const solid = alwaysSolid || isHome2 || scrolled || mobile || open !== null;
 
   return (
     <>
@@ -69,7 +70,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
       onMouseLeave={hide}
       onMouseEnter={() => clearTimeout(timer.current)}
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 ${
-        solid ? 'bg-paper/92 shadow-[0_1px_0_rgb(10_27_51/0.08)] backdrop-blur-xl' : 'bg-transparent'
+        solid ? 'bg-paper/95 shadow-[0_1px_0_rgb(10_27_51/0.12),0_6px_18px_rgb(10_27_51/0.06)] backdrop-blur-xl' : 'bg-transparent'
       }`}
     >
       <div className="wrap flex h-[4.5rem] items-center justify-between gap-6 lg:h-[5.25rem]">
@@ -97,7 +98,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
           <a href={PHONE_HREF} className={`text-[0.95rem] font-semibold tracking-wide transition-colors ${solid ? 'text-ink' : 'text-white'}`}>
             {PHONE}
           </a>
-          <a href={BOOK_URL} className={`btn ${solid ? 'btn-ink' : 'btn-gold'}`}>Request Appointment</a>
+          <a href={BOOK_URL} className={`btn ${solid ? 'btn-ink' : 'btn-gold'}`}>Request an Appointment</a>
         </div>
 
         {/* Mobile toggle */}
@@ -170,7 +171,7 @@ export default function Header({ alwaysSolid = false }: { alwaysSolid?: boolean 
                 ))}
               </ul>
               <div className="mt-8 grid gap-3">
-                <a href={BOOK_URL} className="btn btn-ink">Request Appointment</a>
+                <a href={BOOK_URL} className="btn btn-ink">Request an Appointment</a>
                 <a href={PHONE_HREF} className="btn btn-outline">Call {PHONE}</a>
               </div>
             </nav>

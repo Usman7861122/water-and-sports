@@ -12,8 +12,9 @@ function initials(name: string) {
 export default function StaffDirectory({ members, groups }: { members: Member[]; groups: Group[] }) {
   const [active, setActive] = useState('all');
   const reduce = useReducedMotion();
-  const shown = active === 'all' ? members : members.filter((m) => m.group === active);
-  const count = (id: string) => (id === 'all' ? members.length : members.filter((m) => m.group === id).length);
+  const inGroup = (m: Member, id: string) => m.group === id || (id === 'therapist' && m.role.startsWith('Doctor of Physical Therapy'));
+  const shown = active === 'all' ? members : members.filter((m) => inGroup(m, active));
+  const count = (id: string) => (id === 'all' ? members.length : members.filter((m) => inGroup(m, id)).length);
 
   return (
     <div>

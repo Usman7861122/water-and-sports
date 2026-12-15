@@ -84,7 +84,7 @@ function Locations({ onNavigate }: { onNavigate: () => void }) {
               <a href={`/locations/${c.slug}/`} onClick={onNavigate} onMouseEnter={() => setHover(c.slug)} onFocus={() => setHover(c.slug)} className="group/item flex gap-3 rounded-lg px-3 py-2.5 transition-colors hover:bg-mist focus-visible:bg-mist">
                 <Dot top="mt-[0.6rem]" />
                 <span className="min-w-0"><span className="block font-medium text-ink">{c.name}</span>
-                <span className="block truncate text-sm text-muted">{c.address.split(',')[0]}</span></span>
+                <span className="block text-sm leading-snug text-muted">{c.address}</span></span>
               </a>
             </li>
           ))}
@@ -122,9 +122,9 @@ function Resources({ onNavigate }: { onNavigate: () => void }) {
       </ul>
       <div className="col-span-4 rounded-xl bg-sky p-6 text-ink">
         <p className="font-serif text-2xl leading-snug">Ready to move better?</p>
-        <p className="mt-2 text-sm leading-relaxed">Book a visit online or call us. We will find the right clinic and therapist for you.</p>
+        <p className="mt-2 text-sm leading-relaxed">Request an appointment or call us. We will help you find the right clinic and therapist. A request does not confirm an appointment.</p>
         <div className="mt-5 grid gap-2.5">
-          <a href={BOOK_URL} className="btn btn-gold">Request Appointment</a>
+          <a href={BOOK_URL} className="btn btn-gold">Request an Appointment</a>
           <a href={PHONE_HREF} className="btn btn-outline !border-ink/30">Call {PHONE}</a>
         </div>
       </div>

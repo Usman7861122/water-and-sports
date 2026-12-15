@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Reveal from '../components/islands/Reveal';
+import PageHero from '../components/sections/PageHero.astro';
+import CtaBand from '../components/sections/CtaBand.astro';
+import { PHONE, PHONE_HREF } from '../data/content';
+
+const faqs = [
+  { q: 'Do you treat children and teens?', a: 'Please call your nearest clinic and tell us your child’s age and what is bothering them. We will let you know if we can help and which clinic is the best fit.' },
+  { q: 'What should I bring to my first appointment?', a: 'Please bring your insurance card, photo ID, a physician referral if your plan requires one, and any imaging reports or medical records you have. Please also bring a list of your current medications and your questions.' },
+  { q: 'What should I wear?', a: 'Wear comfortable clothing and shoes that let you move easily and let us see and reach the area we are treating. For example, shorts for a knee or hip problem, or a tank top for a shoulder problem. If your visit includes aquatic therapy, bring a swimsuit and a towel.' },
+  { q: 'How soon can I be seen?', a: 'Same-day or next-day appointments may be available, depending on the location and schedule. Request an appointment and tell us what works for you.' },
+  { q: 'Does submitting a request confirm my appointment?', a: 'No. A request is not a confirmed appointment. Our team will contact you to confirm a time and the clinic.' },
+  { q: 'Will a licensed therapist treat me?', a: 'Yes. Your care is always provided by licensed physical therapy professionals, never unlicensed aides or technicians.' },
+  { q: 'Do you offer aquatic therapy?', a: 'Aquatic therapy is used when it is appropriate for you. It is not part of everyone’s care. Ask your therapist if it is a good fit, and contact your clinic to ask about availability.' },
+  { q: 'Do I need a referral?', a: 'It depends on your insurance plan. Some plans require a physician referral and others do not. Our team can help you check.' },
+];
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+---
+<BaseLayout solidHeader title="Frequently Asked Questions | Water & Sports Physical Therapy San Diego" description="Answers to common questions about your first visit, what to bring and wear, appointments, insurance and care at Water & Sports Physical Therapy in San Diego.">
+  <script type="application/ld+json" set:html={ld}></script>
+  <PageHero eyebrow="FAQ">
+    <Fragment slot="title">Frequently asked <em>questions.</em></Fragment>
+    <Fragment slot="lead">Quick answers about your first visit. For questions about a specific clinic, see that clinic’s page or call us at <a href={PHONE_HREF} class="underline underline-offset-4">{PHONE}</a>.</Fragment>
+  </PageHero>
+  <section class="section bg-paper" aria-label="General questions">
+    <div class="wrap max-w-4xl">
+      <div class="grid gap-3">
+        {faqs.map((f, i) => (
+          <Reveal client:visible delay={i * 0.03}>
+            <details class="group rounded-2xl border border-ink/10 bg-paper px-6 transition-colors open:border-sky open:bg-white" open={i === 0}>
+              <summary class="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 font-serif text-xl text-ink [&::-webkit-details-marker]:hidden">
+                {f.q}
+                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-ink/15 text-brand transition-transform duration-300 group-open:rotate-45" aria-hidden="true"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+              </summary>
+              <div class="pb-6 pr-10 text-[1.02rem] leading-8 text-text"><p>{f.a}</p></div>
+            </details>
+          </Reveal>
+        ))}
+      </div>
+    </div>
+  </section>
+  <CtaBand eyebrow="Questions?" text="Tell us what is bothering you and we will help match you with the right therapist at a convenient clinic." secondary={{ label: 'Find a clinic', href: '/locations/' }}>Ready to <em>get started?</em></CtaBand>
+</BaseLayout>

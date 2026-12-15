@@ -213,7 +213,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       paras: [
         'Shockwave Therapy is a non-invasive treatment that uses high-energy acoustic waves to stimulate the body’s natural healing response. It is commonly used to treat chronic musculoskeletal conditions that have not responded well to rest, medication, or other conservative treatments.',
         'By increasing blood flow and encouraging tissue repair, Shockwave Therapy can help reduce pain, improve mobility, and accelerate recovery without surgery or injections.',
-        'We offer focused and radial shockwave for $65 per session. High intensity laser and cold laser therapy may also be used alongside it when appropriate.',
+        'We offer both focused and radial shockwave. Focused shockwave directs energy to a specific, deeper area. Radial shockwave spreads energy over a wider area closer to the surface. Your therapist will choose what fits your condition. High intensity laser and cold laser therapy may also be used alongside it when appropriate. Please ask your clinic about pricing when you request an appointment.',
       ],
     },
     assessTitle: 'What shockwave therapy can treat',

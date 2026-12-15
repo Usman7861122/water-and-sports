@@ -17,7 +17,8 @@ export const EMAIL = 'info@waterandsportspt.com';
 // Most clinics: Mon–Fri 7–6, closed weekends. Downtown opens at 6 and closes at 7; Pacific Beach is open Saturday 8–1.
 export const HOURS = [
   { day: 'Monday – Friday', time: '7:00 AM – 6:00 PM' },
-  { day: 'Saturday – Sunday', time: 'Closed' },
+  { day: 'Saturday', time: 'Select appointments available. Please contact our office for availability.' },
+  { day: 'Sunday', time: 'Closed' },
 ];
 export const HOURS_NOTE = 'Hours vary slightly by clinic.';
 
@@ -133,8 +134,8 @@ export const FEATURED_SERVICES = (['back','postSurgical','shoulder','knee','pick
 
 /* ───────── Why Us timeline ───────── */
 export const WHY_STEPS = [
-  { title: 'Schedule in about two minutes',
-    text: 'Pick the location and appointment time that work best for you and book online right now. No phone tag, no waiting.',
+  { title: 'Request an appointment in about 2 minutes',
+    text: 'Tell us what’s bothering you, what you want to get back to, and where you’re located. We’ll help match you with the right therapist at a convenient clinic. Submitting a request does not confirm an appointment.',
     image: media.why[0] },
   { title: 'Licensed therapist care only',
     text: 'Your entire treatment is provided by a licensed therapist. No aides. No techs. No handoffs.',
@@ -193,17 +194,19 @@ export const POSTS = [
 ];
 
 export const SOCIALS = [
-  { label: 'Facebook', href: '#' },
-  { label: 'X', href: '#' },
+  { label: 'Facebook', href: 'https://www.facebook.com/pages/San-Diego-CA/Water-and-Sports-Physical-Therapy/125015232162' },
+  { label: 'X', href: 'https://twitter.com/WSPT1' },
+  { label: 'Instagram', href: 'https://www.instagram.com/waterandsportsphysicaltherapy/' },
+  // YouTube: no account link on the current site, so it is hidden until we have one.
   { label: 'YouTube', href: '#' },
 ];
 
 /* ───────── Our Staff (homepage shows six; the full directory lives on /staff/) ───────── */
 export const STAFF_FEATURED = [
-  { name: 'Dr. Kahl Goldfarb', creds: 'PT, DPT, OCS, OMT, CSCS', role: 'CEO / Founder', image: media.staff.goldfarb, href: '/dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs/' },
-  { name: 'Dr. Sidjonn “CJ” Regala', creds: 'PT, DPT', role: 'Director, Carmel Valley', image: media.staff.regala, href: '/dr-sidjonn-cj-regala-pt-dpt/' },
-  { name: 'Dr. David Evans', creds: 'PT, DPT, OCS, TPI', role: 'Director, Coronado', image: media.staff.evans, href: '/dr-david-evans-pt-dpt-ocs/' },
-  { name: 'Dr. Garrick Li', creds: 'PT, DPT, CERT. VRS', role: 'Director, Scripps Ranch', image: media.staff.li, href: '/dr-garrick-li-pt-dpt-cert-vrs/' },
-  { name: 'Dr. Maddie Horner', creds: 'PT, DPT', role: 'Director, UTC', image: media.staff.horner, href: '/dr-maddie-horner-pt-dpt/' },
-  { name: 'Dr. Matt Friedman', creds: 'PT, DPT', role: 'Director, Downtown & Mentorship Program', image: media.staff.friedman, href: '/dr-matt-friedman-pt-dpt/' },
+  { name: 'Dr. Kahl Goldfarb', creds: 'PT, DPT, OCS, OMT, CSCS', role: 'CEO and Owner', image: media.staff.goldfarb, href: '/dr-kahl-goldfarb-pt-dpt-ocs-omt-cscs/' },
+  { name: 'Dr. Sidjonn “CJ” Regala', creds: 'PT, DPT', role: 'Doctor of Physical Therapy | Director, Carmel Valley', image: media.staff.regala, href: '/dr-sidjonn-cj-regala-pt-dpt/' },
+  { name: 'Dr. David Evans', creds: 'PT, DPT, OCS, TPI', role: 'Doctor of Physical Therapy | Director, Coronado', image: media.staff.evans, href: '/dr-david-evans-pt-dpt-ocs/' },
+  { name: 'Dr. Garrick Li', creds: 'PT, DPT, CERT. VRS', role: 'Doctor of Physical Therapy | Director, Scripps Ranch', image: media.staff.li, href: '/dr-garrick-li-pt-dpt-cert-vrs/' },
+  { name: 'Dr. Maddie Horner', creds: 'PT, DPT', role: 'Doctor of Physical Therapy | Director, UTC', image: media.staff.horner, href: '/dr-maddie-horner-pt-dpt/' },
+  { name: 'Dr. Matt Friedman', creds: 'PT, DPT', role: 'Doctor of Physical Therapy | Director, Downtown & Mentorship Program', image: media.staff.friedman, href: '/dr-matt-friedman-pt-dpt/' },
 ];
