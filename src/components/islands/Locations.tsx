@@ -116,7 +116,7 @@ export default function Locations() {
         </div>
 
         <p className="mt-6 text-sm text-muted">
-          <a href="/locations/" className="link-arrow">View all location details <span aria-hidden="true">→</span></a>
+          <a href="/locations/" className="link-arrow">View All Locations <span aria-hidden="true">→</span></a>
         </p>
       </div>
     </section>

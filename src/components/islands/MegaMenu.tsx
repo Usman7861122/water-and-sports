@@ -8,7 +8,7 @@ type Props = { active: string; onNavigate: () => void };
 const SERVICE_GROUPS: { title: string; href?: string; slugs: string[] }[] = [
   { title: 'Sports & performance', href: '/sports-performance/', slugs: ['running-analysis', 'performance-training', 'return-to-sport-testing', 'golf-rehabilitation', 'pickleball-injury-rehabilitation', 'shockwave-therapy'] },
   { title: 'Joints & pain', href: '/joints-pain/', slugs: ['shoulder-physical-therapy', 'elbow-pain', 'wrist-hand-pain', 'hip-pain-physical-therapy', 'ankle-pain-physical-therapy', 'foot-pain', 'acl-rehabilitation', 'back-pain-sciatica', 'knee-pain', 'neck-pain'] },
-  { title: 'Technology & recovery', slugs: ['3d-infrared-analysis', 'force-plate-testing', 'blood-flow-restriction', 'laser-therapy', 'vibration-therapy', 'normatec-recovery', 'aquatic-therapy'] },
+  { title: 'Technology & recovery', href: '/technology-recovery/', slugs: ['3d-infrared-analysis', 'force-plate-testing', 'blood-flow-restriction', 'laser-therapy', 'vibration-therapy', 'normatec-recovery', 'aquatic-therapy'] },
   { title: 'Surgery, nerves & balance', href: '/surgery-nerves-balance/', slugs: ['post-surgical-rehabilitation', 'neuropathy-physical-therapy', 'balance-training', 'gait-training', 'vestibular-therapy', 'vertigo-physical-therapy'] },
 ];
 
@@ -89,7 +89,7 @@ function Locations({ onNavigate }: { onNavigate: () => void }) {
             </li>
           ))}
         </ul>
-        <a href="/locations/" onClick={onNavigate} className="group/cta mt-4 ml-3 inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-brand">See all locations <Arrow /></a>
+        <a href="/locations/" onClick={onNavigate} className="group/cta mt-4 ml-3 inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-brand">View All Locations <Arrow /></a>
       </div>
       <a href={`/locations/${cur.slug}/`} onClick={onNavigate} className="group/cta col-span-4 block overflow-hidden rounded-xl bg-mist">
         <div className="aspect-[16/10] overflow-hidden">

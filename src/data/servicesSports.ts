@@ -214,7 +214,9 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
       paras: [
         'Shockwave Therapy is a non-invasive treatment that uses high-energy acoustic waves to stimulate the body’s natural healing response. It is commonly used to treat chronic musculoskeletal conditions that have not responded well to rest, medication, or other conservative treatments.',
         'By increasing blood flow and encouraging tissue repair, Shockwave Therapy can help reduce pain, improve mobility, and accelerate recovery without surgery or injections.',
-        'We offer both focused and radial shockwave. Focused shockwave directs energy to a specific, deeper area. Radial shockwave spreads energy over a wider area closer to the surface. Your therapist will choose what fits your condition. High intensity laser and cold laser therapy may also be used alongside it when appropriate. Please ask your clinic about pricing when you request an appointment.',
+        'Focused Shockwave: directs energy to one specific, deeper area, such as a tendon attachment or a calcific spot.',
+        'Radial Shockwave: spreads energy over a wider area closer to the surface, such as a tight calf or a broad area of heel pain.',
+        'Your therapist will choose the type that fits your condition. High-Intensity Laser and Cold (Low-Intensity) Laser may also be used alongside it when appropriate. Please ask your clinic about pricing when you request an appointment.',
       ],
     },
     assessTitle: 'What shockwave therapy can treat',
@@ -233,7 +235,7 @@ export const SPORTS_PAGES: Record<string, ServicePage> = {
         'Each care plan is personalized to your diagnosis, goals and how your body responds. The intensity can be adjusted during a session so you stay comfortable.',
       ],
       includesTitle: 'Your care may include',
-      includes: ['Shockwave sessions', 'Therapeutic exercise', 'Stretching', 'Strengthening', 'Manual therapy', 'Progress checks', 'Focused shockwave', 'Radial shockwave', 'High intensity laser', 'Cold laser'],
+      includes: ['Shockwave sessions', 'Therapeutic exercise', 'Stretching', 'Strengthening', 'Manual therapy', 'Progress checks', 'Focused Shockwave', 'Radial Shockwave', 'High-Intensity Laser', 'Cold (Low-Intensity) Laser'],
     },
     images: [
       { src: '/images/services/shockwave-therapy-wspt.webp', alt: 'A physical therapist treating a patient’s lower leg with a shockwave device' },

@@ -6,6 +6,7 @@ export const RATINGS: { name: string; href: string; rating?: number; count?: num
 
 /* From the current WSPT website. */
 export const AWARDS: { title: string; by: string; year?: string; href?: string }[] = [
+  { title: '1st Place, Best Rehabilitation Center', by: 'Coronado News', year: '2026' },
   { title: 'Patients’ Choice Award', by: 'Opencare, Physical Therapy in San Diego', year: '2015', href: 'https://www.opencare.com/physical-therapists/san-diego-ca/' },
   { title: 'Best Physical Therapists in San Diego', by: 'Expertise.com', year: '2020', href: 'https://www.expertise.com/ca/san-diego/physical-therapists' },
   { title: 'San Diego’s Best and Brightest in Wellness', by: 'Best and Brightest', year: '2022' },

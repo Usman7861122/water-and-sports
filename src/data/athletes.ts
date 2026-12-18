@@ -36,6 +36,8 @@ export const MORE: Athlete[] = [
   { name: 'Mike Bruning', honors: 'FIVB NORCECA Gold Medalist' },
   { name: 'Kim Dicello', honors: 'AVP Most Improved Player 2014' },
   { name: 'Rhys Hoskins', honors: 'NL Rookie of the Month' },
+  { name: 'Joe Musgrove', honors: 'San Diego Padres pitcher' },
+  { name: 'Jaume Martinez Vich', honors: 'Professional pickleball player' },
   { name: 'Will Venable' }, { name: 'Tony Gwynn Jr.' }, { name: 'Justin Peelle' }, { name: 'James Hoyt' },
   { name: 'Quintin Berry' }, { name: 'James Shields' }, { name: 'Derek Norris' }, { name: 'Jon Jay' }, { name: 'Tyson Ross' },
   { name: 'Tim Federowicz' }, { name: 'Marc Rzepczynski' }, { name: 'Brian Anderson' }, { name: 'Xavier Nady' }, { name: 'Ian Kennedy' },

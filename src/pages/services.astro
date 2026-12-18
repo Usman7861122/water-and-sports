@@ -7,7 +7,7 @@ import { SERVICE_PAGES } from '../data/services';
 const GROUPS = [
   { title: 'Sports & performance', href: '/sports-performance/', slugs: ['running-analysis', 'performance-training', 'return-to-sport-testing', 'golf-rehabilitation', 'pickleball-injury-rehabilitation', 'shockwave-therapy'] },
   { title: 'Joints & pain', href: '/joints-pain/', slugs: ['shoulder-physical-therapy', 'elbow-pain', 'wrist-hand-pain', 'hip-pain-physical-therapy', 'ankle-pain-physical-therapy', 'foot-pain', 'knee-pain', 'back-pain-sciatica', 'neck-pain', 'acl-rehabilitation'] },
-  { title: 'Technology & recovery', slugs: ['3d-infrared-analysis', 'force-plate-testing', 'blood-flow-restriction', 'laser-therapy', 'vibration-therapy', 'normatec-recovery', 'aquatic-therapy'] },
+  { title: 'Technology & recovery', href: '/technology-recovery/', slugs: ['3d-infrared-analysis', 'force-plate-testing', 'blood-flow-restriction', 'laser-therapy', 'vibration-therapy', 'normatec-recovery', 'aquatic-therapy'] },
   { title: 'Surgery, nerves & balance', href: '/surgery-nerves-balance/', slugs: ['post-surgical-rehabilitation', 'neuropathy-physical-therapy', 'balance-training', 'gait-training', 'vestibular-therapy', 'vertigo-physical-therapy'] },
 ].map((g) => ({ ...g, items: g.slugs.map((s) => SERVICE_PAGES[s]).filter(Boolean) }));
 ---

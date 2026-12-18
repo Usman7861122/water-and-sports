@@ -214,7 +214,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 1.15, ease: EASE }}
           >
-            <Magnetic><a href={BOOK_URL} className="btn btn-gold">Book Appointment</a></Magnetic>
+            <Magnetic><a href={BOOK_URL} className="btn btn-gold">Request an Appointment</a></Magnetic>
             <a href="#services" className="btn btn-ghost">Explore Services</a>
           </motion.div>
         </motion.div>

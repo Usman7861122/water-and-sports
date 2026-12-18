@@ -71,7 +71,7 @@ export const NAV: NavItem[] = [
   {
     label: 'Locations',
     children: CLINICS.map((c) => ({ label: c.name, href: `/locations/${c.slug}/` })),
-    viewAll: { label: 'All locations', href: '/locations/' },
+    viewAll: { label: 'View All Locations', href: '/locations/' },
   },
   { label: 'Services', children: SERVICES_MENU, viewAll: { label: 'All services', href: '/services/' } },
   {
@@ -96,7 +96,7 @@ export const TECH_SERVICES = [
   { key: 'infrared3d', title: '3D Infrared Analysis', href: '/3d-infrared-analysis/', image: tImg('running-analysis'), text: '3D movement analysis that shows exactly how you move, in real time.' },
   { key: 'forceplate', title: 'Force Plate Testing', href: '/force-plate-testing/', image: tImg('return-to-sport-testing'), text: 'Objective strength, power and balance testing for rehab and return to sport.' },
   { key: 'bfr', title: 'Blood Flow Restriction Training', href: '/blood-flow-restriction/', image: tImg('performance-training'), text: 'Build strength with light loads after injury or surgery.' },
-  { key: 'laser', title: 'Laser Therapy', href: '/laser-therapy/', image: tImg('shockwave-therapy'), text: 'High intensity and cold laser to reduce pain and support healing.' },
+  { key: 'laser', title: 'Laser Therapy', href: '/laser-therapy/', image: tImg('shockwave-therapy'), text: 'High-Intensity and Cold (Low-Intensity) Laser to reduce pain and support healing.' },
   { key: 'vibration', title: 'Vibration Therapy', href: '/vibration-therapy/', image: tImg('post-surgical-rehabilitation'), text: 'Targeted vibration to ease tightness and support recovery.' },
   { key: 'normatec', title: 'Normatec Recovery', href: '/normatec-recovery/', image: tImg('running-analysis'), text: 'Compression recovery for tired legs and faster recovery.' },
 ];
@@ -134,11 +134,11 @@ export const FEATURED_SERVICES = (['back','postSurgical','shoulder','knee','pick
 
 /* ───────── Why Us timeline ───────── */
 export const WHY_STEPS = [
-  { title: 'Request an appointment in about 2 minutes',
+  { title: 'Book an appointment with our dedicated new patient coordinators',
     text: 'Tell us what’s bothering you, what you want to get back to, and where you’re located. We’ll help match you with the right therapist at a convenient clinic. Submitting a request does not confirm an appointment.',
     image: media.why[0] },
   { title: 'Licensed therapist care only',
-    text: 'Your entire treatment is provided by a licensed therapist. No aides. No techs. No handoffs.',
+    text: 'One-on-one care from licensed therapists. No aides. No techs.',
     image: media.why[1] },
   { title: 'A plan built around you',
     text: 'Your treatment is designed around your condition, your goals and how your body responds to care. No cookie-cutter plans.',

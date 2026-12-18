@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Reveal from '../components/islands/Reveal';
 import ReviewsAwards from '../components/sections/ReviewsAwards.astro';
 import CtaBand from '../components/sections/CtaBand.astro';
-import { BOOK_URL, CLINICS, PHONE, PHONE_HREF, WHY_STEPS, TECH_TOOLS, TECH_BENEFITS } from '../data/content';
+import { BOOK_URL, CLINICS, PHONE, PHONE_HREF, WHY_STEPS, TECH_BENEFITS } from '../data/content';
 
 const imgs = [
   { src: '/images/why/why-wspt-1.webp', w: 2000, h: 1333, alt: 'Physical therapist guiding a patient’s shoulder through a gentle stretch' },
@@ -13,16 +13,20 @@ const imgs = [
 const pillars = WHY_STEPS.slice(0, 4);
 const stats = [
   { v: '8', l: 'San Diego clinics' },
-  { v: '11', l: 'Clinical directors' },
-  { v: '22', l: 'Doctors of physical therapy' },
+  { v: '11', l: 'Clinical Directors' },
+  { v: '21', l: 'Doctors of Physical Therapy' },
   { v: '0', l: 'Unlicensed aides or techs' },
 ];
+const WHY_TECH = [
+  { name: '3D Infrared Analysis', text: 'Infrared cameras track body markers to show how your joints and whole body move, so your therapist can see what to improve and show you your progress.' },
+  { name: 'Force Plate Testing', text: 'Force plates measure how you push, land and balance, so your therapist can compare sides and track your progress during rehab and return to sport.' },
+];
 const apart = [
-  'Licensed therapists. No aides or techs.',
+  'Licensed Therapists. No Aides or Techs',
   'A plan written for your body, not a template',
   'Objective testing at the start and along the way',
   'Hands-on mentorship for every clinician, every week',
-  'Online booking in about two minutes',
+  'Dedicated new patient coordinators',
   `${CLINICS.length} clinics across San Diego`,
 ];
 const icons: Record<string, string> = {
@@ -45,7 +49,7 @@ const icons: Record<string, string> = {
         <Reveal client:load><a href="/" class="link-arrow text-sm"><span aria-hidden="true">←</span> Home</a></Reveal>
         <Reveal client:load delay={0.06}><p class="eyebrow mt-8">Why Water &amp; Sports</p></Reveal>
         <Reveal client:load delay={0.12}><h1 class="h-display mt-5">Care from a <em>real therapist,</em> start to finish.</h1></Reveal>
-        <Reveal client:load delay={0.2}><p class="lead mt-6 max-w-xl">Your care is always provided by licensed physical therapy professionals—never unlicensed aides or technicians. A plan is built for your body and your goals.</p></Reveal>
+        <Reveal client:load delay={0.2}><p class="lead mt-6 max-w-xl">You get one-on-one care from licensed physical therapy professionals, never unlicensed aides or technicians. A plan is built for your body and your goals.</p></Reveal>
         <Reveal client:load delay={0.26}>
           <ul role="list" class="creds mt-7">
             {['Licensed therapists only', 'Personal treatment plans', 'Objective testing', 'Past Official PTs of the San Diego Padres (2015–2016 seasons)', 'Current Chicago White Sox Consultants'].map((h) => <li class="cred !normal-case !tracking-[0.04em]">{h}</li>)}
@@ -99,10 +103,10 @@ const icons: Record<string, string> = {
     <div class="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-20">
       <div class="grid gap-6 lg:col-span-6">
         <Reveal client:visible><p class="eyebrow !text-sky">Our difference</p></Reveal>
-        <Reveal client:visible delay={0.08}><h2 id="noaides-title" class="h-section !text-white">Licensed Therapists. <em class="!text-sky">No Aides or Techs.</em></h2></Reveal>
+        <Reveal client:visible delay={0.08}><h2 id="noaides-title" class="h-section !text-white">Licensed Therapists. <em class="!text-sky">No Aides or Techs</em></h2></Reveal>
         <Reveal client:visible delay={0.14}>
           <div class="space-y-5 text-[1.05rem] leading-8 text-white/80">
-            <p>Many clinics hand parts of your visit to unlicensed aides or technicians. We do not. Your care is always provided by licensed physical therapy professionals who check you, treat you, coach your exercises and adjust your plan.</p>
+            <p>Many clinics hand parts of your visit to unlicensed aides or technicians. We do not. Your one-on-one care is always provided by licensed physical therapy professionals who check you, treat you, coach your exercises and adjust your plan.</p>
             <p>That means faster answers, better coaching and care that changes as your body does.</p>
           </div>
         </Reveal>
@@ -134,7 +138,7 @@ const icons: Record<string, string> = {
         <Reveal client:visible delay={0.08}><h2 id="tech-title" class="h-section">Technology that <em>proves progress.</em></h2></Reveal>
         <Reveal client:visible delay={0.14}>
           <ul role="list" class="grid gap-4">
-            {TECH_TOOLS.map((t) => (
+            {WHY_TECH.map((t) => (
               <li class="rounded-2xl border border-ink/10 bg-paper p-5"><h3 class="font-serif text-xl text-ink">{t.name}</h3><p class="mt-1 text-[0.98rem] leading-7 text-muted">{t.text}</p></li>
             ))}
           </ul>
@@ -190,7 +194,8 @@ const icons: Record<string, string> = {
   <section class="section bg-paper" aria-labelledby="sched-title">
     <div class="wrap">
       <Reveal client:visible><p class="eyebrow">Easy scheduling</p></Reveal>
-      <Reveal client:visible delay={0.08}><h2 id="sched-title" class="h-section mt-5 max-w-2xl">Book in about two minutes, at a clinic <em>near you.</em></h2></Reveal>
+      <Reveal client:visible delay={0.08}><h2 id="sched-title" class="h-section mt-5 max-w-2xl">Book an appointment with our dedicated <em>new patient coordinators.</em></h2></Reveal>
+      <Reveal client:visible delay={0.12}><p class="mt-5"><a href={BOOK_URL} class="btn btn-ink">Request an Appointment</a></p><p class="mt-3 max-w-xl text-sm text-muted">Submitting a request does not confirm an appointment. Our coordinators will contact you to confirm. Choose a clinic near you:</p></Reveal>
       <ul role="list" class="mt-10 flex flex-wrap gap-3">
         {CLINICS.map((c) => (
           <li><a href={`/locations/${c.slug}/`} class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-ink/10 bg-paper px-4 text-[0.95rem] text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-sky hover:bg-sky/25"><svg viewBox="0 0 24 24" class="h-4 w-4 text-brand" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>{c.name}</a></li>

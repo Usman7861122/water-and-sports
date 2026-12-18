@@ -12,7 +12,9 @@ function initials(name: string) {
 export default function StaffDirectory({ members, groups }: { members: Member[]; groups: Group[] }) {
   const [active, setActive] = useState('all');
   const reduce = useReducedMotion();
-  const inGroup = (m: Member, id: string) => m.group === id || (id === 'therapist' && m.role.startsWith('Doctor of Physical Therapy'));
+  // Each person counts once per category. Directors who are DPTs appear under both filters, but only once in each total.
+  const inGroup = (m: Member, id: string) =>
+    id === 'therapist' ? m.creds.split(', ').includes('DPT') : id === 'assistant' ? m.group === 'assistant' || m.role.includes('Physical Therapist Assistant') : m.group === id;
   const shown = active === 'all' ? members : members.filter((m) => inGroup(m, active));
   const count = (id: string) => (id === 'all' ? members.length : members.filter((m) => inGroup(m, id)).length);
 

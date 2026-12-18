@@ -193,7 +193,7 @@ export default function Athletes({ padresNote = false }: { padresNote?: boolean 
           <span className="ml-2 hidden text-xs font-medium uppercase tracking-[0.16em] text-[#52637a] sm:block">Drag to spin</span>
         </div>
         <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
-          <a href="/testimonials/" className="link-arrow">See every athlete <span aria-hidden="true">→</span></a>
+          <a href="/testimonials/" className="link-arrow">View All Athletes <span aria-hidden="true">→</span></a>
           <a href={BOOK_URL} className="btn btn-ink">Start your recovery</a>
         </div>
       </div>
