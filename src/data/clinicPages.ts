@@ -64,7 +64,7 @@ export const CLINIC_EXTRA: Record<string, ClinicExtra> = {
 ],
     trusted: TRUSTED,
     conditions: CONDITIONS,
-    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-pourdehmobed-dpt", "dr-jarrick-serdar-dpt"],
+    specialists: ["dr-matt-friedman-pt-dpt", "ali-rios-pta-cfps", "dayna-hansen-pta", "dr-nastaran-banki-dpt", "dr-jarrick-serdar-dpt"],
     faqs: [
       {
             "q": "Is it easy to get to the clinic via public transit?",
